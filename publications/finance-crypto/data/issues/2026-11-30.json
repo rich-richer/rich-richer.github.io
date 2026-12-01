@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-11-30",
+  "generatedAt": "2026-12-01T13:27:16+08:00",
+  "coverage": {
+    "start": "2026-11-26T23:59:59+08:00",
+    "end": "2026-11-30T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "china-november-pmi-2026",
+      "title": "中国11月制造业PMI回升至49.4%",
+      "brief": "中国11月制造业PMI回升0.1个百分点，生产指数升至50.5%，新订单指数仍为49.4%。",
+      "summary": "本刊仅供学习，不构成投资建议；投资有风险。本期主线：中国制造业生产回到扩张区间，新订单仍弱。北京时间11月30日09:30，国家统计局服务业调查中心和中国物流与采购联合会发布数据，11月制造业采购经理指数（PMI）为49.4%，比10月高0.1个百分点，仍低于50%的临界点。生产指数升至50.5%，新订单指数保持49.4%。非制造业商务活动指数持平于49.7%，综合PMI产出指数升至50.0%。对照生产和订单，能看出企业活动在哪些环节改善、哪些仍在收缩。",
+      "category": "金融要闻",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "官方调查同时提供生产、新订单和综合产出，便于区分生产改善与需求信号。"
+      },
+      "sources": [
+        {
+          "name": "国家统计局",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+          "publishedAt": "2026-11-30T09:30:00+08:00"
+        },
+        {
+          "name": "国家统计局解读",
+          "url": "https://www.stats.gov.cn/sj/zxfbhjd/202611/t20261130_1965954.html",
+          "publishedAt": "2026-11-30T09:30:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "us-etf-nov-27-close",
+      "title": "美股缩短交易日反弹，三只ETF收涨",
+      "brief": "美东11月27日，SPY涨1.62%、QQQ涨2.69%、VTI涨1.76%，与上期基准相比也分别上涨同样幅度。",
+      "summary": "截至本期北京时间11月30日23:59:59，美东30日常规交易尚未收盘。最近一次正式收盘为美东11月27日13:00（北京时间28日02:00）。交易型开放式指数基金（ETF）SPY收728.32美元，涨1.62%。QQQ收650.99美元，涨2.69%。VTI收359.40美元，涨1.76%。期间11月26日因感恩节休市，因此单日和较上期11月25日收盘的区间涨跌相同，按收盘价计算，不含分红再投资。路透社的收盘报道显示，芯片股回升，半导体指数涨4.7%，是科技股反弹的一项背景。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "核对跨时区截稿与节后交易时段，并沿用同一ETF行情数据源。"
+      },
+      "sources": [
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/etf/spy/history/",
+          "originalTitle": "SPY Stock Price History"
+        },
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/etf/qqq/history/",
+          "originalTitle": "QQQ Stock Price History"
+        },
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/etf/vti/history/",
+          "originalTitle": "VTI Stock Price History"
+        },
+        {
+          "name": "纽约证券交易所",
+          "url": "https://www.nyse.com/trade/hours-calendars",
+          "originalTitle": "Holidays & Trading Hours"
+        },
+        {
+          "name": "路透社（Investing.com转载）",
+          "url": "https://www.investing.com/news/stock-market-news/wall-st-futures-surge-as-investors-return-from-holiday-5053052",
+          "originalTitle": "Wall Street ends higher as battered AI stocks gain in volatile week"
+        }
+      ]
+    },
+    {
+      "id": "strategy-bitcoin-holdings-financing-nov-30",
+      "title": "Strategy披露比特币增持和资金来源",
+      "brief": "Strategy披露购入1195枚比特币。约2280万美元来自普通股发行净收益，其余由公司动用美元现金支付。",
+      "summary": "Strategy于美东11月30日向美国证券交易委员会（SEC）提交8-K报告，披露11月23日至29日购入1195枚比特币，支出约7150万美元，含费用。普通股发行净收益2280万美元用于其中一部分，余款4870万美元来自公司美元现金。截至11月29日，公司持有85.25万枚比特币。报告同时列出公司为优先股股息和债务利息保留的美元储备。阅读这类资产负债表披露时，可同时查看持仓、融资来源以及现金的用途。",
+      "category": "数字货币与区块链",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "用监管申报展示上市公司加密持仓、现金用途及股权融资如何相互影响。"
+      },
+      "sources": [
+        {
+          "name": "Strategy提交的SEC申报",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/mstr-20261130.htm",
+          "originalTitle": "Strategy Inc. Form 8-K",
+          "publishedAt": "2026-11-30T08:00:14-05:00"
+        },
+        {
+          "name": "SEC电子申报索引",
+          "url": "https://www.sec.gov/Archives/edgar/data/1050446/000119312526480940/0001193125-26-480940-index.htm",
+          "originalTitle": "Form 8-K – Current report",
+          "publishedAt": "2026-11-30T08:00:14-05:00"
+        }
+      ]
+    },
+    {
+      "id": "cn-hk-nov-30-close",
+      "title": "沪深港股指齐涨，深证成指涨3.14%",
+      "brief": "11月30日上证综指涨1.89%、深证成指涨3.14%、恒指涨0.92%。对比11月26日，三项均上涨。",
+      "summary": "11月30日收盘，上证综指报3674.49点，涨1.89%。深证成指报11153.74点，涨3.14%。恒生指数报22902.43点，涨0.92%。以上期采用的11月26日收盘为基准，三项分别上涨5.68%、10.61%、3.04%。新华财经记录，A股科创50指数当日上涨5.63%。新华社记录，港股恒生科技指数上涨0.93%，国企指数上涨0.84%。各地指数的权重和成分不同，单日与跨期涨幅也应分开比较。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "同列三个市场已完成交易日的涨幅，沿用同一上一期基准。"
+      },
+      "sources": [
+        {
+          "name": "新华财经",
+          "url": "https://m.cnfin.com/gs-lb/zixun/20261130/4502164_1.html"
+        },
+        {
+          "name": "新华社",
+          "url": "https://www.xinhuanet.com/fortune/20261130/14c4df8aaeb94e02908aa742fad60484/c.html",
+          "publishedAt": "2026-11-30T19:08:25+08:00"
+        },
+        {
+          "name": "新华财经",
+          "url": "https://www.cnfin.com/gs-lb/detail/20261126/4500639_1.html"
+        },
+        {
+          "name": "新华社",
+          "url": "https://www1.xinhuanet.com/fortune/20261126/863e770e65b246a0a5eac542c55b9990/c.html",
+          "publishedAt": "2026-11-26T18:47:31+08:00"
+        }
+      ]
+    },
+    {
+      "id": "btc-eth-nov-30-fixed-snapshot",
+      "title": "比特币和以太币较上期样本均下跌",
+      "brief": "北京时间11月30日08:00，比特币约6.00万美元、以太币约1655美元，较上期同一钟点分别跌0.68%和2.11%。",
+      "summary": "CoinGecko历史接口显示，北京时间11月30日08:00，比特币（BTC）美元汇总报价为59,962.54，以太币（ETH）为1,654.84。上期采用11月26日08:00样本，价格分别为60,374.15美元和1,690.52美元。本期分别比该基准下跌0.68%和2.11%。两次样本均取自协调世界时（UTC）00:00。数字资产全天交易，两个固定时点的对比无法反映期间最高、最低价，各交易场所的成交价也可能不同。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "沿用同一供应商和取样钟点，保证跨期比较口径一致。"
+      },
+      "sources": [
+        {
+          "name": "CoinGecko · 比特币历史样本",
+          "url": "https://api.coingecko.com/api/v3/coins/bitcoin/history?date=30-11-2026&localization=false",
+          "originalTitle": "Coin Historical Data by ID — Bitcoin"
+        },
+        {
+          "name": "CoinGecko · 以太币历史样本",
+          "url": "https://api.coingecko.com/api/v3/coins/ethereum/history?date=30-11-2026&localization=false",
+          "originalTitle": "Coin Historical Data by ID — Ethereum"
+        },
+        {
+          "name": "CoinGecko接口文档",
+          "url": "https://docs.coingecko.com/reference/coins-id-history",
+          "originalTitle": "Coin Historical Data by ID"
+        }
+      ]
+    },
+    {
+      "id": "france-q3-gdp-detailed-estimate",
+      "title": "法国三季度实际GDP环比下降0.2%",
+      "brief": "法国三季度实际GDP环比降0.2%，二季度持平。企业和家庭等各部门的固定投资合计继续减少。",
+      "summary": "法国国家统计与经济研究所（Insee）11月27日发布三季度国民经济核算详细数据，实际国内生产总值（GDP）环比下降0.2%，较初值下修0.1个百分点，二季度环比持平。三季度固定资本形成总额环比降0.9%，其中建筑投资降0.9%，制成品投资降1.8%。居民消费环比增加0.3%，按消费单位折算的家庭购买力增加0.2%。总量下行和家庭指标回升可以同时出现，判断原因要看各分项。",
+      "category": "金融要闻",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "法国官方细分数据揭示总体经济与居民消费之间的差异。"
+      },
+      "sources": [
+        {
+          "name": "法国国家统计与经济研究所",
+          "url": "https://www.insee.fr/en/statistiques/9167414?sommaire=9101244",
+          "originalTitle": "In Q3 2026, GDP fell (-0.2% after 0.0%), and household purchasing power rebounded (+0.2% per consumption unit after -0.5%)"
+        },
+        {
+          "name": "法国国家统计与经济研究所法文公报",
+          "url": "https://www.insee.fr/fr/statistiques/9165918",
+          "originalTitle": "Au troisième trimestre 2026, le PIB recule (-0,2 % après 0,0 %) et le pouvoir d’achat des ménages rebondit (+0,2 % par unité de consommation après -0,5 %)"
+        }
+      ]
+    },
+    {
+      "id": "lesson-fx-and-cross-border-assets",
+      "title": "一词一课：汇率与跨境资产",
+      "brief": "外币资产折算成本币时，资产价格和汇率都会影响收益。两个方向相反时，先计算折算后的金额。",
+      "summary": "汇率（exchange rate）像给外币贴的换算价签。中国外汇交易中心公布，11月30日100美元的人民币汇率中间价为670.80元，11月26日为670.96元。资产以外币计价时，本币收益同时受资产价格和汇率影响。中间价可用于观察变动，银行实际兑换还要看报价和费用。小练习：某资产从100美元涨到102美元，假设美元从7元人民币降至6.8元，忽略费用，人民币折算价值是A. 上升 B. 下降 C. 不变？答案B，700元降到693.60元。",
+      "category": "一词一课",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "按轮换讲汇率，用当期中间价和抽象例题说明本币折算。"
+      },
+      "sources": [
+        {
+          "name": "美国证监会投资者教育网站",
+          "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/international-investing",
+          "originalTitle": "International Investing"
+        },
+        {
+          "name": "中国外汇交易中心授权新华社发布",
+          "url": "https://www.news.cn/20261130/80c7afa7bc8346d3be469dc824574f31/c.html",
+          "publishedAt": "2026-11-30T09:57:38+08:00"
+        },
+        {
+          "name": "中国外汇交易中心授权新华社发布",
+          "url": "https://www.news.cn/20261126/3cf2959e541d444e99a97044cd122fc3/c.html",
+          "publishedAt": "2026-11-26T09:44:18+08:00"
+        }
+      ]
+    },
+    {
+      "id": "read-india-q2-gdp-real-vs-nominal",
+      "title": "新闻怎么读：印度GDP的两种增速",
+      "brief": "印度7至9月实际GDP同比增7.9%，名义增12.5%。比较前先问，采用了哪种价格口径？",
+      "summary": "北京时间11月30日18:30，印度统计和计划执行部公布2026–27财年第二季度数据，覆盖7至9月。同期实际国内生产总值（GDP）同比增长7.9%，按2022–23财年不变价格计算。按当期价格计，名义GDP同比增长12.5%。读这组数先问三个问题。该国财年第二季度对应哪几个月？两个增幅都与上年同期比较吗？所看数字是否已扣除价格变化？若要对照其他经济体，先统一比较期和价格口径。",
+      "category": "新闻怎么读",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用一份同列实际与名义的官方材料，说明财年、同比和不变价格的区别。"
+      },
+      "sources": [
+        {
+          "name": "印度统计和计划执行部（新闻信息局）",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2343758&lang=1&reg=3",
+          "originalTitle": "Quarterly Estimates of Gross Domestic Product for the Second Quarter (July–September) of 2026–27",
+          "publishedAt": "2026-11-30T16:00:00+05:30"
+        }
+      ]
+    },
+    {
+      "id": "calendar-us-ism-manufacturing-dec-1",
+      "title": "12月1日美国公布11月ISM制造业指数",
+      "brief": "北京时间12月1日23:00，ISM将公布美国11月制造业采购经理指数。可同时查看新订单与价格分项。",
+      "summary": "按美国供应管理协会（ISM）发布日历，美国11月制造业采购经理指数安排在美东12月1日10:00公布，即北京时间当日23:00，纽约联储月历也列出同一时点。读报告时，综合指数可用于看制造业调查的总体方向。新订单、就业与投入价格回答不同的问题，结合分项更容易看出变化来自哪里。与中国官方PMI作对照时，要留意两套调查的样本和编制方法。",
+      "category": "财经日历",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "提供截稿时已确认、下期前有明确时点的宏观发布。"
+      },
+      "sources": [
+        {
+          "name": "美国供应管理协会",
+          "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar",
+          "originalTitle": "Release Dates for the ISM Manufacturing and Services PMI Reports"
+        },
+        {
+          "name": "纽约联储",
+          "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+          "originalTitle": "Economic Indicators Calendar – December 2026"
+        }
+      ]
+    }
+  ]
+}

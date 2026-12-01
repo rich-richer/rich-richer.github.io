@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-11-30",
+  "generatedAt": "2026-12-01T13:27:16+08:00",
+  "coverage": {
+    "start": "2026-11-23T23:59:59+08:00",
+    "end": "2026-11-30T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "nvidia-generalized-tensor-parallelism",
+      "title": "英伟达细化跨卡通信，实测万亿参数模型训练吞吐",
+      "brief": "把参数聚合从整个 Transformer 块细化到单次矩阵乘法，英伟达报告在 12,288 块 GPU 上达到每秒 13.0 百亿亿次模型浮点运算。",
+      "summary": "本周，大模型研发的进展集中在训练通信、长上下文解码和代理记忆。英伟达训练实验表明，调整跨卡通信的粒度可以同时影响显存峰值和训练吞吐。11 月 24 日，英伟达 Shiqing Fan 等在 arXiv 提交预印本《泛化张量并行：面向万亿参数大模型训练》（Generalized Tensor Parallelism: Powering Trillion-Parameter LLM Training at 10+ EFLOP/s）。研究把数据、张量、序列、上下文并行和完全分片数据并行纳入同一种线性层表示，并把参数聚合的调度粒度细化到单次矩阵乘法。在 12,288 块 GB300 GPU 上，团队用其内部 2 万亿参数混合专家模型测得13.0 EFLOP/s 的模型浮点运算吞吐，弱扩展效率为 98%。数字属于作者指定模型与集群上的实测，计算量按模型运算口径估算，其他模型和硬件的收益仍待验证。",
+      "category": "本周重要论文",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "训练系统的通信调度可以直接用于理解万亿参数模型扩展，论文同时给出吞吐、扩展效率与实验集群规模。"
+      },
+      "sources": [
+        {
+          "name": "arXiv · NVIDIA",
+          "url": "https://arxiv.org/abs/2611.32057",
+          "originalTitle": "Generalized Tensor Parallelism: Powering Trillion-Parameter LLM Training at 10+ EFLOP/s",
+          "publishedAt": "2026-11-24T06:45:36Z"
+        },
+        {
+          "name": "NVIDIA · Megatron-LM",
+          "url": "https://github.com/NVIDIA/Megatron-LM",
+          "originalTitle": "Megatron-LM"
+        }
+      ]
+    },
+    {
+      "id": "tencent-dfly2-sparse-speculative-decoding",
+      "title": "腾讯 DFly2 让长上下文推理共享稀疏注意力",
+      "brief": "草稿模型复用目标模型选中的历史位置和注意力缓存，减少重复计算。对部署采用稀疏注意力的模型，可用于提高高并发下的吞吐。",
+      "summary": "11 月 26 日，腾讯 Hong Liu 等的 arXiv 预印本《DFly2：共享目标模型的稀疏注意力以加速长上下文投机解码》（DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity）公开。投机解码由草稿模型先提出一段候选词元，再由目标模型批量验证。DFly2 让草稿模型复用目标模型挑出的历史位置及对应的键值缓存，在长上下文中减少重复检索和读取。腾讯报告，在 DS-V4.1-Flash 的高并发实验中，两个 64K 上下文数据集的总吞吐分别提升 62% 和 81%，每个用户的解码速度持平。实验收益与并发规模和上下文长度有关，方案所依赖的目标模型原生具备稀疏注意力。",
+      "category": "推理与部署",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "把推理优化落实到长上下文和高并发这两个部署条件，并有预印本和团队项目交叉核对。"
+      },
+      "sources": [
+        {
+          "name": "arXiv · Tencent",
+          "url": "https://arxiv.org/abs/2611.34776",
+          "originalTitle": "DFly2: Turbocharging Long-Context Speculative Decoding by Sharing the Target's Sparsity",
+          "publishedAt": "2026-11-25T17:37:49Z"
+        },
+        {
+          "name": "Tencent · AngelSpec",
+          "url": "https://github.com/Tencent/AngelSpec",
+          "originalTitle": "Tencent/AngelSpec"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-model-driven-context-management",
+      "title": "英伟达测试由模型自行决定何时压缩上下文",
+      "brief": "让模型决定何时压缩记录、保留哪些线索，同样的上下文预算下可能完成更多长任务，收益取决于模型和任务。",
+      "summary": "11 月 25 日，英伟达 Alessio Devoto 等提交 arXiv 预印本《让模型自行管理上下文：现状如何》（Letting Models Manage Their Own Context: Where We Stand）。研究团队给代理提供上下文管理接口，由模型决定压缩的时机和要保留的信息，再与运行框架自动压缩的做法对照。在文档研究基准 OfficeQA Pro v2 的 32K 预算下，GPT‑6.1 Sol 的答对率从 21% 升至 56%，不同模型对这种控制方式的反应有所差异。研究还考察了机器学习任务，实验用人为缩小可用窗口的方法模拟长任务中的容量压力。结果能帮助评估代理如何保存任务记录，真实长流程中的收益仍需验证。",
+      "category": "智能体与应用",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "将代理的上下文管理问题变成同预算下可比较的实验，说明文档研究代理可能获益的条件。"
+      },
+      "sources": [
+        {
+          "name": "arXiv · NVIDIA",
+          "url": "https://arxiv.org/abs/2611.34147",
+          "originalTitle": "Letting Models Manage Their Own Context: Where We Stand",
+          "publishedAt": "2026-11-25T10:44:04Z"
+        }
+      ]
+    },
+    {
+      "id": "dreamcatcher-video-stream-memory",
+      "title": "Dreamcatcher 用预测误差筛选视频记忆",
+      "brief": "视频模型保留更多出乎预测的画面信息，并给普通片段留出覆盖，在长视频问答实验中减少了回答阶段的输入。",
+      "summary": "11 月 24 日，卡内基梅隆大学、西北大学和伊利诺伊大学厄巴纳－香槟分校的 Jinxi He 等提交 arXiv 预印本《Dreamcatcher：记住视频流中世界模型预料之外的内容》（Dreamcatcher: Remembering What Surprises a World Model in Video Streams）。方法用固定权重的视频世界模型预测后续画面特征，优先保留误差大的视觉词元，同时保留对整段视频的覆盖。以 Qwen3.8‑27B 作答时，作者在 OVO-Bench 上报告 78.9% 的得分。每秒采样一帧时，三种 Qwen 模型在回答阶段使用的输入词元减少逾八成。方法增加了前端预测开销，预测误差能否识别变化微小、与问题高度相关的画面仍待验证。",
+      "category": "本周重要论文",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "在视频问答中检验记忆筛选依据，让读者区分回答阶段的节省和视频预处理的额外成本。"
+      },
+      "sources": [
+        {
+          "name": "arXiv · CMU / Northwestern / UIUC",
+          "url": "https://arxiv.org/abs/2611.31765",
+          "originalTitle": "Dreamcatcher: Remembering What Surprises a World Model in Video Streams",
+          "publishedAt": "2026-11-24T01:15:41Z"
+        }
+      ]
+    },
+    {
+      "id": "sakana-namazu-small-post-training",
+      "title": "Sakana 展示日语模型后训练结果",
+      "brief": "Sakana 在英伟达基础模型上继续训练，面向日语和日本本地工作流，首轮比较来自团队内部基准。",
+      "summary": "11 月 25 日，Sakana AI 公布 Namazu Small 的训练结果。团队从英伟达 Nemotron 3 Nano 的基础模型出发，经继续预训练和后训练，把这个总参数量约 300 亿的模型用于日语及日本本地工作流。团队公布的 25 项内部基准中，Namazu Small 的平均成绩高于他们比较的同尺寸 Nano 和 1,200 亿参数 Super 的后训练版本；依靠模型内部知识直接作答时，改进较有限。这组结果反映的是团队所选任务和对照模型，部署信息预计 12 月上半月公布，截至截稿免费权重发布未获确认。",
+      "category": "后训练与对齐",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "有公开训练起点和内部比较，适合跟踪地区语言适配，评测结果需按任务与数据范围解读。"
+      },
+      "sources": [
+        {
+          "name": "Sakana AI",
+          "url": "https://sakana.ai/namazu-small/",
+          "originalTitle": "Sakana Namazu Small"
+        }
+      ]
+    },
+    {
+      "id": "inclusionai-ming-image-02-design-weights",
+      "title": "蚂蚁开放 Ming-Image 的图文设计权重",
+      "brief": "Ming-Image-0.2-Design 公开权重并采用 MIT 许可，模型卡列出的改进集中在版式、光照和图中文字。",
+      "summary": "11 月 25 日，蚂蚁集团 inclusionAI 在 Hugging Face 上传 Ming-Image-0.2-Design 的模型权重，采用 MIT 许可。模型面向文生图和平面设计，模型卡标注其中扩散 Transformer 主干为 60 亿参数。团队把版式、光照和图中文字表现列为改进，模型页已有权重文件与运行说明，读者可以在相同提示词下核对生成效果。模型卡把可输出图层的 0.2 Layer 权重列为后续计划，本期开放的是 Design 权重。图中文字的准确性与复杂版式的稳定性仍需通过实际素材验证。",
+      "category": "开放权重模型",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "权重文件、模型卡、许可和上传时间均可追溯，当前设计用途与后续可分层版本有明确边界。"
+      },
+      "sources": [
+        {
+          "name": "Hugging Face · inclusionAI",
+          "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+          "originalTitle": "Ming-Image-0.2-Design"
+        },
+        {
+          "name": "Hugging Face · inclusionAI",
+          "url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design/commit/675d9c3c3143ebece150b0b04b08f5edf0af80e4",
+          "originalTitle": "Ming-Image-0.2-Design model upload",
+          "publishedAt": "2026-11-25T12:52:53Z"
+        }
+      ]
+    },
+    {
+      "id": "classic-paper-alexnet-imagenet",
+      "title": "经典论文回顾｜AlexNet 改写图像分类纪录",
+      "brief": "2012 年，AlexNet 把深层卷积网络、GPU 训练和大规模标注数据结合起来，显著降低了图像分类竞赛的错误率。",
+      "summary": "第 8 篇经典论文是多伦多大学 Alex Krizhevsky、Ilya Sutskever 和 Geoffrey E. Hinton 在 2012 年 NIPS 发表的《用深度卷积网络对 ImageNet 图像分类》（ImageNet Classification with Deep Convolutional Neural Networks）。研究用两块 GPU 训练五个卷积层和三个全连接层，使用修正线性单元、数据增强和随机失活来加快训练并减少过拟合。参赛版本在 ILSVRC 2012 的前五错误率为 15.3%，第二名为 26.2%。前五错误率指正确标签没有出现在模型前五项预测中的比例。这项结果让研究界看到大规模监督训练对物体分类的作用，结论来自有标注的固定类别基准。",
+      "category": "经典论文回顾",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "承接深层置信网络的历史脉络，讲清深层卷积网络如何在大规模有标签图像分类基准上取得突破。"
+      },
+      "sources": [
+        {
+          "name": "NeurIPS 论文集",
+          "url": "https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+          "originalTitle": "ImageNet Classification with Deep Convolutional Neural Networks"
+        },
+        {
+          "name": "AIggy · AI 论文目录",
+          "url": "https://github.com/rich-richer/rich-richer.github.io/blob/main/editorial/paper-catalog.md",
+          "originalTitle": "AI 论文目录"
+        }
+      ]
+    }
+  ]
+}

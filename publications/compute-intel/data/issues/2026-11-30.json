@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-11-30",
+  "generatedAt": "2026-12-01T13:27:16+08:00",
+  "coverage": {
+    "start": "2026-11-27T00:00:00+08:00",
+    "end": "2026-11-30T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "power-responsibility-and-flexibility-guide",
+      "title": "今日导读：算力接电要算清配套",
+      "brief": "接电评估同时落在大负荷成本、储能时长和送出工程上。园区交付能力需要逐项核验。",
+      "summary": "今日主线：算力供电开始逐项核算配套。\n导读：①安大略省发布数据中心接网手册，拟为超过1兆瓦的数据中心新设费率类别。\n②马来西亚国家能源公司与谷歌签署清洁能源合作备忘录，将评估场内和离网供电方案。\n③安徽披露淮南数据中心7兆瓦、42兆瓦时液流储能项目的主体设备基础接近完工。\n④辽宁公示丹东海上风电±500千伏送出工程拟审批意见。\n今日一句话：机房可以分期上线，扩网责任、备用能力和送出路径也需要分期落实。",
+      "category": "今日导读",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "从接网成本、供电评估、储能建设和海风送出四个角度概括本期。"
+      },
+      "sources": [
+        {
+          "name": "本期·安大略接网手册",
+          "url": "https://rich-richer.github.io/p/compute-intel/?date=2026-11-30#ontario-data-centre-connection-playbook"
+        },
+        {
+          "name": "本期·淮南数据中心液流储能",
+          "url": "https://rich-richer.github.io/p/compute-intel/?date=2026-11-30#huainan-data-centre-flow-battery-progress"
+        },
+        {
+          "name": "本期·丹东海风送出拟审批",
+          "url": "https://rich-richer.github.io/p/compute-intel/?date=2026-11-30#dandong-dd2-transmission-eia"
+        }
+      ]
+    },
+    {
+      "id": "ontario-data-centre-connection-playbook",
+      "title": "安大略发布数据中心接网手册",
+      "brief": "安大略拟对超1兆瓦数据中心单设费率类别。意义：电网投入、接入可行性和成本回收同时评估。",
+      "summary": "加拿大安大略省11月30日公布数据中心行动手册最终版，8月发布的初稿曾对外征求意见。手册写明，“数据中心必须支付全部电力成本”。由独立电力系统运营商（IESO）牵头的接网评估涵盖接入可行性、电网影响、成本回收及自备电源等安排，拟建用电规模超过50兆瓦的数据中心还将接受手册规定的战略优先评估。省政府拟为超过1兆瓦的新建和既有数据中心设置C类费率，对应示例为160加元/兆瓦时。手册称该费率示例基于2027至2028财年输电侧客户场景，实际费率和部分收费项目仍取决于立法后规则及监管程序，具体接入条件须一事一议核实。\n关键数字：1兆瓦（拟议C类门槛）｜50兆瓦（拟建项目战略评估界线）｜160加元/兆瓦时（示例费率）。\n意义：大型园区提出接入申请时，扩网方案和成本承担将影响项目交付与地方负荷增长。对辽宁的工业园区和智算设施而言，区分用电侧的合同需量、公共电网升级、备用电源和有效负荷曲线，有助于在同一口径比较项目成本，也能量化各类供电方案在极端工况下的可用性。\nEN: Data centres must pay the full cost of their electricity.",
+      "category": "海外",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "省政府公布正式手册原文，包含接网评估门槛与拟议收费口径。"
+      },
+      "sources": [
+        {
+          "name": "安大略省政府·数据中心手册原文",
+          "url": "https://www.ontario.ca/files/2026-11/medjct-data-centre-playbook-en-2026-11-30.pdf",
+          "originalTitle": "Data Centre Playbook"
+        },
+        {
+          "name": "CityNews Toronto·发布报道",
+          "url": "https://toronto.citynews.ca/2026/11/30/ontario-ai-data-centres-strategy-ford-government/?dark=&rssa=&zoom=3",
+          "originalTitle": "Ontario unveils AI strategy, new rules for data centres",
+          "publishedAt": "2026-11-30T09:36:00-05:00"
+        },
+        {
+          "name": "安大略省政府·当日发布公告",
+          "url": "https://news.ontario.ca/en/release/1008339/ontario_unveils_its_ai_industrial_strategy_and_data_centre_playbook",
+          "originalTitle": "Ontario Unveils its AI Industrial Strategy and Data Centre Playbook"
+        }
+      ]
+    },
+    {
+      "id": "tnb-google-malaysia-clean-power-mou",
+      "title": "谷歌与马来西亚国能评估数据中心供电",
+      "brief": "马来西亚国能与谷歌签署供电合作备忘录。意义：场外绿电和本地供电方案可以在同一阶段比较。",
+      "summary": "马来西亚国家能源公司（TNB）和谷歌11月30日宣布签署合作备忘录。TNB计划通过企业可再生能源供电计划（CRESS）开发场外新增可再生能源，以服务谷歌在当地的清洁电力需求。双方也将评估潜在数据中心内部或附近的发电选择，包括园区内自备和离网两类方案，公告称，这项评估“将确定适合的站址和发电选择，支持谷歌未来数据中心获得可靠、可持续的电力”。马来西亚能源委员会此前已在2024年为企业供电计划发布开放电网指引，11月又公布了该计划的太阳能指引。合作还包括用人工智能加强电网运行监测。公告没有给出新增装机量、具体站点或签约电价，项目商业条款须一事一议核实。\n关键数字：2024年（企业供电计划实施）｜2类（备忘录将评估的场内及离网配置）。\n意义：外购绿电可改善年度用能结构，园区附近的发电和储能方案则可以围绕各时段的机房负荷单独设计。辽宁若比较不同园区已有的风光资源、公共电网容量和自备电源方案，需要把合同购电量、现场备用能力和低风低光时段的可用功率分别列入测算，才能判断供电能否随负荷同步增加。\nEN: The assessment will identify suitable sites and power generation options to support reliable and sustainable electricity supply for Google's future data centers.",
+      "category": "海外",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "电网运营商公告同时列明场外企业绿电和园区发电评估，适合观察配套供电选择。"
+      },
+      "sources": [
+        {
+          "name": "马来西亚国家能源公司·合作公告",
+          "url": "https://www.tnb.com.my/announcements/tnb-and-google-partner-to-power-malaysias-digital-future-with-clean-energy",
+          "originalTitle": "TNB and Google Partner to Power Malaysia’s Digital Future with Clean Energy and AI"
+        },
+        {
+          "name": "马来西亚能源委员会·CRESS政策入口",
+          "url": "https://www.st.gov.my/sustainability/energy-transition-programmes/corporate-renewable-energy-supply-scheme/cress",
+          "originalTitle": "Corporate Renewable Energy Supply Scheme (CRESS)"
+        }
+      ]
+    },
+    {
+      "id": "mee-microcool-evaporative-cooling-disclosure",
+      "title": "美国工业雾化冷却厂商披露控股交易",
+      "brief": "Mee披露已控股MicroCool。意义：蒸发冷却的应用空间取决于环境湿度与项目用水条件。",
+      "summary": "美国加州工业冷却设备商Mee Industries于美东11月30日披露已收购MicroCool多数股权，并说明“交易已于2026年7月31日完成”。MicroCool将在现有厂址以MeeFog旗下品牌继续运营。两家公司原有业务涵盖工业环境调节、燃机进气冷却和数据中心加湿等，收购方称将合并面向不同规模用户的设备供应能力。按公司说明，高压雾化将水转成约10微米的液滴，通过蒸发降温和调节湿度。公告没有列出此项收购的价格，也没有给出新数据中心订单或第三方实测节电量。11月公告披露的是已完成的交易。\n关键数字：7月31日（实际完成交易）｜约10微米（公司说明的雾滴尺寸）。\n意义：机房辅助能耗与环境条件、控制系统和用水方式有关。蒸发预冷在合适温湿度下可以减少对机械制冷的需求，全年收益还要计入补水、处理和低温运行限制。辽宁园区的气候与工业水条件各不相同，比较工程方案可采用当地逐时温湿度和实际负荷，按季节核算能耗与用水的变化。\nEN: The transaction closed on July 31, 2026.",
+      "category": "海外",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "设备商当期公开披露交易与产品整合，给出冷却技术的市场动向。"
+      },
+      "sources": [
+        {
+          "name": "Mee Industries·企业新闻稿",
+          "url": "https://www.globenewswire.com/news-release/2026/11/30/3411944/0/en/mee-industries-inc-acquires-a-majority-stake-in-microcool-to-deliver-low-energy-fog-systems-for-cooling-from-power-plants-to-production-floors.html",
+          "originalTitle": "Mee Industries Inc. Acquires a Majority Stake in MicroCool, to Deliver Low-Energy Fog Systems for Cooling from Power Plants to Production Floors",
+          "publishedAt": "2026-11-30T08:48:00-05:00"
+        },
+        {
+          "name": "MicroCool·公司业务说明",
+          "url": "https://microcool.com/about-us/",
+          "originalTitle": "About Us"
+        }
+      ]
+    },
+    {
+      "id": "huainan-data-centre-flow-battery-progress",
+      "title": "淮南数据中心液流储能披露施工进度",
+      "brief": "淮南移动数据中心液流储能设备基础接近完工。意义：长时储能开始进入机房配套工程。",
+      "summary": "安徽省国资委11月27日通过国务院国资委网站披露安徽省能源集团项目进展。中国移动长三角（淮南）数据中心的全钒液流储能示范项目设计功率7兆瓦、储能容量42兆瓦时，主体设备基础已接近完工，计划2027年第一季度并网投产。按公开设计值折算，42兆瓦时除以7兆瓦约为6小时，实际满功率放电时长还受可用容量、安全约束及运行策略影响。同一通报披露，安徽长丰的100兆瓦、200兆瓦时独立储能电站目前完成约65%的土建工作量。淮南项目当前仍处于建设阶段，实际运行指标及并网日期有待后续调试和工程验收确认。\n关键数字：7兆瓦（功率）｜42兆瓦时（储能容量）｜2027年一季度（计划并网）。\n意义：当算力中心出现连续数小时的用电高峰，长时储能的价值来自可交付电量、放电时段和调度方式。辽宁园区有连续工业负荷和风光电源，机房侧储能可以与电网侧资源分别测算，重点看实际用电曲线、调度调用和备用场景，并根据建设与运维成本评价储能容量是否合适。",
+      "category": "中国",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "政府通报披露算力设施配储工程的施工节点、功率容量和计划并网时间。"
+      },
+      "sources": [
+        {
+          "name": "国务院国资委·安徽省国资委项目进展",
+          "url": "http://www.sasac.gov.cn/n2588025/n2588129/c36254017/content.html"
+        }
+      ]
+    },
+    {
+      "id": "chuan-yu-zang-rolling-power-trades",
+      "title": "川渝藏披露短周期电力交易进展",
+      "brief": "川渝藏多日交易成交近1.2亿千瓦时。意义：更短周期有助于调剂省间余缺。",
+      "summary": "华中能源监管局11月27日发布川渝藏省间中长期交易进展。当地6月15日起按自然日连续组织交易，累计达成54笔多日交易，成交近1.2亿千瓦时，规模同比增长138%。迎峰度夏期间，重庆富余电力支援四川和西藏昌都逾2500万千瓦时。10月23日，西南网调直调光伏场站和西藏用户首次达成短周期绿电交易。10月31日，重庆独立储能电站首次以新型经营主体身份达成送西藏交易。监管部门还披露注册经营主体超过2000家，按更宽口径统计的区内省间交易电量为260.6亿千瓦时。\n关键数字：54笔（多日交易笔数）｜近1.2亿千瓦时（多日成交）｜2500万千瓦时以上（度夏余电调剂）。\n意义：短周期交易允许用户在更接近交割时根据天气、需求和实际网架调整采购，也让储能作为经营主体参与调剂。东北电网已探索省间短周期绿电，川渝藏的跨省交易案例提供了多资源参与的参照。实际成交和结算仍取决于通道、时段和相应准入规则，跨省交易数据也要按品种核对。",
+      "category": "中国",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "监管机构披露多日交易、短周期绿电与独立储能入市的分项进度。"
+      },
+      "sources": [
+        {
+          "name": "华中能源监管局·市场运行披露",
+          "url": "https://hzj.nea.gov.cn/dtyw/jgdt/202611/t20261127_313307.html",
+          "publishedAt": "2026-11-27T16:31:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "nra-rail-lithium-storage-transport-plan",
+      "title": "四部门推进储能锂电池铁路运输试运",
+      "brief": "四部门提出到2027年力争打通储能锂电池铁路运输通道。意义：大件储能设备物流可增加选项。",
+      "summary": "国家铁路局、工业和信息化部、国家能源局与国铁集团11月30日公开关于提升锂电池铁路运输服务保障能力的意见。文件提出到2027年力争有效打通储能型锂电池铁路运输通道，并扩大动力型锂电池铁路运输规模。对于符合铁路车辆和装卸设备承载能力的既有储能型锂电池产品，文件要求指导运输企业制定方案并按铁路运输技术要求组织试运，同时推动储能柜产品规格适配铁路运输与装卸设备。该文件给出试运路径及政策目标，规模化运输还要依靠后续试运结果。某种电池或储能柜能否承运，仍须按产品条件和运输方案一事一议核实。\n关键数字：4家（联合发布单位）｜2027年（打通储能型锂电池运输通道的目标年）。\n意义：大型电池储能设备从工厂到站点涉及重量、尺寸、装卸、安全检查和短驳安排。若铁路试运成熟，远距离项目的运输选择会增多，制造商也可能按运输约束调整柜体尺寸与交付方式。辽宁装备制造与既有铁路物流网络并存，影响项目工期的仍是合规运力、终端接驳和站点吊装条件。",
+      "category": "中国",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "四部门政策原文给出储能柜试运与产品规格改进路径。"
+      },
+      "sources": [
+        {
+          "name": "国家铁路局·意见原文",
+          "url": "https://www.nra.gov.cn/xxgk/gkml/ztjg/gfzd/gfxw/zuti/jgzf/202611/t20261130_352431.shtml"
+        },
+        {
+          "name": "国家铁路局·答记者问",
+          "url": "https://www.nra.gov.cn/jglz/ysjg/fgys/202611/t20261130_352438.shtml"
+        }
+      ]
+    },
+    {
+      "id": "dandong-dd2-transmission-eia",
+      "title": "丹东海风500千伏送出工程环评公示",
+      "brief": "丹东海上风电送出工程进入环评拟审批公示。意义：海风发电与跨市输电工程需要同步排期。",
+      "summary": "辽宁省生态环境厅11月27日公示丹东海上风电（DD2）500千伏送出工程环境影响评价文件拟审批意见，公示期至12月3日。国网辽宁电力为建设单位，工程涉及丹东、大连、鞍山、辽阳四市。方案包括在东港新建±500千伏海缆转架空直流开关站，在辽阳市文圣区新建同电压等级换流站，并在灯塔市张台500千伏变电站扩建2回出线间隔。输电部分包含新建直流送出线路、换流站至张台站交流线路和既有线路改造。此次公示是环评程序中的拟审批环节，后续批复、开工与投运条件须一事一议核实。\n关键数字：±500千伏（直流送出等级）｜4市（工程涉及范围）｜2回（张台变出线间隔）。\n意义：海上电源建成后，电能进入负荷中心还取决于海陆线路、换流站和现有交流网的配套进度。辽宁沿海风电与内陆工业负荷的空间分布，使送出工程直接影响清洁电量能够在何处、何时使用。衡量未来供给时，项目规划、环评和实际投运是不同阶段，关键设备与送出线路仍要按同一时间表跟踪。",
+      "category": "辽宁",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "省级拟审批原文明确海风送出工程范围与接网工程内容。"
+      },
+      "sources": [
+        {
+          "name": "辽宁省生态环境厅·拟审批公示",
+          "url": "https://sthj.ln.gov.cn/sthj/zfxxgk/fdzdgknr/xzxkxxgk/czzj/zbcg/2026112716462521105/index.shtml"
+        },
+        {
+          "name": "辽宁省生态环境厅·环评受理",
+          "url": "https://sthj.ln.gov.cn/sthj/zfxxgk/fdzdgknr/xzxkxxgk/czzj/hbzxzjxm/2026092815144374769/index.shtml"
+        }
+      ]
+    },
+    {
+      "id": "liaoning-building-integrated-pv-standard",
+      "title": "辽宁光伏建筑一体化新规程实施",
+      "brief": "辽宁太阳能光伏与建筑一体化技术规程自11月30日实施。意义：分布式项目可更早纳入主体工程设计。",
+      "summary": "全国标准信息公共服务平台显示，推荐性地方标准《太阳能光伏与建筑一体化技术规程》（DB21/T 1792-2026）于10月30日发布，11月30日起实施。辽宁省市场监管局11月3日公开的第十二批地方标准通告把该规程列入同批发布的16项标准。该规程针对建筑光伏一体化，涵盖新建、改建、扩建建筑以及既有建筑增设系统相关的设计、施工、验收和运行维护。开发单位判断屋顶或建筑围护结构是否适合配置光伏时，还需核实建筑结构、消防、电气安全和并网条件。具体项目资质及并网容量须一事一议核实。\n关键数字：10月30日（标准发布日期）｜11月30日（实施日）｜16项（同批标准数量）。\n意义：建筑光伏的发电面积、接线和维护通道都与建筑本体有关，主体工程设计阶段决策可降低后续改造约束。辽宁工业园区与公共建筑的屋顶和负荷条件有差异，结合光伏规划和配网承载评估，能更清楚算出可行的建设容量、就地消纳比例及需向电网交付或采购的时段电量。",
+      "category": "辽宁",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "辽宁本地技术标准在截稿当日生效，工程适用范围与时间均可核对。"
+      },
+      "sources": [
+        {
+          "name": "全国标准信息公共服务平台·标准信息",
+          "url": "https://std.samr.gov.cn/db/search/stdDBDetailed?id=5F6E4880EC3C1BA3E06397BE0A0A442D"
+        },
+        {
+          "name": "辽宁省市场监督管理局·标准发布通告",
+          "url": "https://scjg.ln.gov.cn/scjdglj/fw/wyk/tbtg/bzxxtg/2026110313253953363/index.shtml"
+        }
+      ]
+    },
+    {
+      "id": "shenyang-virtual-power-plant-construction-notice",
+      "title": "沈阳数智能源虚拟电厂取得建设通知",
+      "brief": "沈阳数智能源取得虚拟电厂建设通知。意义：可调资源的计量、联调和响应能力将决定后续市场参与。",
+      "summary": "中国能源产业发展网11月28日转述《沈阳日报》对项目方的采访称，沈阳市属城投新能源集团旗下的沈阳数智能源发展有限公司近期纳入辽宁省售电公司目录，并取得虚拟电厂建设通知书。虚拟电厂拟通过数字平台聚合屋顶光伏、用户侧储能、充电设施和可调负荷等资源，让分散设备接受统一监测与调度。辽宁省发展改革委已发布虚拟电厂建设服务指南和接入技术管理规范。此次披露的是建设进展，公开报道未给出项目可调容量、实际响应时长或市场交易收入。项目能否进入相应市场，须按接网、验收及注册条件一事一议核实。\n关键数字：2项（已披露的售电目录与建设通知进展）｜4类（报道列举的潜在聚合资源）。\n意义：替用户购电有助于掌握负荷曲线，虚拟电厂真正能兑现的调节能力还需通过计量和响应测试验证。沈阳园区和产业负荷较多，空调、充电、储能和生产设备的可调时段不同，需要在同一平台识别后计算可承诺容量。盈利与履约还受市场品种、指令执行、用户响应和实际结算机制影响。",
+      "category": "辽宁",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "采访披露辽宁虚拟电厂新规落地后的建设节点，官方指南可交叉核对后续程序。"
+      },
+      "sources": [
+        {
+          "name": "中国能源产业发展网·转述沈阳日报",
+          "url": "https://www.ccedia.com/finance_detail/1576288545269350400.html",
+          "publishedAt": "2026-11-28T17:27:00+08:00"
+        },
+        {
+          "name": "辽宁省发展改革委·建设服务指南",
+          "url": "https://fgw.ln.gov.cn/fgw/zc/zxzc/2026101215252041391/index.shtml"
+        }
+      ]
+    }
+  ]
+}

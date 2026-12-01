@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-11-30",
+  "generatedAt": "2026-12-01T13:27:16+08:00",
+  "coverage": {
+    "start": "2026-11-26T23:59:59+08:00",
+    "end": "2026-11-30T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "bytedance-seed-audio-15",
+      "category": "AI科技",
+      "title": "字节跳动发布可按画面生成音轨的 Seed Audio 1.5",
+      "brief": "Seed Audio 1.5 支持视频参考和分轨导出，创作者可单独调整人声、音效和环境声。",
+      "summary": "字节跳动 11 月 30 日发布 Seed Audio 1.5。单独导出的音轨可分别修改，便于后期剪辑。新版本可按参考视频生成配乐、对白和音效，最长单次生成从约 2 分钟增至 6 分钟，支持 30 多种语言的视频配音。可在 Dreamina 查看入口，导出后逐轨核对画面与声音是否同步。\nEN: Seed Audio 1.5 takes video references, generates up to six minutes of audio per run, and separates dialogue, effects and ambience for editing.",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "视频参考与分轨导出改变后期制作流程，长度、语言覆盖和入口可查。"
+      },
+      "sources": [
+        {
+          "name": "字节跳动 Seed",
+          "url": "https://seed.bytedance.com/en/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production",
+          "originalTitle": "Introducing Seed Audio 1.5: Audio Creation for Professional Production"
+        },
+        {
+          "name": "字节跳动 Seed 中文",
+          "url": "https://seed.bytedance.com/zh/blog/introducing-seed-audio-1-5-audio-creation-for-professional-production?view_from=content_recommend",
+          "originalTitle": "从音频创作走向专业生产｜Seed Audio 1.5 正式发布"
+        }
+      ]
+    },
+    {
+      "id": "shenzhou-23-return-first-joint-mission",
+      "category": "科学",
+      "title": "神舟二十三号返回，完成首次中外联合飞行",
+      "brief": "神舟二十三号在东风着陆场着陆，中国载人航天首次中外航天员联合飞行完成。",
+      "summary": "北京时间 11 月 30 日 5:21，神舟二十三号返回舱在东风着陆场着陆，三名航天员随舱返回，其中包括在中国空间站驻留 5 天的巴基斯坦载荷专家穆罕默德·齐尚·阿里。两组航天员已于 11 月 28 日完成在轨交接，飞船于 11 月 29 日 23:42 撤离空间站。\nEN: Shenzhou-23 landed on Nov. 30, completing China’s first joint crewed flight with a foreign astronaut after the station handover.",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "跟进上期首次进驻天宫的新进展，官方通报确认交接、撤离与返回时点。"
+      },
+      "sources": [
+        {
+          "name": "中国载人航天工程网",
+          "url": "https://www.cmse.gov.cn/xwzx/202611/t20261130_57959.html",
+          "originalTitle": "神舟二十三号载人飞船返回舱成功着陆"
+        },
+        {
+          "name": "中国载人航天工程网",
+          "url": "https://www.cmse.gov.cn/xwzx/202611/t20261128_57909.html",
+          "originalTitle": "神舟二十三号和神舟二十四号航天员完成在轨交接"
+        },
+        {
+          "name": "中国载人航天工程网",
+          "url": "https://www.cmse.gov.cn/xwzx/202611/t20261129_57954.html",
+          "originalTitle": "神舟二十三号载人飞船顺利撤离空间站组合体"
+        }
+      ]
+    },
+    {
+      "id": "mistral-clipstral-multimodal-search",
+      "category": "AI科技",
+      "title": "Mistral 发布跨模态检索模型 Clipstral",
+      "brief": "Clipstral 将多语文本、图片和视频放在同一检索空间，素材库可以用一句话找片段。",
+      "summary": "Mistral 于北京时间 11 月 30 日晚发布 Clipstral。它将图片、短视频和多语文本转换到同一向量空间，参数约 12.4 亿。素材库可以按文字描述或示例图片检索内容，也可以用它做去重。权重和推理代码采用 Apache 2.0 许可，可先用自有素材验证检索效果。\nEN: Mistral released Clipstral, a 1.24B-parameter open-weight model for searching videos and images with multilingual text or visual queries.",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "面向素材检索这一明确用途，公开权重与许可证可直接核验。"
+      },
+      "sources": [
+        {
+          "name": "Mistral AI",
+          "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+          "originalTitle": "Introducing Mistral Multimodal Embed",
+          "publishedAt": "2026-11-30T12:00:18Z"
+        },
+        {
+          "name": "Mistral 模型卡",
+          "url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B",
+          "originalTitle": "Mistral-Multimodal-Embed-1B"
+        }
+      ]
+    },
+    {
+      "id": "tencent-chatterfly-voice-assistant",
+      "category": "AI科技",
+      "title": "腾讯发布语音助手 Chatterfly",
+      "brief": "Chatterfly 支持语音输入和文本润色，可把口述内容整理成纪要或汇报。",
+      "summary": "腾讯 11 月 30 日正式发布语音助手 Chatterfly。产品负责人介绍，工具可在说完后一次输出润色文本，并提供会议纪要、工作汇报等模板。可从官网下载对应版本，用一段短口述先核对信息有没有被改写。\nEN: Tencent launched Chatterfly, a voice assistant that turns dictated speech into polished notes, reports and other drafts.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "国内语音输入工具把口述和成稿放在同一个入口，自带场景化模板。"
+      },
+      "sources": [
+        {
+          "name": "腾讯 Chatterfly",
+          "url": "https://chatterfly.tencent.com/",
+          "originalTitle": "Chatterfly - 不必想好，开口就好"
+        },
+        {
+          "name": "每日经济新闻·产品负责人采访",
+          "url": "https://www.nbd.com.cn/articles/2026-11-30/4663465.html",
+          "originalTitle": "AI语音入口引大厂押注 腾讯Chatterfly想抢的不只输入法",
+          "publishedAt": "2026-11-30T22:41:19+08:00"
+        }
+      ]
+    },
+    {
+      "id": "ibm-granite-document-models",
+      "category": "AI科技",
+      "title": "IBM 发布 Granite 文档模型组合",
+      "brief": "IBM 的 Granite 新模型可转换整页文档、提取图表数据及按页面图像检索。",
+      "summary": "IBM 于北京时间 11 月 30 日晚发布 Granite 文档模型组合。Docling V2 保留页内阅读顺序和表格结构，Vision 5.0 用于提取图表和表单数据，Embedding Vision R2 用于按页面图像检索。三者采用 Apache 2.0 许可，可先用少量复杂页面评估转换结果。\nEN: IBM released open Granite models for converting full pages, extracting structured information and retrieving documents from page images.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "把文档转换、图表提取和检索拆为不同工具，有明确可验证的应用场景。"
+      },
+      "sources": [
+        {
+          "name": "IBM Research",
+          "url": "https://research.ibm.com/blog/new-granite-models-help-agents-put-enterprise-documents-to-work",
+          "originalTitle": "New Granite models help agents put enterprise documents to work",
+          "publishedAt": "2026-11-30T15:00:00Z"
+        },
+        {
+          "name": "IBM Granite",
+          "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+          "originalTitle": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+          "publishedAt": "2026-11-30T15:10:01.341Z"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-next-model-pretraining-delay",
+      "category": "AI安全观察",
+      "title": "Anthropic 推迟新模型预训练",
+      "brief": "阿莫迪称下一代模型预训练至少推迟六周，以加强模型安全和对齐。",
+      "summary": "Anthropic 首席执行官达里奥·阿莫迪 11 月 30 日发文称，下一代模型预训练（pretraining）由 11 月推迟至次年 1 月，至少延后六周，以改善模型权重保护和对齐。信息来自公司负责人对安全决策的披露，文中未公布产品上线日期或具体型号。\nEN: Anthropic’s CEO said the company delayed the next model’s pretraining by at least six weeks to strengthen security and alignment.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "前沿厂商披露因安全标准调整而推迟训练，明确区分训练节点与产品上线。"
+      },
+      "sources": [
+        {
+          "name": "达里奥·阿莫迪",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "originalTitle": "We Must Pace the Frontier, Part 2"
+        }
+      ]
+    },
+    {
+      "id": "china-november-pmi-industry-brief",
+      "category": "市场商业",
+      "title": "中国 11 月制造业 PMI 小幅回升",
+      "brief": "制造业 PMI 升至 49.4%，生产指数回到扩张区间，新订单指数仍偏弱。",
+      "summary": "国家统计局 11 月 30 日发布 11 月制造业采购经理指数，读数为 49.4%。从企业经营看，生产回到扩张区间，新订单与上月持平。景气读数和分项解读见金融与加密简报。\nEN: China’s manufacturing PMI edged up to 49.4. Production strengthened, while new orders remained flat on the survey measure.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "短引突出生产与订单的差异，完整宏观解读归金融刊。"
+      },
+      "sources": [
+        {
+          "name": "本站·金融与加密简报（完整报道）",
+          "url": "https://rich-richer.github.io/p/finance-crypto/?date=2026-11-30#china-november-pmi-2026"
+        },
+        {
+          "name": "国家统计局",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+          "originalTitle": "2026年11月中国采购经理指数运行情况",
+          "publishedAt": "2026-11-30T09:30:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "china-industrial-profits-january-october-2026",
+      "category": "市场商业",
+      "title": "中国前十月规上工业利润增 16%",
+      "brief": "前十个月规上工业企业利润同比增 16.0%，同期汽车制造业利润下降。",
+      "summary": "国家统计局 11 月 27 日发布数据，1 至 10 月全国规模以上工业企业利润总额为 67,373.6 亿元，按可比口径同比增长 16.0%。制造业利润增长 17.5%，其中计算机、通信和其他电子设备制造业利润同比翻倍，汽车制造业利润下降 26.0%。\nEN: China’s major industrial firms earned 16.0% more in January–October. Electronics manufacturing profits doubled, while auto profits fell 26.0%.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "官方分行业数据说明利润增速分布不均，补充工业景气的另一口径。"
+      },
+      "sources": [
+        {
+          "name": "国家统计局",
+          "url": "https://www.stats.gov.cn/xxgk/sjfb/zxfb2020/202611/t20261127_1965949.html",
+          "originalTitle": "2026年1—10月份全国规模以上工业企业利润增长16.0%"
+        }
+      ]
+    },
+    {
+      "id": "adobe-us-black-friday-online-2026",
+      "category": "市场商业",
+      "title": "美国黑五线上销售达 131 亿美元",
+      "brief": "Adobe Analytics 统计美国黑五线上消费同比增 11.1%，口径为线上支出。",
+      "summary": "Adobe Analytics 公布，美国当地时间 11 月 27 日黑色星期五线上消费约 131 亿美元，同比增长 11.1%。这一口径覆盖 Adobe 追踪的美国线上零售交易，可用来观察节日网购热度。\nEN: Adobe Analytics tracked $13.1 billion in U.S. online spending on Black Friday, up 11.1% year on year.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "单日实际额和统计口径清楚，便于观察节日线上消费。"
+      },
+      "sources": [
+        {
+          "name": "Adobe Analytics",
+          "url": "https://business.adobe.com/resources/holiday-shopping-report.html",
+          "originalTitle": "2026 Holiday Shopping Trends: Actuals"
+        }
+      ]
+    },
+    {
+      "id": "instagram-for-tv-india",
+      "category": "创作者平台",
+      "title": "Instagram 预告电视版进入印度",
+      "brief": "Meta 将把 Instagram 电视版带到印度，支持横屏 Reels 和手机投屏。",
+      "summary": "Meta 11 月 27 日在孟买创作者活动上宣布，Instagram 电视版将陆续登陆印度的部分 Apple TV、Fire TV 和 Google TV 设备。平台称电视端支持横屏 Reels、遥控器浏览和手机投屏，功能随设备和推送进度而异。\nEN: Meta announced Instagram for TV for India, with widescreen Reels and phone casting on supported devices as the rollout progresses.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "创作者短视频的分发场景扩展到电视，适用市场与设备范围有明确说明。"
+      },
+      "sources": [
+        {
+          "name": "Meta Newsroom",
+          "url": "https://about.fb.com/news/2026/11/instagram-for-tv-comes-to-india-introducing-new-ways-to-watch-reels-together/",
+          "originalTitle": "Instagram for TV Comes to India, Introducing New Ways to Watch Reels Together",
+          "publishedAt": "2026-11-27T12:33:00Z"
+        }
+      ]
+    },
+    {
+      "id": "global-canopy-atlas-lidar",
+      "category": "科学",
+      "title": "全球树冠图集汇集三维激光测绘",
+      "brief": "全球树冠图集汇集约 3500 次机载测绘，覆盖 56 个国家的林地和其他木本生态系统。",
+      "summary": "布里斯托大学等机构 11 月 27 日发布全球树冠图集（Global Canopy Atlas），将约 3500 次机载激光雷达（LiDAR）测绘整理为可比较的三维数据，覆盖 56 个国家、550 多万公顷。它可用于核对卫星推算的树冠高度，也支持比较多次测绘之间的植被变化。\nEN: The Global Canopy Atlas combines roughly 3,500 airborne lidar surveys covering more than 5.5 million hectares across 56 countries.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "长期分散的森林三维测量统一后，可用于跨地区比较和卫星数据校验。"
+      },
+      "sources": [
+        {
+          "name": "布里斯托大学",
+          "url": "https://www.bristol.ac.uk/news/2026/november/groundbreaking-study-puts-global-forest-structures-in-laser-focus.html",
+          "originalTitle": "Groundbreaking study puts global forest structures in laser focus"
+        }
+      ]
+    },
+    {
+      "id": "reading-cloud-top-charge-droplets",
+      "category": "科学",
+      "title": "观测发现层云云滴大小与电荷相关",
+      "brief": "英国团队在一次飞机与气球联合观测中发现，云顶电荷较多时云滴往往更大。",
+      "summary": "雷丁大学团队 11 月 27 日发表研究，利用飞机和气象气球对英格兰南部同一片层云交叉观测。测得的电荷范围内，云滴大小变化约 10%，云顶电荷越多的样本往往云滴越大。这次观测记录的是相关性，后续还需用更多地点和云层验证。\nEN: A Reading-led study linked higher cloud-top charge with larger droplets during a joint aircraft and balloon campaign in southern England.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "同步观测补充了电荷和云滴的数据，同时保留单次观测的证据限制。"
+      },
+      "sources": [
+        {
+          "name": "雷丁大学",
+          "url": "https://www.reading.ac.uk/news/2026/Research-News/Rollercoaster-FAAM-flight-reveals-hidden-electricity-in-clouds",
+          "originalTitle": "Rollercoaster flight reveals hidden electricity in clouds"
+        }
+      ]
+    }
+  ]
+}

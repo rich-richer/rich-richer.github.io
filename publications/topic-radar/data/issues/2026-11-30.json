@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-11-30",
+  "generatedAt": "2026-12-01T13:27:16+08:00",
+  "coverage": {
+    "start": "2026-11-26T23:59:59+08:00",
+    "end": "2026-11-30T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "unitree-agt-clip-resurfaces",
+      "title": "宇树机器人旧视频为什么又上热搜",
+      "brief": "宇树机器人登上微博热搜，决赛原片来自9月。用双时间线拆解旧片回热。",
+      "summary": "11月29日，宇树机器人闯进《美国达人秀》决赛的话题上了微博热搜，节目方的决赛视频实际在9月发布。短片可以把首发日期、二次传播日期并排标出来，30秒讲清两者的关系。11月29日08时微博历史快照记录该话题排名第5。12月1日13:19复核，节目方YouTube原片累计897,992次观看，这是原片累计值。分析：整齐的人机编舞给短片提供了直观画面，具体回热原因尚无公开数据。B站长视频可按出场、换位和收尾读舞台效果，区分镜头里看得到的动作与节目方未公开的控制细节。",
+      "category": "国内",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "有可回溯的上榜时间和节目原片，可以用一个案例示范如何确认热搜所指事件的实际日期。"
+      },
+      "sources": [
+        {
+          "name": "America’s Got Talent（YouTube）",
+          "url": "https://www.youtube.com/watch?v=hwV561PU4Ho",
+          "originalTitle": "Unitree Brings Humans And Robots Together For A SPELLBINDING Performance | The Final | AGT 2026",
+          "publishedAt": "2026-09-22T20:42:32-07:00"
+        },
+        {
+          "name": "微博话题·宇树机器人杀进美国达人秀总决赛",
+          "url": "https://s.weibo.com/weibo?q=%23%E5%AE%87%E6%A0%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9D%80%E8%BF%9B%E7%BE%8E%E5%9B%BD%E8%BE%BE%E4%BA%BA%E7%A7%80%E6%80%BB%E5%86%B3%E8%B5%9B%23",
+          "via": {
+            "name": "微博热搜 11 月 29 日 08 时历史存档",
+            "url": "https://weibo.8void.com/posts/29536"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shenzhou-key-handover-angle",
+      "title": "从一把钥匙讲神舟乘组交接",
+      "brief": "两个乘组在轨移交空间站钥匙。短视频可按交接、离站、回家三个时间点讲清人员安排。",
+      "summary": "神舟二十三号和二十四号乘组11月28日在轨交接，后续返回进展见本站双语每日新闻。11月29日08时微博历史快照中，「神23神24在轨交接」排第3。分析：交钥匙的画面直观，新乘组到站、正式交接和旧乘组返回却分在不同日期。抖音短视频可以用三张日期卡解释各阶段发生了什么。微博图文可按工程办公室通报画出各阶段的乘组变化，帮助读者分清飞船名称与航天员实际搭乘安排。",
+      "category": "国内",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "事件一手通报与有时间点的榜单都能复核，画面可自然引出读者容易混淆的乘组与飞船时间线。"
+      },
+      "sources": [
+        {
+          "name": "本站·双语每日新闻（完整报道）",
+          "url": "https://rich-richer.github.io/p/daily-news/?date=2026-11-30#shenzhou-23-return-first-joint-mission"
+        },
+        {
+          "name": "中国载人航天工程网",
+          "url": "https://www.cmse.gov.cn/xwzx/202611/t20261128_57909.html"
+        },
+        {
+          "name": "微博话题·神23神24在轨交接",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%A5%9E23%E7%A5%9E24%E5%9C%A8%E8%BD%A8%E4%BA%A4%E6%8E%A5%23",
+          "via": {
+            "name": "微博热搜 11 月 29 日 08 时历史存档",
+            "url": "https://weibo.8void.com/posts/29536"
+          }
+        }
+      ]
+    },
+    {
+      "id": "rocket-lab-radar-launch-replay",
+      "title": "一场发射直播怎样讲清遥感用途",
+      "brief": "Rocket Lab为日本客户送一颗遥感卫星入轨。选题可从发射镜头切换到卫星如何服务城市与救灾。",
+      "summary": "北京时间11月27日08:15，Rocket Lab为日本商业星座运营方Synspective发射一颗地球观测卫星。12月1日13:19复核，Rocket Lab的YouTube直播回放有46,081次观看，统计是单条回放累计值。分析：任务视频有明确的发射节点，卫星用途还能延伸到城市规划、基础设施监测和灾害应对。YouTube短片可用一张自绘图解释云层为何会挡住普通光学画面，再用民用遥感的应用场景收尾。B站长视频可分别展示卫星进入轨道与地面客户获得数据的环节，解释二者间还要经过观测与处理。",
+      "category": "海外",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "官方任务页与完整直播回放可对应，适合将发射画面延伸到公众关心的民用遥感应用。"
+      },
+      "sources": [
+        {
+          "name": "Rocket Lab",
+          "url": "https://rocketlabcorp.com/missions/launches/night-owls-never-sleep/",
+          "originalTitle": "Night Owls Never Sleep"
+        },
+        {
+          "name": "Rocket Lab（YouTube）",
+          "url": "https://www.youtube.com/watch?v=p75NOkFoyXs",
+          "originalTitle": "Rocket Lab Launch - Night Owls Never Sleep",
+          "publishedAt": "2026-11-26T16:29:03-08:00"
+        }
+      ]
+    }
+  ]
+}
