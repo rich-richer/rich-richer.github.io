@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T15:32:30+08:00",
+  "coverage": {
+    "start": "2026-11-26T15:32:30+08:00",
+    "end": "2026-12-03T15:32:30+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "warren-buffett-berkshire-passing",
+      "title": "巴菲特：伯克希尔宣布其辞世，享年96岁",
+      "brief": "伯克希尔公告巴菲特辞世。公司年内已分别完成首席执行官与董事长交接。",
+      "summary": "美国中部时间12月1日，伯克希尔·哈撒韦宣布名誉董事长沃伦·巴菲特辞世，享年96岁。公司的经营管理与董事会领导已分两步交接。格雷格·阿贝尔1月1日起出任总裁兼首席执行官，霍华德·巴菲特9月由董事会选为董事长。当时沃伦·巴菲特转任名誉董事长并继续担任董事。阿贝尔在附于公告的悼文中回顾了巴菲特任内的经营与资本配置。公司表示将于下次年度股东大会举行纪念。",
+      "category": "金融与加密",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "以公司原始公告和交接文件核对辞世与公司治理时间线。"
+      },
+      "sources": [
+        {
+          "name": "伯克希尔·哈撒韦公告",
+          "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+          "originalTitle": "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus"
+        },
+        {
+          "name": "伯克希尔·哈撒韦董事会公告",
+          "url": "https://www.berkshirehathaway.com/news/sep1826.pdf",
+          "originalTitle": "Warren E. Buffett Becomes Chairman Emeritus, Remains Director; Howard G. Buffett Elected Chairman"
+        },
+        {
+          "name": "伯克希尔·哈撒韦2026年代理声明",
+          "url": "https://www.berkshirehathaway.com/meet01/2026proxystatement.pdf",
+          "originalTitle": "Berkshire Hathaway Inc. 2026 Proxy Statement"
+        }
+      ]
+    },
+    {
+      "id": "jensen-huang-congress-december-hearings",
+      "title": "黄仁勋：接受众院问询，列为参院听证证人",
+      "brief": "黄仁勋12月1日接受众院委员会问询。参院银行委员会另安排出口管制公开听证。",
+      "summary": "美国众议院情报委员会12月2日公开的函件确认，黄仁勋已于美东12月1日接受众议院外交事务委员会及中国问题特别委员会的闭门问询，并请他12月9日出席另一场闭门听证。参议院银行委员会另公布出口管制公开听证，列黄仁勋为证人，安排在美东12月3日10:00，即北京时间12月3日23:00。截至本期，这场公开听证尚未召开。公开文件可确认问询程序与后续安排，委员会尚未发布最终结论。",
+      "category": "AI 产业",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "来自两院委员会的公开文件确认程序进度和接下来所定日期。"
+      },
+      "sources": [
+        {
+          "name": "美国众议院情报委员会",
+          "url": "https://intelligence.house.gov/2026/12/02/crawford-requests-nvidias-jensen-huang-appear-for-classified-hearing-before-house-intel-committee/",
+          "originalTitle": "Crawford Requests NVIDIA’s Jensen Huang Appear for Classified Hearing Before House Intel Committee"
+        },
+        {
+          "name": "美国参议院银行委员会",
+          "url": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+          "originalTitle": "Protecting America’s AI Advantage: Oversight of U.S. Export Controls"
+        }
+      ]
+    },
+    {
+      "id": "sam-altman-shared-ai-safeguards",
+      "title": "奥尔特曼：主张为先进AI设共同安全门槛",
+      "brief": "奥尔特曼与布罗克曼提出，能力跨过不同门槛前，开发方应证明保护措施足够。",
+      "summary": "OpenAI官网标注11月30日，萨姆·奥尔特曼与格雷格·布罗克曼等联名提出两项原则。一是随人类能力和安全技术变化，调整对超智能能力的限制。二是模型跨过一档能力门槛前，开发方应先证明有足够的安全措施。文中将运行是否可被监督列为最早应评估的条件之一，并希望各开发方采用共用标准。两人提出的是治理主张，截至本期尚无共同采纳或实施时间表。",
+      "category": "AI 产业",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "联名原文提出分阶段评估的治理主张，可直接对照原文。"
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+          "originalTitle": "People must remain in control of the future"
+        }
+      ]
+    },
+    {
+      "id": "elon-musk-spacex-nvidia-orbital-computing",
+      "title": "马斯克：SpaceX 与英伟达公布轨道算力合作",
+      "brief": "英伟达公布为轨道算力设计的平台，并把2027年列为计划发射时间。",
+      "summary": "美东12月1日，英伟达在华盛顿GTC公布与SpaceX合作设计的Kyber Galaxy轨道计算平台。马斯克在企业公告中把Starmind卫星的部署规模与发射系统可重复使用能力联系起来。英伟达将首批硬件的计划发射时间表述为2027年，并提到在轨处理地球观测数据等应用。当前的公开材料说明了双方合作和路线图，尚未提供实际在轨运行数据。项目的商业可行性仍取决于发射与长期运行成本。",
+      "category": "AI 产业",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "马斯克在合作方投资者公告具名表态，产品与部署节奏分别有出处。"
+      },
+      "sources": [
+        {
+          "name": "英伟达投资者关系",
+          "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Launches-Vera-Rubin-NVL72-Space-Computing-Platform-in-Partnership-With-SpaceX/default.aspx",
+          "originalTitle": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX"
+        },
+        {
+          "name": "英伟达 GTC 官方纪要",
+          "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+          "originalTitle": "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit"
+        }
+      ]
+    },
+    {
+      "id": "dario-amodei-frontier-model-waiting-period",
+      "title": "阿莫迪：公布前沿模型使用等待期试验",
+      "brief": "阿莫迪称公司将试行14天等待期，范围是用新模型做提升后续模型能力的研究。",
+      "summary": "阿莫迪在11月30日的公开文章中称，Anthropic将试行14天等待期：新模型推进能力前沿后，暂缓把它用于提升后续模型能力的研发。按文中说明，在确认内部可安全使用后，安全、对齐等工作仍可开展。下一代模型预训练延期的背景见本站11月30日双语每日新闻。等待期的适用范围和后续调整仍以公司公开更新为准。",
+      "category": "AI 产业",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "记录负责人的新治理试验，以本站已发表条目交代同文公布的训练延期。"
+      },
+      "sources": [
+        {
+          "name": "本站·双语每日新闻（完整报道）",
+          "url": "https://rich-richer.github.io/p/daily-news/?date=2026-11-30#anthropic-next-model-pretraining-delay"
+        },
+        {
+          "name": "达里奥·阿莫迪个人网站",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "originalTitle": "We Must Pace the Frontier, Part 2"
+        }
+      ]
+    }
+  ]
+}

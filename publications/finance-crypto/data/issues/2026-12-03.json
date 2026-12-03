@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T15:32:30+08:00",
+  "coverage": {
+    "start": "2026-11-30T23:59:59+08:00",
+    "end": "2026-12-03T15:32:30+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "us-adp-private-employment-november",
+      "title": "ADP估算美国11月私人部门净增7.6万岗位",
+      "brief": "ADP估算美国11月私人部门净增7.6万岗位，其中服务业增加7.3万。10月增幅经修订为6.7万。",
+      "summary": "本刊仅供学习，不构成投资建议；投资有风险。本期主线：美国私人部门岗位继续增加，增量集中在服务业。北京时间12月2日21:15，ADP研究机构与斯坦福数字经济实验室公布11月估算，私人部门净增7.6万岗位，10月经修订为6.7万。服务业增加7.3万，其中教育和医疗服务增加4万，制造业减少5000。该报告基于ADP经处理的薪资记录，覆盖口径为私人部门。与美国劳工统计局的月度就业报告对照时，还要核查样本、覆盖范围及修订情况。",
+      "category": "金融要闻",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "用数据发布方的行业分项和修订值说明私人就业变化。"
+      },
+      "sources": [
+        {
+          "name": "ADP Research",
+          "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76%2C000-Jobs-in-November",
+          "originalTitle": "ADP National Employment Report: Private-Sector Employment Increased by 76,000 Jobs in November",
+          "publishedAt": "2026-12-02T08:15:00-05:00"
+        },
+        {
+          "name": "芝商所经济日历",
+          "url": "https://www.cmegroup.com/education/events/econoday/671135",
+          "originalTitle": "US: ADP Employment Report"
+        }
+      ]
+    },
+    {
+      "id": "hong-kong-virtual-asset-services-bill-dec-2",
+      "title": "香港动议二读虚拟资产服务修订草案",
+      "brief": "香港政府建议将虚拟资产交易、提供意见、管理和托管纳入发牌或注册范围。12月2日，政府在立法会动议二读。",
+      "summary": "香港财经事务及库务局局长12月2日在立法会动议二读《2026年虚拟资产服务法例（修订）条例草案》。草案建议把交易、提供意见、管理和托管四类服务纳入发牌或注册制度。香港证监会拟制定标准、监管持牌机构，香港金管局拟前线监管已注册的银行和储值支付工具持牌人。对托管服务，草案重点处理客户资产控制凭证即私钥（private key）的保管风险。截至本期截稿，这些安排仍属草案内容，具体生效日期有待确定。",
+      "category": "数字货币与区块链",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "关注香港虚拟资产牌照制度的实际立法进度、适用服务和监管职责。"
+      },
+      "sources": [
+        {
+          "name": "香港特区政府二读发言",
+          "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200402.htm",
+          "publishedAt": "2026-12-02T14:25:00+08:00"
+        },
+        {
+          "name": "香港特区政府立法会书面答复",
+          "url": "https://www.info.gov.hk/gia/general/202612/02/P2026120200251.htm"
+        }
+      ]
+    },
+    {
+      "id": "euro-area-november-hicp-flash",
+      "title": "欧元区11月通胀初值降至3.7%",
+      "brief": "欧元区11月物价同比涨幅初值为3.7%，低于10月的4.0%。能源同比涨幅从21.0%降至18.1%。",
+      "summary": "欧盟统计局12月1日公布初值，欧元区11月调和消费者价格指数（HICP）同比上涨3.7%，低于10月的4.0%。能源分项同比涨18.1%，低于上月的21.0%，服务分项涨3.1%，也低于上月的3.3%。剔除能源、食品、酒精饮料和烟草后，同比涨幅由2.6%降至2.4%。同比涨幅放缓意味着价格较一年前上涨得更少。若要判断最近一个月的价格变化，应另查环比数据，并留意初值可能修订。",
+      "category": "金融要闻",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "区分总体通胀、能源与剔除波动项的口径，并保留初值标签。"
+      },
+      "sources": [
+        {
+          "name": "欧盟统计局",
+          "url": "https://ec.europa.eu/eurostat/en/web/products-euro-indicators/w/2-01122026-ap",
+          "originalTitle": "Euro area annual inflation down to 3.7%"
+        },
+        {
+          "name": "欧盟统计局统计解读",
+          "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Inflation_in_the_euro_area",
+          "originalTitle": "Inflation in the euro area"
+        }
+      ]
+    },
+    {
+      "id": "us-etf-dec-2-close",
+      "title": "美股ETF分化，三只仍高于上期收盘",
+      "brief": "美东12月2日，SPY跌0.03%、QQQ跌0.56%、VTI涨0.02%。三只均高于上期采用的11月27日收盘。",
+      "summary": "以美东12月2日16:00（北京时间12月3日05:00）收盘计，交易型开放式指数基金（ETF）SPY报738.86美元，日跌0.03%。QQQ报666.26美元，跌0.56%。VTI报364.51美元，涨0.02%。与上期采用的美东11月27日收盘相比，分别累计上涨1.45%、2.35%、1.42%，按收盘价计算，未计分红再投资。美联社的收盘报道显示，当天标普500指数多数成分股上涨，英伟达等大型股票走弱拖累指数。三只基金持仓权重不同，单日表现因而可以分化。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "核对美东收盘后的ETF行情，连续使用上期的11月27日收盘口径。"
+      },
+      "sources": [
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/etf/spy/history/",
+          "originalTitle": "SPY Stock Price History"
+        },
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/etf/qqq/history/",
+          "originalTitle": "QQQ Stock Price History"
+        },
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/etf/vti/history/",
+          "originalTitle": "VTI Stock Price History"
+        },
+        {
+          "name": "美联社",
+          "url": "https://apnews.com/article/stocks-markets-ai-earnings-oil-1a64d4af96f4dba9240cffb351b6af8c",
+          "originalTitle": "Much of Wall Street rises, but Nvidia's drop keeps the US stock market in check"
+        }
+      ]
+    },
+    {
+      "id": "cn-hk-dec-3-available-closes",
+      "title": "沪深12月3日收跌，恒指沿用2日收盘",
+      "brief": "12月3日上证综指跌0.10%、深证成指跌0.25%。港股届时未收盘，恒指取12月2日收盘，跌0.60%。",
+      "summary": "12月3日A股收盘，上证综指报3664.02点，跌0.10%。深证成指报11035.20点，跌0.25%。本期截稿时12月3日港股仍在交易，沿用12月2日恒生指数收盘22663.35点，日跌0.60%。统一以各指数11月30日收盘为起点，沪指至12月3日下跌0.28%，深证成指至12月3日下跌1.06%，恒指至12月2日下跌1.04%。起点一致，港股与A股的终点相差一个交易日。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "核对沪深已收盘数据和港股的最后一个完整交易日，明确累计区间。"
+      },
+      "sources": [
+        {
+          "name": "东方财富·上证指数日线",
+          "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.000001&klt=101&fqt=0&lmt=10&end=20261203&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61"
+        },
+        {
+          "name": "东方财富·深证成指日线",
+          "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.399001&klt=101&fqt=0&lmt=10&end=20261203&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56,f57,f58,f59,f60,f61"
+        },
+        {
+          "name": "东方财富·上证指数行情",
+          "url": "https://quote.eastmoney.com/zs000001.html"
+        },
+        {
+          "name": "东方财富·深证成指行情",
+          "url": "https://quote.eastmoney.com/zs399001.html"
+        },
+        {
+          "name": "新华社",
+          "url": "https://www.xinhuanet.com/fortune/20261202/dbb5892fc7464ebeb7b5b512a447ef48/c.html",
+          "publishedAt": "2026-12-02T17:35:07+08:00"
+        },
+        {
+          "name": "新华社",
+          "url": "https://www.xinhuanet.com/fortune/20261130/14c4df8aaeb94e02908aa742fad60484/c.html",
+          "publishedAt": "2026-11-30T19:08:25+08:00"
+        }
+      ]
+    },
+    {
+      "id": "btc-eth-dec-3-fixed-snapshot",
+      "title": "比特币和以太币较上期样本均下跌",
+      "brief": "北京时间12月3日08:00，比特币约5.89万美元、以太币约1645美元，较上期同一钟点分别跌1.79%和0.57%。",
+      "summary": "CoinGecko历史接口显示，北京时间12月3日08:00，比特币（BTC）美元汇总价为58,890.49，以太币（ETH）为1,645.41。上期11月30日08:00样本分别为59,962.54美元和1,654.84美元，本期较两个基准分别下跌1.79%和0.57%。两端均取协调世界时（UTC）00:00快照。两点之间的涨跌只反映该取样区间，实际成交价随平台和时刻变化。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "以同一数据供应商和采样钟点比较本期与上期。"
+      },
+      "sources": [
+        {
+          "name": "CoinGecko · 比特币历史样本",
+          "url": "https://api.coingecko.com/api/v3/coins/bitcoin/history?date=03-12-2026&localization=false",
+          "originalTitle": "Coin Historical Data by ID — Bitcoin"
+        },
+        {
+          "name": "CoinGecko · 以太币历史样本",
+          "url": "https://api.coingecko.com/api/v3/coins/ethereum/history?date=03-12-2026&localization=false",
+          "originalTitle": "Coin Historical Data by ID — Ethereum"
+        },
+        {
+          "name": "CoinGecko接口文档",
+          "url": "https://docs.coingecko.com/reference/coins-id-history",
+          "originalTitle": "Coin Historical Data by ID"
+        }
+      ]
+    },
+    {
+      "id": "luno-circle-usdc-africa-mou",
+      "title": "Luno与Circle拟探索非洲机构支付",
+      "brief": "双方签署谅解备忘录，先在南非、尼日利亚和肯尼亚研究USDC及链上基础设施的机构应用。",
+      "summary": "数字资产平台Luno与Circle的百慕大关联公司12月1日公告，已签署谅解备忘录（MOU），拟在南非、尼日利亚和肯尼亚探索美元稳定币USDC与链上金融基础设施的机构用途。公告列出与当地机构交流，以及视监管环境评估支付、企业资金管理等方向。具体项目仍待进一步评估、达成协议并满足当地监管要求，双方尚未公布产品上线或商业部署时间。观察后续进度，可区分知识交流、获批试点和实际机构交易。",
+      "category": "数字货币与区块链",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用双方公告界定受监管市场中的探索范围和项目进展。"
+      },
+      "sources": [
+        {
+          "name": "Circle",
+          "url": "https://www.circle.com/pressroom/luno-partners-with-circle-to-explore-the-next-generation-of-finance-in-africa",
+          "originalTitle": "Luno partners with Circle to Explore the Next Generation of Finance in Africa"
+        },
+        {
+          "name": "Luno",
+          "url": "https://www.luno.com/newsroom/luno-and-circle-sign-mou-to-explore-the-next-generation-of-finance-in-africa",
+          "originalTitle": "Luno and Circle Sign MOU to Explore the Next Generation of Finance in Africa"
+        }
+      ]
+    },
+    {
+      "id": "lesson-blockchain-and-bitcoin",
+      "title": "一词一课：区块链与比特币",
+      "brief": "区块链是一种记录方式，比特币是使用该方式的数字资产。账本能记录交易，报价来自市场。",
+      "summary": "区块链（blockchain）像一本由多方保存的共享账册。每批新记录接在前一批后面，改动旧记录会破坏与后续批次的对应关系。比特币（Bitcoin）使用这种账册记录交易；本期市场速览的美元报价来自交易市场汇总，账本负责记录交易。常见误区是把所有区块链都当成比特币网络。小练习：一个物流系统用区块链登记收货，以下哪项一定成立？A. 系统用比特币结算 B. 系统用一组相连的数据块记录收货 C. 运费涨跌由账本决定。答案B，记录方法和资产用途是两个概念。",
+      "category": "一词一课",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "按既有轮换解释区块链与比特币，把账本记录和市场报价区分开。"
+      },
+      "sources": [
+        {
+          "name": "美国商品期货交易委员会投教资料",
+          "url": "https://www.cftc.gov/sites/default/files/2025/08/KeyTerms.pdf",
+          "originalTitle": "10 Digital Asset Terms You Should Know"
+        },
+        {
+          "name": "美国证监会投资者教育网站",
+          "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/ETPBulletinSeptember2024",
+          "originalTitle": "Exchange-Traded Products (ETPs) Providing Exposure to Bitcoin and Ether"
+        }
+      ]
+    },
+    {
+      "id": "read-us-jolts-openings-and-hires",
+      "title": "新闻怎么读：职位空缺与招聘人数",
+      "brief": "美国10月职位空缺约770万，招聘约540万。读数据前先确认，统计的是月末还空着的岗位，还是当月已办入职的人。",
+      "summary": "北京时间12月1日23:00，美国劳工统计局公布10月职位空缺与劳动力流动调查（JOLTS）。月末职位空缺约770万，当月招聘约540万，报告均描述为变化不大。阅读时可追问三点。第一，数字对应月末存量还是整月流量？第二，招聘数字有没有扣掉离职？第三，媒体说需求转强，使用的是月度变化、同比还是某个行业？空缺、招聘与净就业是不同指标，解读时应先对齐统计定义。",
+      "category": "新闻怎么读",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用美国劳工统计局公布的调查练习区分存量、流量和净增量。"
+      },
+      "sources": [
+        {
+          "name": "美国劳工统计局",
+          "url": "https://www.bls.gov/news.release/archives/jolts_12012026.htm",
+          "originalTitle": "Job Openings and Labor Turnover – October 2026",
+          "publishedAt": "2026-12-01T10:00:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "calendar-us-jobs-report-dec-4",
+      "title": "12月4日美国发布11月就业报告",
+      "brief": "北京时间12月4日21:30，美国劳工统计局计划发布11月就业报告，可核对非农就业、失业率和前值修订。",
+      "summary": "按美国劳工统计局日历，11月就业形势报告（Employment Situation）安排在美东12月4日08:30发布，对应北京时间当天21:30。读报告时，可分别核对机构调查的非农就业人数变化，以及住户调查的失业率。对照ADP私人部门岗位估算，还要检查行业和雇主覆盖范围，并留意之前月份的修订。纽约联储发布日历也列出了相同时间。",
+      "category": "财经日历",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "确认下期前的就业发布时点，并提示如何比较同周的不同数据口径。"
+      },
+      "sources": [
+        {
+          "name": "美国劳工统计局",
+          "url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+          "originalTitle": "Schedule of Selected Releases for December 2026"
+        },
+        {
+          "name": "纽约联储",
+          "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+          "originalTitle": "Economic Indicators Calendar – December 2026"
+        }
+      ]
+    }
+  ]
+}

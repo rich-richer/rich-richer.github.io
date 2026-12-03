@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T15:32:30+08:00",
+  "coverage": {
+    "start": "2026-11-30T00:00:00+08:00",
+    "end": "2026-12-03T15:32:30+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "power-delivery-and-cost-guide",
+      "title": "今日导读：算力园区分期落实供电",
+      "brief": "电源、接网、余热利用和用电成本各有交付节点，算力园区的扩张取决于这些条件能否同时兑现。",
+      "summary": "今日主线：电源和接网开始分期落实。\n导读：①Vistra披露西得州园区首期486兆瓦供电计划，后续公网接入仍待研究。\n②美国众议院以249票对176票同意能源许可改革案的参议院修正案，其中涉及大型数据中心接网成本。\n③乌兰察布察哈尔绿电园区首批电力配套开工，近期规划风光装机612万千瓦。\n④辽宁公布多用户绿电直连方案，项目年自发自用电量须至少占总可用发电量的60%。\n今日一句话：分期交付算力时，电源能否按时到位、用户能否消纳、接网成本由谁担负，都要在对应阶段落实。",
+      "category": "今日导读",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "串联项目交付、用电成本、园区配套和辽宁多用户用电规则。"
+      },
+      "sources": [
+        {
+          "name": "本期·西得州分阶段供电",
+          "url": "https://rich-richer.github.io/p/compute-intel/?date=2026-12-03#vistra-west-texas-bridge-power"
+        },
+        {
+          "name": "本期·察哈尔园区工程开工",
+          "url": "https://rich-richer.github.io/p/compute-intel/?date=2026-12-03#chahar-green-power-park-construction"
+        },
+        {
+          "name": "本期·辽宁多用户绿电直连",
+          "url": "https://rich-richer.github.io/p/compute-intel/?date=2026-12-03#liaoning-multiuser-green-power-direct"
+        }
+      ]
+    },
+    {
+      "id": "vistra-west-texas-bridge-power",
+      "title": "西得州算力园区签15年购电协议",
+      "brief": "西得州算力园区首期计划交付486兆瓦。意义：自备供电和公共电网接入可分期安排。",
+      "summary": "12月2日，美国发电商Vistra、油气商Diamondback Energy和基础设施投资商Helix Digital Infrastructure宣布联营，为西得州一座数据中心园区提供过渡供电。Vistra披露，“项目首期已与一家前沿人工智能实验室签订正式电力协议”，未公布客户名称。按照15年期购电协议，Vistra负责开发、运营电力方案，Diamondback承诺提供发电所需天然气，Helix共同投资。首期486兆瓦供电组合拟于2027年第四季度开始商业运行，预计逐步爬坡至2028年第二季度。最高800兆瓦公网接入最早可能在2029年跟进，具体取决于得州电网运营商ERCOT的批次研究，以及开发、许可、施工与商业条件。\n关键数字：15年（购电协议）｜486兆瓦（首期供电规模）｜800兆瓦（后续公网接入上限）。\n意义：过渡供电把首批算力的投运计划与公网接入排期拆开，长期合同则把电源经营、燃料和资本投入分配给具备相应能力的参与方。对辽宁工业园区而言，能否获得较早的首期用电时点，取决于电源、储能和电网各自的交付状态，也取决于供电组合能否覆盖首批机房持续运行的需要。后续公网接入容量和条件须一事一议核实。\nEN: A leading frontier AI lab has executed definitive power agreements for phase one of the project.",
+      "category": "海外",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "已签署正式供电协议，企业披露首期容量、合同年限和后续接网条件，可对照园区分期交付。"
+      },
+      "sources": [
+        {
+          "name": "Vistra商业能源·公司公告",
+          "url": "https://commercial.vistracorp.com/resources/vistra-diamondback-energy-and-helix-digital-infrastructure-announce-partnership-and-multi-technology-power-agreement-for-a-data-center-campus-in-west-texas/",
+          "originalTitle": "Vistra, Diamondback Energy, and Helix Digital Infrastructure Announce Partnership and Multi-Technology Power Agreement for a Data Center Campus in West Texas"
+        },
+        {
+          "name": "EconoTimes·项目报道",
+          "url": "https://econotimes.com/Vistra-Diamondback-and-Helix-Target-486-MW-for-West-Texas-AI-Campus-1782588",
+          "originalTitle": "Vistra, Diamondback and Helix Target 486 MW for West Texas AI Campus",
+          "publishedAt": "2026-12-02T12:27:00Z"
+        }
+      ]
+    },
+    {
+      "id": "us-house-large-load-permitting",
+      "title": "美国众院同意大负荷接网改革案",
+      "brief": "美国众院同意包含数据中心接网成本条款的修正案。意义：大型负荷成本归属将牵动项目估值。",
+      "summary": "美国众议院当地时间12月1日以249票赞成、176票反对同意H.R.2347的参议院修正案。众院书记官投票记录沿用原议案标题，众院规则委员会公开的参院修订全文题为《2026年两党可负担性与就业法案》，包含能源基础设施许可和数据中心电网成本安排。白宫管理和预算办公室在立场说明中称，“法案直接保护美国电力用户免于被迫补贴数据中心用电。”法案拟要求联邦能源监管机构就适用的大型计算负荷承担的输电存量成本及合理增量成本制定政策。白宫公布的程序节点是两院通过、送交总统签署，签署及后续费率执行规则仍需跟踪。\n关键数字：249票（众院赞成）｜176票（众院反对）｜12月1日（众院表决）。\n意义：项目用电支出可能同时受到电能费、输配电费和专门扩网成本影响，承担哪一项会改变区位比较与融资测算。对有存量工业电力基础的辽宁园区而言，电网条件和电力价格只有落到项目的可接入负荷与成本分担条款上，才能与新建电源或储能组合形成可比的长期成本。法案条款与具体州费率仍有实施环节。\nEN: The bill directly protects American ratepayers from being forced to subsidize data centers’ power consumption.",
+      "category": "海外",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "美国国会正式完成修订文本表决，电网基础设施成本分担是大型算力项目的关键政策变量。"
+      },
+      "sources": [
+        {
+          "name": "美国众议院书记官·第332号表决",
+          "url": "https://clerk.house.gov/Votes/2026332",
+          "originalTitle": "Roll Call 332 | Bill Number: H. R. 2347",
+          "publishedAt": "2026-12-01T17:53:00-05:00"
+        },
+        {
+          "name": "美国政府出版局·参议院修正案全文",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/pdf/BILLS-119hr2347eas.pdf",
+          "originalTitle": "Senate amendment to H.R. 2347 - Bipartisan American Affordability and Jobs Act of 2026"
+        },
+        {
+          "name": "白宫管理和预算办公室·政府立场",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SAP-HR2347SAmend.pdf",
+          "originalTitle": "Senate Amendment to H.R. 2347 – Bipartisan American Affordability and Jobs Act of 2026"
+        },
+        {
+          "name": "白宫·法案送交总统",
+          "url": "https://www.whitehouse.gov/releases/2026/12/most-significant-bipartisan-victory-in-decades-congress-sends-landmark-permitting-reform-to-president-trumps-desk/",
+          "originalTitle": "“Most Significant Bipartisan Victory in Decades”: Congress Sends Landmark Permitting Reform to President Trump’s Desk"
+        }
+      ]
+    },
+    {
+      "id": "magnora-hameenlinna-grid-and-heat",
+      "title": "芬兰一智算园区首期接电提前",
+      "brief": "Magnora将芬兰项目首期供电排期提前到2028年一季度。意义：接电与余热利用可同步开发。",
+      "summary": "12月1日，数据中心开发商Magnora Data Center发布交易所披露，称其在芬兰南部海门林纳（Hämeenlinna）的项目签订了首期供电提前协议。公告写道，“供电现排定在2028年第一季度（此前估计为2029年第一季度，也可能在2028年下半年），需满足一定条件。”公司同时与芬兰能源企业Loimua签署项目开发协议，覆盖首期及后续阶段的余热利用、区域供热供冷和备用电源。该项目原始设想是120兆瓦，已调整为可分期扩展的多个地块，公司称更新后的规模有待披露，接电排期也仅适用于首期。\n关键数字：2028年第一季度（首期现排期）｜2029年第一季度（原基准预期）｜120兆瓦（原始设想）。\n意义：算力园区能否按时运行，要同时看电力交付、备用服务和机房冷却安排。区域供热有现成运营方时，机房余热可以进入园区开发合同，后续价值由热网接入、季节需求和能效共同决定。辽宁既有供热基础和寒冷季节，为这一组合提供了可对照的场景，实际规模取决于热源与负荷的匹配。\nEN: Power supply is now scheduled for Q1 2028 (as opposed to previously estimated 'Q1 2029, potentially 2H 2028'), subject to certain conditions.",
+      "category": "海外",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "交易所披露同时给出供电排期变化及余热合作，可比较北方地区接电和供热的协同。"
+      },
+      "sources": [
+        {
+          "name": "Magnora Data Center·上市披露（Inderes）",
+          "url": "https://www.inderes.se/en/releases/magnora-data-center-asa-power-supply-for-the-hameenlinna-data-center-project-near-helsinki-is-accelerated-to-first-quarter-2028",
+          "originalTitle": "Magnora Data Center ASA: Power supply for the Hämeenlinna data center project near Helsinki is accelerated to first quarter 2028",
+          "publishedAt": "2026-12-01T07:12:00+01:00"
+        },
+        {
+          "name": "Magnora ASA·母公司同步披露",
+          "url": "https://www.mfn.se/nir/a/magnora/magnora-asas-subsidiary-magnora-data-center-asa-announces-that-power-supply-for-the-hameenlinna-project-is-accelerated-to-first-quarter-2028-eb7389d5.iframe",
+          "originalTitle": "Magnora ASA’s subsidiary Magnora Data Center ASA announces that power supply for the Hämeenlinna project is accelerated to first quarter 2028",
+          "publishedAt": "2026-12-01T07:12:00+01:00"
+        }
+      ]
+    },
+    {
+      "id": "chahar-green-power-park-construction",
+      "title": "察哈尔绿电园区首批配套开工",
+      "brief": "察哈尔园区首批电力配套工程开工，近期规划612万千瓦风光。意义：算力与电力交付进度需要匹配。",
+      "summary": "乌兰察布市融媒体中心和新华网内蒙古频道报道，察哈尔绿电园区首批电力基础设施于11月30日开工。园区采用绿电直供与增量配电网结合的模式，由察哈尔绿能智网有限公司统筹新能源、储能和配套电网建设。近期规划配套风电378万千瓦、光伏234万千瓦，合计612万千瓦，披露的项目总投资为294.6亿元。当地报道列出的规划目标为终端用电中的绿电占比超过80%。项目公司表示，按照自治区批复方案，项目应在2027年底前供电。当前开工的是首批电力配套工程，后续供电进度取决于园区各环节建设和算力用电需求。\n关键数字：612万千瓦（近期规划风光）｜294.6亿元（披露总投资）｜80%以上（规划绿电到户占比）。\n意义：千兆瓦级风光配套形成绿色电量基础，园区交付还需要发电、消纳与配电环节在相近时点就绪。对辽宁的工业和智算园区而言，具有可预期的用电曲线、可调节资源和逐期接入条件，会影响同一批新能源电量的实际消纳。规划装机与可用电力需要分别核验，绿电比例也要有可追溯的计量支持。",
+      "category": "中国",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "本期窗口内开工且上期未刊，园区有明确投资、风光规划、绿电比例和供电目标。"
+      },
+      "sources": [
+        {
+          "name": "新华网内蒙古频道·开工报道",
+          "url": "https://www.nmg.news.cn/20261201/eb2c1a536adc45d19ab1a3e4c24399ab/c.html",
+          "publishedAt": "2026-12-01T09:36:29+08:00"
+        },
+        {
+          "name": "乌兰察布市融媒体中心·开工报道（澎湃号）",
+          "url": "https://www.thepaper.cn/newsDetail_forward_34592994",
+          "publishedAt": "2026-11-30T16:28:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "tuquan-battery-first-grid-connection",
+      "title": "内蒙古突泉800兆瓦时储能并网",
+      "brief": "突泉200兆瓦、800兆瓦时储能首次并网。意义：高寒地区增添四小时级独立储能案例。",
+      "summary": "中国能建投资公司12月1日公布，位于内蒙古兴安盟的突泉独立储能电站在当天首次并网成功，额定功率200兆瓦、额定容量800兆瓦时。公司称，该项目4月29日进入自治区2026年第二批独立储能项目清单，8月完成投资决策批复，为兴安盟同批次获批项目中首个并网的电站。项目采用包含25兆瓦、100兆瓦时半固态电池储能单元的方案，该单元属于电网侧独立储能示范，后续将积累高寒应用的工程数据。按电站公布的额定功率和容量折算，设计放电时长约4小时。实际调度表现和服务收入仍有待运行数据验证。\n关键数字：200兆瓦（额定功率）｜800兆瓦时（额定容量）｜4小时（按标称值折算）。\n意义：大型独立储能能用功率和能量两项指标来描述，同一功率下，能量容量决定可覆盖的峰段持续多久。对同样面临低温运行条件的辽宁而言，工程案例有助于观察低温下的设备可用率、实际可放电量，以及电池衰减和设备维护对全寿命成本的影响。后续运行数据将比单个并网节点更能验证示范价值。",
+      "category": "中国",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "发电设施投资方公开项目首次并网，容量和储能时长有明确依据，也有可比的高寒运行场景。"
+      },
+      "sources": [
+        {
+          "name": "中国能建投资公司·首次并网公告",
+          "url": "https://www.ceeic.ceec.net.cn/art/2026/12/1/art_29442_2515439.html"
+        }
+      ]
+    },
+    {
+      "id": "nea-electricity-service-disclosure",
+      "title": "供电企业信息公开新办法施行",
+      "brief": "国家能源局明确供电企业主动公开可开放容量等信息。意义：报装前的容量初筛有了更清楚的依据。",
+      "summary": "国家能源局11月27日修订印发《供电企业信息公开实施办法》，12月1日起施行并公开通知，12月2日发布政策解读。办法明确供电企业对本企业信息公开负责，以主动公开为主。公开范围涵盖办电业务、电价收费、供电质量、停限电、服务承诺与投诉渠道、受电工程市场开放和可开放容量等事项。对信息公开的咨询，解读明确以95598供电服务热线为主要渠道，不能当场答复的应在5个工作日内答复，情况复杂时须履行程序并告知咨询人，延长期不得超过10个工作日。国家能源局派出机构可受理有关公开义务的申诉。新办法共17条，有效期5年。\n关键数字：17条（新办法）｜5个工作日（一般答复时限）｜10个工作日（答复延长期上限）。\n意义：规则把可开放容量和办电流程纳入明确的公开范围，企业可以较早识别项目所处区域的办电条件。对辽宁的工业园区或智算项目而言，公开信息适合用于早期筛选和记录口径，项目接入仍要结合阶段性负荷、供电可靠性和接入评估核实。随着数据更新制度落实，不同地区的办电条件也更便于用一致口径比较。",
+      "category": "中国",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "国家能源局新规涉及数据中心报装前所需的容量与收费信息，本期施行并公开解读。"
+      },
+      "sources": [
+        {
+          "name": "国家能源局·修订印发通知",
+          "url": "https://www.nea.gov.cn/20261201/46b6b5e071354df5b8fce160fadb2bcf/c.html"
+        },
+        {
+          "name": "国家能源局·政策解读",
+          "url": "https://www.nea.gov.cn/20261202/d4a88dfb035c42faa48eec04413d7208/c.html"
+        },
+        {
+          "name": "国家能源局·办法全文（Word）",
+          "url": "https://www.nea.gov.cn/20261201/46b6b5e071354df5b8fce160fadb2bcf/2026120146b6b5e071354df5b8fce160fadb2bcf_56a7fa78a8acda4104ae424c2b32486316.docx"
+        }
+      ]
+    },
+    {
+      "id": "liaoning-multiuser-green-power-direct",
+      "title": "辽宁公布多用户绿电直连方案",
+      "brief": "辽宁多用户绿电直连要求年自用电量至少达到总可用发电量的60%。意义：要合计核对多个用户的消纳能力。",
+      "summary": "辽宁省发展改革委11月19日印发《辽宁省推动多用户绿电直连建设实施方案》（辽发改能源规〔2026〕7号），12月2日公开。项目须结合用户负荷确定新能源配置，年度自发自用电量占总可用发电量的比例不得低于60%，占总用电量的比例不得低于30%，2030年前这一比例应达到35%。符合条件的并网型项目可以按规定申请余电上网，适用上限还要看项目使用的新能源规模指标和年度消纳条件。方案页面和公开报道显示，取得项目建设方案批复后，应在1年内开工、3年内建成投运。并网型项目可按照分时用电量为内部用户分配自用绿电，并按小时匹配发用电量。\n关键数字：60%（自用量占总可用发电量最低比例）｜30%（自用量占总用电量最低比例）｜35%（2030年前该比例要求）。\n意义：同一项目面向多个用电主体，使负荷互补和绿电计量成为园区开发的一部分。辽宁制造业与数据中心的用电规律各异，小时级匹配会影响可认定的自用绿电以及满足监管比例的难度。参与用户的负荷结构、接入方式和储能配置需要结合项目实际判断，批准规模与余电上网条件须一事一议核实。",
+      "category": "辽宁",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "辽宁正式政策落地，明确多用户项目可核验的消纳指标和实施期限。"
+      },
+      "sources": [
+        {
+          "name": "辽宁省发展改革委·正式文件目录",
+          "url": "https://fgw.ln.gov.cn/fgw/zfxxgk/zc/xzgfxwj/"
+        },
+        {
+          "name": "辽宁省发展改革委·正式文件PDF",
+          "url": "https://fgw.ln.gov.cn/fgw/articleFileDir/2026-12/02/d719172486f846e28bc6ec239c4eb1c1/2026120214105110266.pdf",
+          "publishedAt": "2026-12-02T14:23:53+08:00"
+        },
+        {
+          "name": "光伏們·文件报道及原件（搜狐转载）",
+          "url": "https://m.sohu.com/a/1109470683_703050",
+          "publishedAt": "2026-12-02T18:37:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "liaoning-ordered-power-winter-2026",
+      "title": "辽宁修订迎峰度冬有序用电方案",
+      "brief": "辽宁更新冬季负荷预测和有序用电规模。意义：园区可靠性评估要区分常态供需和应急情景。",
+      "summary": "辽宁省工业和信息化厅发布的通知显示，辽宁于11月23日印发修订后的2026年有序用电方案，内容针对今冬明春的电力供需和省内用电负荷变化。修订预计迎峰度冬最大社会用电负荷为4600万千瓦，综合考虑省内发电能力和省间受电计划，最大供电能力估为4760万千瓦。通知称，预留事故备用后，预计供需呈紧平衡。修订同时更新了有序用电措施中的各级负荷调控安排。全省最大电力缺口预案口径由1100万千瓦调至1200万千瓦。前两项是年度平衡预测，后者用于有序用电预案，计算口径各自独立。\n关键数字：4600万千瓦（预计最大负荷）｜4760万千瓦（估计最大供电能力）｜1200万千瓦（全省最大缺口预案口径）。\n意义：地区总量层面的供需预测与具体项目需要的电力可靠性属于不同层次。算力园区和连续生产企业对中断的承受能力取决于负荷性质、合同条款和本地备用条件，少量省级供需余量无法直接换算成园区的可用容量。有序用电方案给出区域情景，项目实际可用性仍由所在地供电条件和运行安排决定。",
+      "category": "辽宁",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "辽宁近期公布的省级保供规则修订，给出了最大负荷、供电能力和应急预案的不同口径。"
+      },
+      "sources": [
+        {
+          "name": "辽宁省工业和信息化厅·修订通知（页面标注发文日）",
+          "url": "https://gxt.ln.gov.cn/gxt/tztg/2026120210254318020/index.shtml"
+        }
+      ]
+    },
+    {
+      "id": "liaoning-storage-reported-through-october",
+      "title": "辽宁新型储能前十月充放电3.5亿度",
+      "brief": "辽宁新型储能前十月累计充放电量增长87.8%。意义：储能运行数据可补充装机口径。",
+      "summary": "《科技日报》12月1日报道，记者11月30日从国网辽宁省电力有限公司获悉，截至10月底，辽宁今年新型储能累计充放电量达到3.5亿千瓦时，同比增长87.8%。国网辽宁电力在采访中介绍，省内储能项目参与峰谷调节、新能源消纳和稳定供电等多类服务。报道列举已投用的沈阳辽中飞轮与锂电池混合储能示范，前者可提供快速响应，后者可覆盖更长的储电需求。报道还称，辽宁“十五五”首批新型储能遴选公布了22个项目。公开数据对应省内累计充放电总量，无法由此拆分各项目或各类服务的电量贡献。\n关键数字：3.5亿千瓦时（前十月累计充放电量）｜87.8%（同比增幅）｜22个（首批遴选项目）。\n意义：电站投入运行后，充放电量为判断储能实际利用提供了装机指标之外的依据。对于有风光电量和季节性高峰负荷的辽宁，快速响应与跨时段调节是两种不同服务，后续能否体现经济价值，要看分时价格、辅助服务回报、循环效率和可使用时段等条件。混合储能提供了一种匹配不同持续时间的工程做法。",
+      "category": "辽宁",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "省电网公司接受媒体采访公布充放电量及同比增幅，刊内首次报道该组省级数据。"
+      },
+      "sources": [
+        {
+          "name": "科技日报·采访国网辽宁电力",
+          "url": "https://www.stdaily.com/web/gdxw/2026-12/01/content_622038.html",
+          "publishedAt": "2026-12-01T07:59:31+08:00"
+        },
+        {
+          "name": "西藏自治区科技厅·科技日报转载",
+          "url": "https://sti.xizang.gov.cn/xwdt/kjdt/202612/t20261201_571350.html"
+        }
+      ]
+    }
+  ]
+}

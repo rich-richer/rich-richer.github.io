@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T15:32:30+08:00",
+  "coverage": {
+    "start": "2026-11-30T23:59:59+08:00",
+    "end": "2026-12-03T15:32:30+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "meituan-red-light-delivery-clock",
+      "title": "美团给骑手等红灯补时，怎么算",
+      "brief": "美团披露试点订单平均补时63秒。一张订单时间条就能讲清补时发生在哪一步。",
+      "summary": "12月2日，美团披露试点地区按实际等灯时间计算，7月末至11月末平均每单补时63秒。可把路口等待画成订单时间条，30秒讲清信号从哪里来、最后何时补进订单。12月2日18时微博历史快照中，相关话题排第27。分析：骑手等红灯和用户等外卖都看得见，规则如何计时却很少被拆开讲。抖音短视频可用自绘动画还原一次等灯和续单。微博图文可并列平台披露的试点规则与统计范围，并说明事故率变化仍需要独立数据。",
+      "category": "国内",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "交通安全日公布的订单口径与具体操作可核验，适合解释配送规则如何影响骑手和用户。"
+      },
+      "sources": [
+        {
+          "name": "美团新闻中心",
+          "url": "https://www.meituan.com/news/NN261202300001060"
+        },
+        {
+          "name": "微博话题·美团红灯停表已为骑手单均补时63秒",
+          "url": "https://s.weibo.com/weibo?q=%23%E7%BE%8E%E5%9B%A2%E7%BA%A2%E7%81%AF%E5%81%9C%E8%A1%A8%E5%B7%B2%E4%B8%BA%E9%AA%91%E6%89%8B%E5%8D%95%E5%9D%87%E8%A1%A5%E6%97%B663%E7%A7%92%23",
+          "via": {
+            "name": "微博热搜 12 月 2 日 18 时历史存档",
+            "url": "https://weibo.8void.com/posts/29618"
+          }
+        }
+      ]
+    },
+    {
+      "id": "buffett-succession-timeline-angle",
+      "title": "借巴菲特讣告讲懂伯克希尔交接",
+      "brief": "伯克希尔公布巴菲特辞世。选题可用两条时间线解释董事长与首席执行官的交接。",
+      "summary": "伯克希尔当地时间12月1日公布巴菲特辞世，完整报道见本站人物动态追踪。12月2日18时微博历史快照中，「巴菲特去世」排第16。分析：读者常把董事长、首席执行官和创始人的角色混在一起。B站长视频可用两条时间线排列管理权交接和董事会职务变动，让公告里的职位变化一目了然。公众号图文可选公司公告、董事会文件和股东信各一份，示范怎样核对职位生效日与继任人，把公告信息与市场解读分别读清。",
+      "category": "国内",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "话题有明确的上榜记录，也适合用公司资料厘清大企业的人事交接。"
+      },
+      "sources": [
+        {
+          "name": "本站·人物动态追踪（完整报道）",
+          "url": "https://rich-richer.github.io/p/people-watch/?date=2026-12-03#warren-buffett-berkshire-passing"
+        },
+        {
+          "name": "微博话题·巴菲特去世",
+          "url": "https://s.weibo.com/weibo?q=%E5%B7%B4%E8%8F%B2%E7%89%B9%E5%8E%BB%E4%B8%96",
+          "via": {
+            "name": "微博热搜 12 月 2 日 18 时历史存档",
+            "url": "https://weibo.8void.com/posts/29618"
+          }
+        }
+      ]
+    },
+    {
+      "id": "spotify-wrapped-listening-receipts",
+      "title": "Spotify 年度回顾给榜单附收听凭据",
+      "brief": "Spotify Wrapped 加入收听凭据。短视频可以用一张榜单解释结果由哪些收听记录生成。",
+      "summary": "Spotify 12月2日推出年度回顾 Wrapped，并公布收听凭据和匿名同好配对。北京时间12月3日15:25复核时，Reddit 的 r/popheads 专帖检索快照显示得分154，Spotify 官方YouTube短片快照显示949次观看、122个赞，口径分别为单帖得分与单条视频互动。分析：年度歌单方便分享，播客加速播放等统计规则也会改变用户怎么理解榜单。短视频可用自制的两组收听记录解释分钟数怎样算。长图文可对照平台说明，逐项解释统计区间、排行与分享卡片。",
+      "category": "海外",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "将年度分享热点落到可解释的数据产品规则，事实与讨论指标都能回查。"
+      },
+      "sources": [
+        {
+          "name": "Spotify Newsroom",
+          "url": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
+          "originalTitle": "Here’s Everything That Makes 2026 Wrapped Your Most Personal Soundtrack Yet"
+        },
+        {
+          "name": "Spotify Newsroom（统计口径）",
+          "url": "https://newsroom.spotify.com/2026-12-02/wrapped-explained-listening-receipts/",
+          "originalTitle": "2026 Wrapped Explained: How Your Listening Shapes Your Stories"
+        },
+        {
+          "name": "Reddit · r/popheads",
+          "url": "https://www.reddit.com/r/popheads/comments/1yawm7l/spotify_wrapped_2026_megathread/",
+          "originalTitle": "Spotify Wrapped 2026 MEGATHREAD"
+        },
+        {
+          "name": "Spotify（YouTube）",
+          "url": "https://www.youtube.com/watch?v=yFm9yq4XW50",
+          "originalTitle": "Own what you loved this year. 2026 Wrapped is out now."
+        }
+      ]
+    }
+  ]
+}

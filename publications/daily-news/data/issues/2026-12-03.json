@@ -1,0 +1,378 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03T15:32:30+08:00",
+  "coverage": {
+    "start": "2026-11-30T23:59:59+08:00",
+    "end": "2026-12-03T15:32:30+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "gemini-4-live-translate",
+      "category": "AI科技",
+      "title": "谷歌发布 Gemini 4 Live，实时语音与口译提速",
+      "brief": "谷歌发布两款实时语音模型，缩短语音助手和同声翻译的开口等待时间。",
+      "summary": "谷歌于美西时间 12 月 2 日发布 Gemini 4 Live 和 Live Translate，分别减少语音助手的开口等待和同声翻译的起译停顿。谷歌测试中，首段语音延迟约 0.39 秒，翻译起译由逾 3 秒降至不足 2 秒，覆盖 70 多种语言。可在 Gemini 或谷歌翻译查看对应入口，开发者可在 AI Studio 试用预览版。\nEN: Google says Gemini 4 Live starts speaking in 0.39 seconds, with Live Translate starting in under two seconds across 70+ languages.",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "实时语音和翻译同时更新，时延、语言范围和试用入口均有一手依据。"
+      },
+      "sources": [
+        {
+          "name": "Google 官方博客",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+          "originalTitle": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+          "via": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv"
+          }
+        },
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/models/model-cards/gemini-4-audio/",
+          "originalTitle": "Gemini 4 Audio – Model Card"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-dots-plus-rollout",
+      "category": "AI科技",
+      "title": "ChatGPT 向 Plus 用户逐步开放 dots",
+      "brief": "OpenAI 向 Plus 逐步开放可持续跟进任务的助手 dots，并扩大欧洲的可用范围。",
+      "summary": "OpenAI 于美西时间 12 月 2 日宣布，开始向 ChatGPT 支持地区的 Plus 用户逐步开放 dots，同时把服务扩展至欧洲经济区、英国和瑞士。dots 可跟进事项并起草邮件，经用户批准后发送。可先在桌面浏览器访问 chatgpt.com/dots，按任务需要连接邮箱或日历。\nEN: OpenAI is rolling out dots to Plus users in supported regions and expanding access to the EEA, the UK and Switzerland.",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "常驻助手进入 Plus，已核实开放范围、逐步上线和授权要求。"
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+          "originalTitle": "Bringing dots to more people in ChatGPT",
+          "via": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g"
+          }
+        },
+        {
+          "name": "OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/20001530-getting-started-with-your-dot",
+          "originalTitle": "Getting started with your dot"
+        }
+      ]
+    },
+    {
+      "id": "gaia-data-release-4",
+      "category": "科学",
+      "title": "盖亚发布第四批数据，新发现 23 个休眠黑洞",
+      "brief": "欧洲航天局开放 28 亿个天体的观测数据，恒星轨迹帮助找到此前难以看见的黑洞。",
+      "summary": "欧洲航天局 12 月 2 日开放盖亚第四批数据（Gaia DR4），汇集 66 个月约 1.5 万亿次观测，涉及 28 亿颗恒星及其他天体。研究人员通过伴星的微小摆动识别出 23 个新的休眠黑洞，另列出数千颗候选系外行星，仍需进一步确认。\nEN: Gaia's fourth release contains 1.5 trillion observations of 2.8 billion objects and reveals 23 new dormant black holes.",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "大规模公开目录直接带来新发现，并能支持后续核实数千颗候选行星。"
+      },
+      "sources": [
+        {
+          "name": "欧洲航天局",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+          "originalTitle": "Gaia unveils two-billion-star map of our galaxy and beyond"
+        },
+        {
+          "name": "欧洲航天局·盖亚任务",
+          "url": "https://www.esa.int/media/about-us/directorates/science/gaia/gaia-s-new-data-release-reveals-23-dormant-black-holes",
+          "originalTitle": "Gaia’s new data release reveals 23 dormant black holes"
+        }
+      ]
+    },
+    {
+      "id": "amazon-ergo-open-weights",
+      "category": "AI科技",
+      "title": "亚马逊开放 Ergo 模型权重",
+      "brief": "Ergo 面向软件工程和智能体工作流，既可在 Amazon Bedrock 调用，也可自行部署。",
+      "summary": "亚马逊 12 月 1 日在 re:Invent 发布 Ergo，并同步在 Bedrock 上线。Bedrock 标价为每百万输入、输出令牌分别 1 美元和 3 美元。亚马逊公布的评测显示它在多项编程任务表现较强。可用自己的任务比较实际输出成本，自行部署前查阅许可证。\nEN: Amazon released Ergo for coding and agent workflows, with downloadable weights and Bedrock pricing of $1 in/$3 out per million tokens.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "亚马逊为编程任务提供了同一模型的托管与自行部署选项。"
+      },
+      "sources": [
+        {
+          "name": "Amazon Frontier Model Research",
+          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "originalTitle": "Introducing Amazon Ergo"
+        },
+        {
+          "name": "AWS",
+          "url": "https://aws.amazon.com/products/ergo/",
+          "originalTitle": "Frontier Open Weight Model – Amazon Ergo"
+        }
+      ]
+    },
+    {
+      "id": "stepfun-step-5",
+      "category": "AI科技",
+      "title": "阶跃星辰发布旗舰模型 Step 5",
+      "brief": "Step 5 可读文本、图像和视频，最多接收 100 万令牌的上下文，输出为文本。",
+      "summary": "阶跃星辰 12 月 1 日发布 Step 5 正式版，面向需要推理和工具调用的多步骤工作。开发文档列出 100 万令牌上下文和最多 6.4 万令牌的单次输出。开发者可用模型 ID step-5 对照已有工作流测试，先核对图片和视频的单次输入上限。\nEN: StepFun launched Step 5, an agent-oriented API model with a 1M-token context window and text, image and video input.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "纳入中国模型的正式版更新，采用技术文档中能直接复核的规格。"
+      },
+      "sources": [
+        {
+          "name": "阶跃星辰开放平台",
+          "url": "https://platform.stepfun.ai/docs/en/guides/models/step-5.md",
+          "originalTitle": "Step 5",
+          "via": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4"
+          }
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/034/836.htm"
+        }
+      ]
+    },
+    {
+      "id": "claude-apple-watch-voice",
+      "category": "AI科技",
+      "title": "Claude 在 Apple Watch 上线语音对话",
+      "brief": "Anthropic 将 Claude 语音对话带到 Apple Watch，企业方案上线时默认关闭。",
+      "summary": "Anthropic 12 月 1 日更新 Claude 版本说明，宣布所有方案均可在 Apple Watch 上开始或继续语音对话，企业方案须由所有者启用。手表需要 watchOS 26 或以上，并与安装最新版 Claude 的 iPhone 配对。首次开启时把已登录的手机放在手表附近。\nEN: Claude voice chats are available on Apple Watch across all plans. Enterprise access starts off, and setup requires watchOS 26 or later.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "新版支持手腕上的语音入口，兼顾设备要求和企业默认设置。"
+      },
+      "sources": [
+        {
+          "name": "Claude 帮助中心",
+          "url": "https://support.claude.com/en/articles/12138966-release-notes#h_9e1d18f3fa",
+          "originalTitle": "Release notes",
+          "via": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/qukgpm8p1le9wuzorux9w795t"
+          }
+        },
+        {
+          "name": "Claude 帮助中心",
+          "url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
+          "originalTitle": "Use Claude for Apple Watch"
+        }
+      ]
+    },
+    {
+      "id": "mistral-content-provenance",
+      "category": "AI安全观察",
+      "title": "Mistral 上线生成内容溯源检测",
+      "brief": "Mistral 给部分生成内容加水印或签名，并开放公众检测页。证据等级为厂商已发布防护措施。",
+      "summary": "12 月 2 日，Mistral 将标记接入 Vibe、API 和 Studio。Vibe 内置标记，API 和 Studio 需主动启用。支持的文件可附带内容溯源与真实性联盟（C2PA）签名，文本和音频可带水印。厂商提示检测可能误判，部分输出也不会加标。\nEN: Mistral introduced output marking and public verification. Vibe has marking built in, while API and Studio users opt in.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "是已上线的内容溯源措施，也能说明检测与覆盖范围的限制。"
+      },
+      "sources": [
+        {
+          "name": "Mistral",
+          "url": "https://mistral.ai/news/content-authenticity/",
+          "originalTitle": "Content authenticity and detection tools for generative AI transparency",
+          "via": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/v1m0m6kqoatp2d26k1lba56kr"
+          }
+        },
+        {
+          "name": "Mistral",
+          "url": "https://mistral.ai/verify/",
+          "originalTitle": "Verify AI-generated content"
+        }
+      ]
+    },
+    {
+      "id": "aws-greenlight-permission-preview",
+      "category": "AI安全观察",
+      "title": "AWS 预览智能体规则管控服务",
+      "brief": "AWS Greenlight 在智能体执行动作前检查规则。证据等级为厂商防护预览。",
+      "summary": "AWS 12 月 1 日发布 Greenlight 预览。系统可从流程文档和智能体的操作记录提出规则，由管理员审阅批准。运行时，独立于智能体的系统会核验动作是否符合已批准规则，初始工具和网络权限由管理员明确开放。\nEN: AWS previewed Greenlight, which checks agent actions against approved rules outside the agent before execution.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "把规则审批和执行前检查放入同一项防护，状态明确为预览。"
+      },
+      "sources": [
+        {
+          "name": "AWS",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/",
+          "originalTitle": "AWS Greenlight (Preview)"
+        }
+      ]
+    },
+    {
+      "id": "berkshire-buffett-succession",
+      "category": "市场商业",
+      "title": "巴菲特辞世，伯克希尔由阿贝尔掌舵",
+      "brief": "伯克希尔披露名誉董事长巴菲特辞世，享年 96 岁。本刊简述此前已完成的管理交接。",
+      "summary": "伯克希尔于美国中部时间 12 月 1 日公布巴菲特辞世。格雷格·阿贝尔（Greg Abel）已于今年 1 月接任首席执行官。对公司业务而言，观察重点是新管理层持续公布的经营和资本配置决策。人物生平和交接细节见人物动态追踪完整报道。\nEN: Berkshire announced Warren Buffett's death at 96. Greg Abel took over as CEO in January.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "对重大人物事件只从公司运营交接简述，并链接人物刊完整报道。"
+      },
+      "sources": [
+        {
+          "name": "本站·人物动态追踪（完整报道）",
+          "url": "https://rich-richer.github.io/p/people-watch/?date=2026-12-03#warren-buffett-berkshire-passing"
+        },
+        {
+          "name": "Berkshire Hathaway",
+          "url": "https://www.berkshirehathaway.com/news/dec0126.pdf",
+          "originalTitle": "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus"
+        }
+      ]
+    },
+    {
+      "id": "salesforce-fy27-q3",
+      "category": "市场商业",
+      "title": "Salesforce 季度营收增 13%",
+      "brief": "Salesforce 第三财季营收 116 亿美元，其中 Informatica 并表贡献 4.7 亿美元。",
+      "summary": "Salesforce 于美国时间 12 月 2 日披露 2027 财年第三季度财报，营收 116 亿美元，同比增 13%，其中 Informatica 并表贡献 4.7 亿美元。订阅与支持收入增 14%。公司还披露，高级许可证约占销售和服务云许可证的 6%。并表贡献和许可组合变化有助于解释收入变动。\nEN: Salesforce reported $11.6B in quarterly revenue, up 13% year on year, including $470M from Informatica.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "从并表与许可组合解释企业软件财报，避免拿股价替代经营事实。"
+      },
+      "sources": [
+        {
+          "name": "Salesforce",
+          "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/?bc=OTH",
+          "originalTitle": "Salesforce Delivers Record Third Quarter Fiscal 2027 Results"
+        },
+        {
+          "name": "美国证券交易委员会",
+          "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+          "originalTitle": "Salesforce Delivers Record Third Quarter Fiscal 2027 Results"
+        }
+      ]
+    },
+    {
+      "id": "nio-2026-q3-earnings",
+      "category": "市场商业",
+      "title": "蔚来第三季度营收增 55.8%",
+      "brief": "蔚来季度交付 10.92 万辆，营收约 339.5 亿元人民币，净亏损同比收窄。",
+      "summary": "蔚来 12 月 1 日发布未经审计的第三季度财报。三品牌合计交付同比增 25.4%。整车毛利率为 17.2%，高于上年同期的 14.7%，低于上一季的 18.5%。季度净亏损 3,280 万元，上年同期约为 34.81 亿元。\nEN: NIO's quarterly revenue rose 55.8% to RMB34B, deliveries grew 25.4%, and net loss narrowed to RMB32.8M.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "同时呈现交付、利润和季度间变化，避免把收入增长等同于全面盈利。"
+      },
+      "sources": [
+        {
+          "name": "蔚来投资者关系",
+          "url": "https://ir.nio.com/news-releases/news-release-details/nio-inc-reports-unaudited-third-quarter-2026-financial-results",
+          "originalTitle": "NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results"
+        },
+        {
+          "name": "香港交易所",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1201/2026120102890.pdf",
+          "originalTitle": "NIO Inc. Reports Unaudited Third Quarter 2026 Financial Results"
+        }
+      ]
+    },
+    {
+      "id": "snowflake-fy27-q3",
+      "category": "市场商业",
+      "title": "Snowflake 季度产品收入增 45%",
+      "brief": "Snowflake 产品收入升至 16.8 亿美元，公司披露 CoWork 已覆盖超过 8,500 个账户。",
+      "summary": "Snowflake 于美国时间 12 月 2 日公布 2027 财年第三季度财报，产品收入 16.8 亿美元，同比增 45%。总营收 17.4 亿美元，同比增 43%。公司称 CoWork 已覆盖逾 8,500 个账户，本季新增逾 2,700 个。账户数按季度最后四周的平均口径计算，可用来观察产品覆盖范围。\nEN: Snowflake's quarterly product revenue rose 45% to $1.68B. The company reported that CoWork reached over 8,500 accounts.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "把企业数据平台的财报增速和 AI 产品账户口径放在一起呈现。"
+      },
+      "sources": [
+        {
+          "name": "Snowflake·SEC 财报附件",
+          "url": "https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/fy2027q3earnings.htm",
+          "originalTitle": "Snowflake Reports Financial Results for the Third Quarter of Fiscal 2027"
+        }
+      ]
+    },
+    {
+      "id": "youtube-recap-2026",
+      "category": "创作者平台",
+      "title": "YouTube 年度回顾新增忠实观众标记",
+      "brief": "YouTube 全球推出年度回顾，观众可查看多年记录及与常看创作者的互动身份。",
+      "summary": "YouTube 12 月 1 日宣布推送 2026 年度回顾（Recap），新增互动问答卡片和最长六年的观看回顾。进入创作者前 5,000 名粉丝的观众或早期订阅者，可能看到专属标记。观众可更新应用后点开头像，或访问 youtube.com/recap。\nEN: YouTube launched its 2026 Recap globally, adding trivia, a six-year scrapbook and status badges for some fans.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "报道平台新增的粉丝标记条件和观众入口，聚焦创作者与受众关系。"
+      },
+      "sources": [
+        {
+          "name": "YouTube 官方博客",
+          "url": "https://blog.youtube/news-and-events/youtube-recap-2026/",
+          "originalTitle": "YouTube Recap 2026 is here"
+        }
+      ]
+    },
+    {
+      "id": "november-global-temperature-era5",
+      "category": "科学",
+      "title": "ERA5 显示 11 月全球气温异常达 2.05°C",
+      "brief": "研究者据 ERA5 计算，11 月全球均温较工业化前高 2.05°C，刷新该数据集月度纪录。",
+      "summary": "气候科学家泽克·豪斯法瑟（Zeke Hausfather）12 月 2 日发布基于哥白尼 ERA5 数据的分析。相对 1850 至 1900 年平均，11 月升温约 2.05°C，是该数据集自 1940 年起首个触及 2°C 的月份。他将这一高值与强厄尔尼诺及长期变暖联系起来，《巴黎协定》温控目标按多年尺度衡量。\nEN: An ERA5 analysis puts November at 2.05°C above preindustrial levels, the first month in the dataset to reach 2°C.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "明确比较基期、数据集及月度与长期统计的时间尺度。"
+      },
+      "sources": [
+        {
+          "name": "Zeke Hausfather·The Climate Brink",
+          "url": "https://www.theclimatebrink.com/p/the-first-month-above-2c",
+          "originalTitle": "The first month above 2C"
+        },
+        {
+          "name": "哥白尼气候变化服务",
+          "url": "https://pulse.climate.copernicus.eu/",
+          "originalTitle": "Climate Pulse"
+        }
+      ]
+    },
+    {
+      "id": "cuprate-infinite-layer-two-doping",
+      "category": "科学",
+      "title": "无限层铜氧化物实现两种掺杂超导",
+      "brief": "《自然》论文报告在两类无限层薄膜中观察到超导，为比较空穴与电子掺杂提供样品。",
+      "summary": "12 月 1 日发表的《自然》论文报告，研究团队分别在空穴掺杂及电子掺杂的铜氧化物单晶薄膜中实现超导，两类薄膜都保留无限层结构。沿铜氧平面与垂直平面的电阻差异明显，与导电主要发生在平面内的研究结论一致。\nEN: A Nature study reports superconductivity in hole- and electron-doped infinite-layer cuprate films, with strongly anisotropic resistance.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "空穴与电子掺杂可在保留无限层结构的样品中比较，研究结论限于薄膜。"
+      },
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/s41586-026-11486-4",
+          "originalTitle": "Hole- and electron-doped infinite-layer cuprate superconductors"
+        }
+      ]
+    },
+    {
+      "id": "europa-clipper-earth-flyby-reminder",
+      "category": "近期提醒",
+      "title": "木卫二快船周五凌晨掠过地球",
+      "brief": "北京时间 12 月 4 日 04:14，NASA 的木卫二快船预计在非洲以西最接近地球。",
+      "summary": "NASA 预计木卫二快船将于北京时间 12 月 4 日 04:14 最接近地球。探测器将借地球引力调整航线，NASA 预计九台科学仪器在飞掠期间采集数据用于校准。可通过 NASA 的 Eyes on the Solar System 在线跟踪，预定于 2030 年抵达木星。\nEN: Europa Clipper is due to pass Earth at 04:14 Beijing time on Dec. 4 for a gravity assist and instrument calibration.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "给出下一期之前可跟踪的航天节点，并将美国东部时间换算成北京时间。"
+      },
+      "sources": [
+        {
+          "name": "NASA Science",
+          "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+          "originalTitle": "What’s Up: December 2026 Skywatching Tips from NASA"
+        },
+        {
+          "name": "NASA Science",
+          "url": "https://science.nasa.gov/blogs/europa-clipper/2026/11/25/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+          "originalTitle": "NASA’s Europa Clipper Zooming by Earth on Way to Jupiter’s Icy Moon"
+        }
+      ]
+    }
+  ]
+}
