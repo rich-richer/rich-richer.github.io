@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-06T16:29:26+08:00",
+  "coverage": {
+    "start": "2026-11-28T23:59:59+08:00",
+    "end": "2026-12-05T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "report-inn-channel-reconciliation-summary",
+      "title": "执行摘要：小酒店会为两渠道差异对账付费吗？",
+      "brief": "保留前台系统，先查两渠道的订单差异，再用付费试点判断是否值得接入房态同步。置信度：中。",
+      "summary": "本期问题：中国有 15–50 间房的独立住宿门店，会为两个线上旅行平台（online travel agency，OTA）的房态同步和差异对账付费吗？结论：先卖一份能复核、能交班的差异清单，只有现有工具解决不了且门店愿意付费，才值得接入一对渠道的实时房态。依据：中国饭店协会 4 月 24 日公布的报告解读显示，按报告口径，15–29 间客房的酒店连锁化率仅 13.40%，而渠道同步已有供应商产品。置信度：中，国内已有竞争，独立门店的付费率和旺季服务成本仍需实测。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "把渠道工具的市场竞争落到门店是否愿意为一项可验收的工作多付钱。"
+      },
+      "sources": [
+        {
+          "name": "中国饭店协会",
+          "url": "https://www.chinahotel.org.cn/articles/17733"
+        },
+        {
+          "name": "Mews 产品页",
+          "url": "https://www.mews.com/en/products/mews-channel-manager",
+          "originalTitle": "Channel Manager Software, Powered by SiteMinder"
+        }
+      ]
+    },
+    {
+      "id": "outset-series-c-customer-research",
+      "title": "Outset 获 8000 万美元做客户访谈",
+      "brief": "Outset 用 AI 主持客户访谈，C 轮融资 8000 万美元。启示：按可复核的决策证据验收。",
+      "summary": "美国 C 轮企业 Outset 为产品、市场与客户体验团队提供人工智能（AI）主持的深度访谈，覆盖招募、追问和归纳。怎样赚钱：定价页采用企业定制报价，单价及收费单位未公开。增长证据：12 月 2 日公司宣布完成 8000 万美元 C 轮，Scale Venture Partners 领投，公司披露累计融资 1.31 亿美元。⚠️ 待核实：未找到经审计或权威披露的营收数据。分析：中国可从产品体验复盘或出海品牌访谈切入，用同一访谈提纲对比人工访谈、访谈机器人和普通问卷产出的有效证据。风险：录音、转写及向境外工具传输前要确认个人信息处理条件和平台条款。抽样偏差和诱导性追问会损伤调研信誉，人工质检与样本招募成本可能侵蚀毛利。",
+      "category": "机会新闻",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "提供一条从问卷和人工访谈之间切入、可直接测产出质量的产品假设。"
+      },
+      "sources": [
+        {
+          "name": "Outset 公告",
+          "url": "https://outset.ai/resources/blog/outset-raises-series-c",
+          "originalTitle": "Outset reaches $131M in total funding to bring customers into every decision"
+        },
+        {
+          "name": "Scale Venture Partners",
+          "url": "https://www.scalevp.com/blog/announcing-our-investment-in-outset",
+          "originalTitle": "Announcing our investment in Outset"
+        },
+        {
+          "name": "Outset 定价",
+          "url": "https://outset.ai/pricing",
+          "originalTitle": "Pricing"
+        }
+      ]
+    },
+    {
+      "id": "reonic-series-b-installer-workflows",
+      "title": "Reonic 获 4000 万欧元做安装商软件",
+      "brief": "Reonic 把清洁能源安装商的设计和业务管理合在一起，公布 B 轮融资。启示：先验证报价周转。",
+      "summary": "德国 B 轮企业 Reonic 为光伏、储能及热泵等安装企业整合项目设计、报价与业务管理。怎样赚钱：官方账单文档显示采用按许可席位收费的月度或年度订阅。增长证据：12 月 1 日公司以 4000 万欧元口径披露 B 轮，Lazard Elaia Capital 领投，Acton Capital 与 Rabo Investments 参与。公司自报全球已有超过 4500 家安装企业使用，公告未给出付费比例。⚠️ 待核实：未找到经审计或权威披露的营收数据。分析：中国可先在一个区域接入有资质的安装团队，验证询价到审定报价的用时，从公开部件目录与安装商自己的审批单切入。风险：工程判断及安装由有资质人员负责，错误报价会引发返工和赔付。设备与地方要求的持续变动也会推高更新成本。",
+      "category": "机会新闻",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "软件席位和安装商使用规模都有公开依据，便于检验报价工具的付费逻辑。"
+      },
+      "sources": [
+        {
+          "name": "Reonic 公告",
+          "url": "https://reonic.com/fr-fr/news/reonic-raises-40-million-series-b/",
+          "originalTitle": "Reonic lève 40 millions d’euros pour mettre l’IA au service des artisans"
+        },
+        {
+          "name": "Reonic 帮助中心",
+          "url": "https://docs.reonic.com/docs/en/settings-company-licenses-billing",
+          "originalTitle": "Manage licenses and subscription invoices"
+        }
+      ]
+    },
+    {
+      "id": "re-leased-growth-investment-property",
+      "title": "Re-Leased 宣布 1.2 亿美元增长投资",
+      "brief": "商业物业软件商 Re-Leased 宣布 1.2 亿美元增长投资。启示：先做合同与账单的人工复核队列。",
+      "summary": "创立于新西兰的成长阶段软件企业 Re-Leased 为商业物业运营团队集中管理租约、物业和财务，并对接已有会计系统。怎样赚钱：按订阅方案向企业收费，美国定价页列出不同功能方案，需向销售询价。增长证据：12 月 1 日公司宣布一项由 FTV Capital 领投的 1.2 亿美元增长投资。截至本期截稿，公告所述交易仍待交割，预计在年底完成，须取得新西兰海外投资办公室同意并满足惯常条件。公司自报平台服务逾 20 国近 2000 家物业企业。⚠️ 待核实：未找到经审计或权威披露的营收数据。分析：中国可从园区或写字楼的租约到期提醒、应收差异排查做起，验证能否兼容既有财务系统。风险：审阅合同需明确授权，金额错误或催收误发会损伤租户关系。由人员复核并在原财务系统办理收付款，持续跟踪集成与支持成本。",
+      "category": "机会新闻",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "交易的交割状态有正式披露，可用来讨论物业软件如何在已有财务系统间协作。"
+      },
+      "sources": [
+        {
+          "name": "Re-Leased 公告",
+          "url": "https://www.re-leased.com/blog/re-leased-secures-120-million-investment-led-by-ftv-capital-to-bring-agentic-ai-to-commercial-real-estate",
+          "originalTitle": "Re-Leased Secures US$120 Million Investment Led by FTV Capital to Bring Agentic AI to Commercial Real Estate"
+        },
+        {
+          "name": "FTV Capital 公告",
+          "url": "https://ftvcapital.com/2026/re-leased-secures-120-million-investment-led-by-ftv-capital-to-bring-agentic-ai-to-commercial-real-estate/",
+          "originalTitle": "Re-Leased Secures $120 Million Investment Led by FTV Capital to Bring Agentic AI to Commercial Real Estate"
+        },
+        {
+          "name": "Re-Leased 美国定价",
+          "url": "https://www.re-leased.com/en-us/pricing",
+          "originalTitle": "Re-Leased Pricing USA"
+        },
+        {
+          "name": "Re-Leased 服务条款",
+          "url": "https://www.re-leased.com/resources/terms-conditions",
+          "originalTitle": "Terms & Conditions"
+        }
+      ]
+    },
+    {
+      "id": "report-inn-channel-reconciliation-demand",
+      "title": "需求与市场：按门店盘交易差异",
+      "brief": "全国出游人次只能交代背景，首批市场要从同一片区里确有差异、能提供账单的门店数起算。",
+      "summary": "文旅部 10 月 26 日公布的抽样调查显示，2026 年前三季度国内居民出游 53.07 亿人次，同比增长 6.2%。这个口径包含各种国内出游，不能换算住宿订单、独立门店或软件采购。分析：把潜在客户限定为同一旅游片区、同时有两个线上渠道且每周人工对账的 15–50 间房门店。访谈记录过去四周的改退单、手工补录、前台核对时长和结算差异，再从能合法导出对账数据、愿意让店长试用的门店逐级缩小。没有实测门店数或付费率之前，保留市场规模未知。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "交代总体需求资料的使用边界，并给出门店级取样口径。"
+      },
+      "sources": [
+        {
+          "name": "文化和旅游部",
+          "url": "https://zwgk.mct.gov.cn/zfxxgkml/tjxx/202610/t20261026_967476.html"
+        }
+      ]
+    },
+    {
+      "id": "report-inn-channel-reconciliation-peers",
+      "title": "对标公司：小店端与分销端",
+      "brief": "比较现有管理系统与分销网络，先找它们覆盖不到的对账细节。",
+      "summary": "国内对标订单来了提供酒店管理系统（property management system，PMS），将房态、分销和财务结算一起提供。4 月 30 日公司自报 25 万家酒店和民宿选择其系统，未给出付费活跃门店数。澳大利亚 SiteMinder 提供酒店分销及预订技术，2 月公布的 2026 财年半年度报告披露期末覆盖约 5.3 万家住宿设施。两家披露口径不同，不能直接相除比较市场份额。分析：国内团队先用两家客户的实际取消单和结算账单，检验现有工具能否解释差异。若已能解释并交班，新软件需要转向明细更复杂的客户群才能成立。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用国内与海外公开经营口径区分渠道同步和独立财务复核。"
+      },
+      "sources": [
+        {
+          "name": "订单来了公告",
+          "url": "https://www.dingdandao.com/document/69f30a46e4b06f74660c94ed"
+        },
+        {
+          "name": "SiteMinder 财报",
+          "url": "https://www.siteminder.com/wp-content/uploads/2026/02/260225_H1FY26-Release.pdf",
+          "originalTitle": "Smart Platform momentum driving strong growth, more than doubling EBITDA and strengthening unit economics"
+        }
+      ]
+    },
+    {
+      "id": "report-inn-channel-reconciliation-economics",
+      "title": "商业模式与收入成本：一店的账",
+      "brief": "按店订阅及首次接入费分别验证，优先量录入配置和周末支持工时。",
+      "summary": "订单来了公开定价页列出免费基础版、按店和房间规模计费的专业版、以及带首年实施费的商务版。分析：如果只做对账，先试按店订阅和一次性配置费，分开观察付费理由。单位经济（unit economics）示例：每店每月 300 元，远程支持 2 小时、每小时成本 80 元，云与消息成本 30 元，直接贡献为 110 元，尚未扣除接入、销售、渠道分成或税费。这组编辑假设用来划出成本线，非市场报价。试点应实记房型匹配和跨日退款对账工时，再决定是否能报续订价。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "给试点团队公开收费对照和能代入实测数据的收支边界。"
+      },
+      "sources": [
+        {
+          "name": "订单来了定价",
+          "url": "https://www.dingdandao.com/price"
+        }
+      ]
+    },
+    {
+      "id": "report-inn-channel-reconciliation-competition",
+      "title": "竞争与进入门槛：获准接入才算数",
+      "brief": "优先用已有合作方或渠道认可的数据导出，接入权限和房型映射决定能否复制。",
+      "summary": "连锁与单店能通过前台系统、渠道后台或分销工具同步库存。Booking.com 连接门户列出分销连接能力，并说明目前不受理单体住宿设施直连。其规则用于说明渠道授权门槛，国内平台需逐一核对。分析：小团队先把两家已授权渠道的房型、日期和订单状态对应起来，保留供门店复核的差异来源，随后才评估是否由获准合作方写入房态。资金优先投在可重复的接入、测试和节假日支持；如果每店都需要专用接口或长期驻场，跟现有系统合作的成本更可控。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "把连接权限和售后责任放进竞争评估，避免只按功能列表判断。"
+      },
+      "sources": [
+        {
+          "name": "Booking.com 连接门户",
+          "url": "https://connect.booking.com/",
+          "originalTitle": "Booking.com Connectivity Portal"
+        }
+      ]
+    },
+    {
+      "id": "report-inn-channel-reconciliation-china",
+      "title": "中国落地条件：门店授权与数据最小化",
+      "brief": "优先核对两渠道的授权与账单粒度，产品只处理对账所需的数据。",
+      "summary": "《个人信息保护法》第六条要求处理目的明确、合理，收集限于最小范围。分析：对账首批数据优先由门店在现有工具中整理，再按必要范围提取房型代码、入住日、订单状态和应结金额。可识别个人的订单字段仍需按法律明确处理目的、角色和保存期限。住宿登记留在门店依法办理的流程，接入前核对当地对具体业态的经营和登记要求。门店和渠道继续以原有合规通道收付，试点团队要有懂夜审及渠道账单的人，确认可授权访问、字段可匹配、异常有人负责。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "将渠道试点限制在业务必要的数据和门店现有的资金处理路径。"
+      },
+      "sources": [
+        {
+          "name": "工信部天津市通信管理局",
+          "url": "https://tjca.miit.gov.cn/zwgk/zcwj/flfg/art/2023/art_3fea1b20e08b4123a59d05294d12b5af.html"
+        }
+      ]
+    },
+    {
+      "id": "report-inn-channel-reconciliation-risks",
+      "title": "主要风险：超售与退款误判",
+      "brief": "重试、取消回补和日期口径会改变可售库存，异常判断要给人留出复核时间。",
+      "summary": "Booking.com 的超售排查文档指出，有些预订变更或取消会触发平台自动回补，因此排查需对照事件顺序。各平台的规则和时间粒度会不同。分析：上线前构造同一房型多渠道同时下单、取消后回补、退款跨结算日、接口断线恢复四类测试，任何无法解释的库存偏差都触发人工复核。自动写错库存可能导致无法履约和差评，擅用账户触及平台规则或隐私义务，假日故障会推高支持成本。淡季样本还会低估旺季负荷，两种条件分别记录恢复时长。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "明确哪些库存和账单异常必须触发值班人员复核。"
+      },
+      "sources": [
+        {
+          "name": "Booking.com 开发者文档",
+          "url": "https://developers.booking.com/connectivity/docs/con-faq-reservations-troubleshooting-overbookings",
+          "originalTitle": "Troubleshooting overbookings"
+        }
+      ]
+    },
+    {
+      "id": "report-inn-channel-reconciliation-scenarios",
+      "title": "情景预测：以付费和支持时间分档",
+      "brief": "三种情景都用试点可观察信号分档，避免把旅行平台样本变成当地付费率预测。",
+      "summary": "SiteMinder 6 月 9 日公布 2026 年中报告，基于自身平台上 22 个市场的 6–9 月住宿预订数据，部分市场出现预订和取消率同时增加。这个样本提示需测试变更量大的时段，无法代表中国独立门店。分析：乐观情景假设渠道授权稳定且门店能每周至少省 2 小时，触发信号为三家门店中两家付费并达到省时线，才推进写入试点。基准情景假设对账痛点存在但接入慢，若一家付费且仅能稳定导出账单，就继续交付只读清单。保守情景是假设免费工具已覆盖主要问题，三家均拒付或每店持续需要每月两小时以上的支持，暂停扩店。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "把三档判断写成可观察的支付、工时和授权信号。"
+      },
+      "sources": [
+        {
+          "name": "SiteMinder 年中报告公告",
+          "url": "https://www.siteminder.com/news/siteminder-hotel-booking-trend-mid-year-2026/",
+          "originalTitle": "SiteMinder mid-year report: Global hotel demand to hold firm, peak in September"
+        }
+      ]
+    },
+    {
+      "id": "report-inn-channel-reconciliation-actions",
+      "title": "30 天可验证行动：做完一轮夜审",
+      "brief": "用两渠道的历史样本对照人工夜审，再试报价和一个周末的只读验证。",
+      "summary": "Booking.com 开发指南给出验证测试预订及其变更、取消的途径，本试点相应先用测试数据校对。第 1 周访谈同一县域 10 位店长，记录用时、两渠道和采购权限。第 2 周经授权选 3 店取得不含客人身份信息的样本，汇总两渠道过去 7 天的房态、退改与结算差异，店长逐条确认。第 3 周影子运行一个周末，只发送差异清单，记录漏报、误报和处理时长。第 4 周向 3 店发出书面试点报价，记实付、退款原因和支持成本。只有至少两家付费、每店每周至少省 2 小时且没有未解释的重大差异，才考虑接入房态写入。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "让四周内收集到的订单复核、耗时和付款记录决定是否扩大试点。"
+      },
+      "sources": [
+        {
+          "name": "Booking.com 测试指南",
+          "url": "https://developers.booking.com/connectivity/docs/tut-create-test-reservation/epilogue",
+          "originalTitle": "Epilogue – What's next?"
+        }
+      ]
+    }
+  ]
+}

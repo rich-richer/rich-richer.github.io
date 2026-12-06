@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-06T16:29:26+08:00",
+  "coverage": {
+    "start": "2026-11-28T23:59:59+08:00",
+    "end": "2026-12-05T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "us-agencies-accelerate-pqc-migration",
+      "title": "美国三机构敦促加快后量子密码迁移",
+      "brief": "美国三机构评估近期 AI 研究尚未造成迫在眉睫的广泛威胁。NIST 建议优先迁移高风险和关键系统。",
+      "summary": "本周监测结论：【证据等级：不适用】本周有 AI 工具相关接口漏洞披露和厂商修复，提示词注入、越狱研究两类未见符合本刊核验标准的新披露。12 月 2 日，美国国家网络总监办公室、国家安全局和网络安全与基础设施安全局联合声明称，企业披露的 AI 研究影响部分现用密码技术的安全性。三机构与企业沟通后的评估是，近期进展尚未构成迫在眉睫的广泛威胁。美国国家标准与技术研究院（NIST）12 月 3 日表示，对现行后量子密码（PQC）标准仍有信心，建议优先迁移高风险和关键系统，并预告将修订旧算法淘汰时间表。修复状态：不适用。",
+      "category": "防御与缓解",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "美国主管机构公开说明当前风险判断，NIST 同时给出关键系统优先迁移的依据。"
+      },
+      "sources": [
+        {
+          "name": "美国国家安全局（NSA）",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/",
+          "originalTitle": "Joint Statement from ONCD, NSA, and CISA on Recent Advances in Cryptographic and Cybersecurity Capabilities"
+        },
+        {
+          "name": "美国国家标准与技术研究院（NIST）",
+          "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+          "originalTitle": "NIST Statement on Implications of Recent Research on Cryptographic Security"
+        }
+      ]
+    },
+    {
+      "id": "eu-ai-act-article-50-existing-systems-deadline",
+      "title": "欧盟存量生成式系统的内容标记过渡期届满",
+      "brief": "12 月 2 日起，适用的存量生成式 AI 系统须提供机器可读标记，并使生成内容可被检测。",
+      "summary": "【证据等级：不适用】欧盟《人工智能法》第 50 条第 2 款对一批存量系统的过渡期于 12 月 2 日届满。欧委会实施时间表说明，适用对象是 2026 年 8 月 2 日前已投放市场、能生成合成音频、图像、视频或文本的系统提供方，包括符合条件的通用人工智能系统。条文要求对输出做机器可读标记，并使其可被检测为由 AI 生成或修改。条文对通常的辅助编辑等情形设有例外。提供方的技术标记义务与部署方针对深度伪造等内容承担的披露义务分别规定。修复状态：不适用。",
+      "category": "政策监管",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "明确过渡期适用的存量系统范围，以及提供方技术标记与部署方披露的责任分工。"
+      },
+      "sources": [
+        {
+          "name": "欧盟委员会 AI 法服务台",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/timeline/timeline-implementation-eu-ai-act",
+          "originalTitle": "Timeline for the Implementation of the EU AI Act"
+        },
+        {
+          "name": "欧盟委员会 AI 法服务台条文",
+          "url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50?full=1",
+          "originalTitle": "Article 50: Transparency obligations for providers and deployers of certain AI systems"
+        }
+      ]
+    },
+    {
+      "id": "ditchley-dumfries-house-ai-principles",
+      "title": "英国迪奇利基金会发布 AI 治理原则",
+      "brief": "《邓弗里斯宫原则》倡议审慎开发前沿 AI，并强调由人承担系统全生命周期的责任。",
+      "summary": "【证据等级：不适用】12 月 4 日，英国迪奇利基金会发布 AI 治理文件《邓弗里斯宫原则》。文件源自 9 月由英国国王召集的讨论，参与方包括技术企业、政府、学界和社会组织。原则强调审慎开发前沿 AI、明确人的责任，并考虑技术应用对社会与环境的影响。英国皇家工程院院长在发布公告中建议明确从设计、使用到停用各环节的责任人，持续测试和监控系统，并保留人工干预能力。文件属于自愿治理倡议。修复状态：不适用。",
+      "category": "研究者与组织",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "两家会议组织方公开发布治理原则，工程界代表同时提出负责人、持续测试和人工干预等落实方向。"
+      },
+      "sources": [
+        {
+          "name": "迪奇利基金会（Ditchley Foundation）",
+          "url": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+          "originalTitle": "Ditchley launches the Dumfries House Principles on AI"
+        },
+        {
+          "name": "国王基金会（The King’s Foundation）",
+          "url": "https://kings-foundation.org/the-dumfries-house-principles-on-artificial-intelligence-published/",
+          "originalTitle": "The Dumfries House Principles on Artificial Intelligence published"
+        }
+      ]
+    },
+    {
+      "id": "canada-export-controls-cyber-breach",
+      "title": "加拿大披露出口管制系统入侵",
+      "brief": "加拿大外交部确认系统遭入侵并已恢复服务。攻击者疑似使用 AI 工具，调查仍在继续。",
+      "summary": "【已发现实际利用】加拿大外交部 11 月 30 日声明，11 月 25 日发现出口管制线上系统（NEXCOL）遭入侵。外交部说，政府网络中的未授权活动初步看来涉及攻击者使用 AI 工具，公告尚未确认 AI 在事件中的作用。受影响系统一度下线，实施防护并完成恢复测试后于 11 月 28 日恢复全部服务。外交部长已要求联系受影响用户，公告未说明受影响人数和数据范围。修复状态：服务已恢复，事件调查及影响处置仍在进行。",
+      "category": "研究者与组织",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "官方声明区分已经确认的真实入侵、正在调查的 AI 归因和服务恢复情况。"
+      },
+      "sources": [
+        {
+          "name": "加拿大外交部",
+          "url": "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html",
+          "originalTitle": "Statement by Minister of Foreign Affairs on cyber security breach"
+        }
+      ]
+    },
+    {
+      "id": "edb-aidb-mcp-authentication-fix",
+      "title": "EDB 确认并修复智能体接口认证漏洞",
+      "brief": "AIDB 的模型上下文协议接口在部分部署中存在认证缺陷。EDB 建议升级到修复版本。",
+      "summary": "【已确认漏洞】EDB 12 月 3 日发布安全公告，确认旗下 AI Database（AIDB）的模型上下文协议（MCP）接口存在认证漏洞（CVE-2026-141488）。受影响范围包括启用接口的部分 AIDB 7.7.0 至 7.8.0 部署，以及 AWS Marketplace 上相关 Agent Factory 1.0 至 1.3 版。修复状态：AIDB 从 7.9.0 起修复，相关 Agent Factory 从 1.4 起修复。升级前应核对数据库版本和认证兼容性。暂缓升级且业务不需要该接口时，可关闭接口。",
+      "category": "厂商回应与修复",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "提供受影响版本和厂商修复版本，便于负责数据库及智能体连接的团队排查。"
+      },
+      "sources": [
+        {
+          "name": "EDB 7.9.0 升级说明",
+          "url": "https://www.enterprisedb.com/docs/aidb/latest/release-notes/7/aidb_7.9.0_rel_notes/#upgrading-from-780",
+          "originalTitle": "AIDB 7.9.0 release notes v7"
+        },
+        {
+          "name": "EDB 7.10.0 发行说明",
+          "url": "https://www.enterprisedb.com/docs/aidb/latest/release-notes/7/aidb_7.10.0_rel_notes/",
+          "originalTitle": "AIDB 7.10.0 release notes v7"
+        }
+      ]
+    },
+    {
+      "id": "cloudflare-post-quantum-2027-plan",
+      "title": "Cloudflare 将后量子迁移提前至 2027 年",
+      "brief": "公司将全面迁移目标提前两年，接下来也要更换证明通信对端身份的证书和签名。",
+      "summary": "【证据等级：不适用】Cloudflare 12 月 3 日宣布，将所有产品和内部基础设施完成后量子密码（PQC）迁移的目标从 2029 年提前到 2027 年底。公司称，约 73% 的人类用户到其网络的连接已使用后量子加密保护，但仍使用传统证书来证明对端身份。公司计划于 2027 年第一季度具备签发后量子证书的能力，并要求关键供应商保护 Cloudflare 数据时采用后量子密码。客户若要评估整条链路，还需核对自身源站和其他服务商的认证支持。修复状态：不适用，完整迁移仍是厂商计划。",
+      "category": "防御与缓解",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "厂商公布产品迁移的目标年份和阶段进度，读者可区分已部署的加密与仍在迁移的认证。"
+      },
+      "sources": [
+        {
+          "name": "Cloudflare",
+          "url": "https://blog.cloudflare.com/project-quantum-leap/",
+          "originalTitle": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027"
+        }
+      ]
+    },
+    {
+      "id": "pqc-cryptographic-inventory-and-prioritization",
+      "title": "技术解析：后量子迁移先盘点密码资产",
+      "brief": "单独记录密钥交换、数字签名及供应商依赖，按数据保密期限和业务关键性安排验证和迁移。",
+      "summary": "【证据等级：不适用】密码资产盘点是记录系统在何处用什么密码技术、保护哪些数据，并由谁维护。美国国家标准与技术研究院（NIST）10 月 27 日发布的后量子密码（PQC）路线图把盘点作为迁移起点。AI 加快密码研究时，漏记的旧证书、签名组件或供应商连接会拖慢整体升级。开发者可分别登记密钥交换、数字签名及依赖库。企业可按保密期限与业务关键性排序，并先在非生产环境验证互通。网站运营者可向证书或托管商确认换证安排。Google 12 月 3 日给出了 Chrome 相关的站点证书更换通知，并说明正在测试后量子证书的互通性。修复状态：不适用。",
+      "category": "技术解析",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用 NIST 2026 年 10 月路线图解释密码资产盘点，结合本周浏览器通知说明证书依赖。"
+      },
+      "sources": [
+        {
+          "name": "美国国家标准与技术研究院（NIST）",
+          "url": "https://csrc.nist.gov/News/2026/transition-to-pqc-standards-nist-ir-8547",
+          "originalTitle": "Transition to PQC Standards | NIST IR 8547"
+        },
+        {
+          "name": "美国国家网络安全卓越中心（NCCoE）",
+          "url": "https://www.nccoe.nist.gov/applied-cryptography/migration-to-pqc",
+          "originalTitle": "Migration to Post-Quantum Cryptography"
+        },
+        {
+          "name": "Google Chrome 安全团队",
+          "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+          "originalTitle": "Keeping HTTPS Connections Safe in Chrome"
+        }
+      ]
+    }
+  ]
+}
