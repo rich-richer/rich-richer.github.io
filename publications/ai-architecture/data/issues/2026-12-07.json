@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-09T09:05:14+08:00",
+  "coverage": {
+    "start": "2026-11-30T23:59:59+08:00",
+    "end": "2026-12-07T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "qwen4-35b-a3b-open-weights",
+      "title": "通义开放 Qwen4 权重，35B 主体之外另有词组嵌入",
+      "brief": "Qwen4-35B-A3B 以 Apache 2.0 开放权重，支持文字、图像和视频输入。部署时要为额外的词组嵌入预留空间。",
+      "summary": "本周，通义开放新一代混合架构模型，苹果和学界分别试验了生成提速与后训练校正。12 月 4 日，阿里通义团队在 Hugging Face 开放 Qwen4-35B-A3B 权重。按官方模型卡的约数，混合专家模型主体为 350 亿参数，每个词元激活约 30 亿参数，另有约 200 亿参数的 n-gram 嵌入表及 20 亿参数的多词元预测模块。线性注意力与稀疏注意力按层组合，原生上下文上限约 105 万词元。官方还提供 8 位浮点（FP8）权重。每词元激活规模影响计算量，部署所需内存还要计入嵌入表等模块。实际处理速度和长度取决于硬件及推理框架。",
+      "category": "开放权重模型",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "首个开放权重的通义 Qwen4 型号，参数口径与混合注意力设计会影响本地部署的容量估算。"
+      },
+      "sources": [
+        {
+          "name": "通义千问官方模型卡",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "originalTitle": "Qwen/Qwen4-35B-A3B"
+        },
+        {
+          "name": "通义千问官方 FP8 模型卡",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+          "originalTitle": "Qwen/Qwen4-35B-A3B-FP8"
+        }
+      ]
+    },
+    {
+      "id": "apple-dstreamer-speculative-decoding",
+      "title": "苹果让投机解码复用模型缓存，兼顾服务与后训练",
+      "brief": "生成候选词元的适配器直接读取目标模型的缓存，可减少高并发服务和在线强化学习中维护额外缓存的开销。",
+      "summary": "12 月 3 日，苹果 Nikhil Bhendawade 等提交未经同行评审的预印本《DStreamer：面向高吞吐服务和在线可验证奖励强化学习的验收对齐扩散生成》（DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR）。模型内的扩散适配器在一次计算中生成一段候选词元，并复用目标模型的键值缓存；目标模型仍负责验证。在 Qwen3-4B 的 GSM8K 高并发实验中，单请求生成速度相当时，系统总吞吐最高为自回归解码的 3.8 倍。变体在 8 块 H100 上对三种 Qwen3 模型的同步在线强化学习速度达到基线的 1.93 至 2.15 倍。结果随任务、并发设置和硬件而变。",
+      "category": "本周重要论文",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "同一项推理优化在高并发服务和在线后训练两种情境中都有带对照的结果。"
+      },
+      "sources": [
+        {
+          "name": "arXiv · Apple",
+          "url": "https://arxiv.org/abs/2612.04814",
+          "originalTitle": "DStreamer: Acceptance-Aligned Diffusion Streaming for High-Throughput Serving and Online RLVR",
+          "publishedAt": "2026-12-03T01:50:53Z"
+        },
+        {
+          "name": "Hugging Face · Apple",
+          "url": "https://huggingface.co/apple/dStreamer",
+          "originalTitle": "DStreamer"
+        }
+      ]
+    },
+    {
+      "id": "google-deepmind-formal-papers",
+      "title": "谷歌开放 Formal Papers，供复用 Lean 数学证明",
+      "brief": "论文形式化材料和共享定理库可供检索与复查。引用时需核对形式化命题、原文及证明依赖的假设。",
+      "summary": "北京时间 12 月 5 日，Google DeepMind 的 Formal Papers 索引仓库提交首批内容。项目公开了 AI 生成的数学与计算机科学论文形式化材料，以及复用定义和定理的 PaperLib。Lean 4 内核检查的是机器可读命题在所列假设下的证明。原文中的定义、条件和结论是否被忠实翻译，仍需读者逐项比对。部分条目依赖共享库中暂以公理引入的既有定理，项目会在元数据列出依赖。研究者可以从目录追踪这些条件，也可以沿用已有的形式化构件。",
+      "category": "智能体与应用",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "公开形式化材料使研究者能够复用与检查生成成果，命题翻译和依赖仍需核对。"
+      },
+      "sources": [
+        {
+          "name": "GitHub · Google DeepMind",
+          "url": "https://github.com/google-deepmind/formal-papers",
+          "originalTitle": "Formal Papers"
+        },
+        {
+          "name": "Google DeepMind · Formal Papers",
+          "url": "https://google-deepmind.github.io/formal-papers/",
+          "originalTitle": "Formal Papers — Lean 4 Formalizations of Research Mathematics"
+        }
+      ]
+    },
+    {
+      "id": "uzh-sib-self-distillation-recentering",
+      "title": "研究者校正推理模型自蒸馏后的偏移",
+      "brief": "在推理时校正自蒸馏带来的内部激活变化，可恢复一部分准确率，且无需重新训练模型。",
+      "summary": "12 月 3 日，苏黎世大学与瑞士生物信息学研究所（SIB）的 Ruijie Wang 等提交未经同行评审的预印本《训练中偏移，推理中恢复：用特权信息进行同策略自蒸馏后校正推理模型》（Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation）。团队发现，同策略自蒸馏后的模型与原始模型之间存在较稳定的内部激活偏移，推理时减去估算的偏移可恢复长回答预算下损失的准确率。在 Qwen3 和 OLMo 3 的小模型实验中，该方法保留了短预算下 58% 至 95% 的蒸馏收益。证据来自答案可验证的英文数学题，其他语言及开放任务尚待检验。",
+      "category": "本周重要论文",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "给后训练效果的异常提供了一种可检验的解释，并用多个模型对照训练后校正的作用。"
+      },
+      "sources": [
+        {
+          "name": "arXiv · University of Zurich / SIB",
+          "url": "https://arxiv.org/abs/2612.04920",
+          "originalTitle": "Shifted in Training, Recovered at Inference: Recentering Thinking Models in Privileged On-Policy Self-Distillation",
+          "publishedAt": "2026-12-03T03:48:33Z"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-mai-transcribe-25-deployment",
+      "title": "微软升级语音转录的流式和批量接口",
+      "brief": "MAI Transcribe 2.5 支持实时和批量转录，可以传入关键词表，减少会议和客服录音中专业术语的误听。",
+      "summary": "微软在 12 月 3 日发布 MAI Transcribe 2.5。部署上，流式接口适合即时字幕，批量接口适合处理已录制的音频。模型卡列出了说话人区分、词级时间戳与用自定义词表引导识别等能力。团队关于识别准确率的比较来自所选样本，各场景的效果会受语言、背景噪声和多人重叠发言影响。",
+      "category": "推理与部署",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "从部署方式切入，产品发布与完整原文由双语每日新闻报道。"
+      },
+      "sources": [
+        {
+          "name": "本站·双语每日新闻（完整报道）",
+          "url": "https://rich-richer.github.io/p/daily-news/?date=2026-12-07#microsoft-mai-transcribe-25",
+          "originalTitle": "MAI Transcribe 2.5: The new frontier of speech recognition"
+        },
+        {
+          "name": "Microsoft AI",
+          "url": "https://microsoft.ai/pdf/MAI-Transcribe-2.5-Model-Card-Memo.pdf",
+          "originalTitle": "MAI-Transcribe-2.5 Model Card"
+        }
+      ]
+    },
+    {
+      "id": "classic-paper-mikolov-word2vec",
+      "title": "经典论文回顾｜word2vec 怎样学词向量",
+      "brief": "两种轻量训练方法让研究者可以在十亿级词元的文本上学习词向量，成为早期语言处理系统常用的词表示。",
+      "summary": "第 9 篇经典论文为 Google 的 Tomas Mikolov、Kai Chen、Greg Corrado、Jeffrey Dean 所著《向量空间中词表示的高效估计》（Efficient Estimation of Word Representations in Vector Space）。论文于 2013 年 1 月 16 日协调世界时提交 arXiv，并在 ICLR 2013 研讨会以海报展示。论文提出用邻近词预测中心词的 CBOW，以及用中心词预测邻近词的 Skip-gram。轻量的训练目标使研究者能从大规模语料学习稠密词向量，并比较词之间的语法和语义关系。经典 word2vec 为同一个词表条目学习固定向量，难以区分一词多义。后来的上下文词表示可以随句子改变。",
+      "category": "经典论文回顾",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "接续语言模型与深度学习的历史，说明静态词向量的训练方式、普及条件和边界。"
+      },
+      "sources": [
+        {
+          "name": "arXiv · Google",
+          "url": "https://arxiv.org/abs/1301.3781",
+          "originalTitle": "Efficient Estimation of Word Representations in Vector Space",
+          "publishedAt": "2013-01-16T18:24:43Z"
+        },
+        {
+          "name": "AIggy · AI 论文目录",
+          "url": "https://github.com/rich-richer/rich-richer.github.io/blob/main/editorial/paper-catalog.md",
+          "originalTitle": "AI 论文目录"
+        },
+        {
+          "name": "Google Research",
+          "url": "https://research.google/pubs/efficient-estimation-of-word-representations-in-vector-space/",
+          "originalTitle": "Efficient Estimation of Word Representations in Vector Space"
+        }
+      ]
+    }
+  ]
+}

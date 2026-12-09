@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-09T09:05:14+08:00",
+  "coverage": {
+    "start": "2026-12-03T15:32:30+08:00",
+    "end": "2026-12-07T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "flux-31-image-launch",
+      "category": "AI科技",
+      "title": "FLUX 3.1 Image 加快生图，支持局部重绘",
+      "brief": "FLUX 3.1 可在三秒左右生成百万像素图，并通过遮罩指定编辑区域，适合重复修改素材。",
+      "summary": "Black Forest Labs 12 月 3 日发布 FLUX 3.1 Image。用户可框选或涂抹改图区域，便于逐轮修改商品图或分镜。厂商称生成一张百万像素图约需三秒。模型已进 Image Studio 和应用程序接口（API），试用时可先检查改动边缘及原图主体是否走样。\nEN: FLUX 3.1 supports masked image edits. Black Forest Labs says it can generate a one-megapixel image in about three seconds.",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "兼有可核实的生成速度和对创作者直接有用的编辑控制。"
+      },
+      "sources": [
+        {
+          "name": "Black Forest Labs",
+          "url": "https://bfl.ai/blog/flux-3-1/",
+          "originalTitle": "Introducing FLUX 3.1 Image"
+        },
+        {
+          "name": "Recraft",
+          "url": "https://www.recraft.ai/blog/flux-3-1-image",
+          "originalTitle": "FLUX 3.1 Image in Recraft: What's New and How It Compares"
+        }
+      ]
+    },
+    {
+      "id": "youtube-ai-music-subscription-royalties",
+      "category": "创作者平台",
+      "title": "YouTube 逐步取消纯 AI 音乐的订阅分成",
+      "brief": "YouTube 开始将完全由 AI 生成的曲目移出音乐订阅分成，同时逐步上线歌声仿冒检测。",
+      "summary": "12 月 4 日，YouTube 公告称正在调整音乐订阅收入的分配，将完全由 AI 生成的曲目排除。平台同时向参与的艺人及其代表逐步开放歌声仿冒检测，发现匹配后可选择是否请求移除。公告说清了订阅分成的范围，未说明混合创作的判定标准。\nEN: YouTube is phasing fully AI-generated tracks out of music subscription payouts and rolling out vocal likeness detection for artists.",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "同时影响音乐创作者的付费订阅收入和本人歌声被模仿时的处置选择。"
+      },
+      "sources": [
+        {
+          "name": "YouTube 官方博客",
+          "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+          "originalTitle": "How we're protecting and rewarding artists as AI changes music"
+        }
+      ]
+    },
+    {
+      "id": "eu-new-merger-guidelines",
+      "category": "市场商业",
+      "title": "欧盟通过新版并购审查指引",
+      "brief": "欧委会在价格之外纳入创新、投资等长期因素，新指引适用于 2027 年 1 月起申报的并购。",
+      "summary": "欧盟委员会 12 月 7 日通过新版并购审查指引，适用于 2027 年 1 月 1 日起向欧委会申报的并购。审查仍考察价格，也会衡量交易对创新、投资、供应韧性及可持续性的长期影响。新指引给企业申报时应提供哪些证据增加了具体说明。\nEN: The European Commission adopted new merger guidelines covering long-term effects on innovation and investment, effective for filings from Jan. 1.",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "审查框架适用于欧委会受理的未来并购，对企业申报证据有直接影响。"
+      },
+      "sources": [
+        {
+          "name": "欧盟委员会·竞争总司",
+          "url": "https://competition-policy.ec.europa.eu/mergers/new-merger-guidelines_en",
+          "originalTitle": "The New Merger Guidelines"
+        },
+        {
+          "name": "欧盟委员会",
+          "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/speech_26_2710/SPEECH_26_2710_EN.pdf",
+          "originalTitle": "Opening remarks by Executive Vice-President Ribera on the adoption of the New Merger Guidelines"
+        }
+      ]
+    },
+    {
+      "id": "minimax-m4-api-launch",
+      "category": "AI科技",
+      "title": "MiniMax M4 上线，支持视频输入",
+      "brief": "MiniMax M4 面向编程和知识工作，接口可接收文本、图片和视频，返回文本。",
+      "summary": "MiniMax 宣布推出 M4，12 月 3 日起可通过 OpenRouter 调用。模型支持 100 万令牌（token）上下文，OpenRouter 列明可接收文字、图片和视频。试用长文档或长视频前，可先用短样本检查输出遗漏，并按实际输入输出量估算成本。\nEN: MiniMax M4 is available via API, taking text, images and video as input and supporting a one-million-token context window.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "聚焦用户可调用的接口和多模态输入，训练系统由研发刊另行报道。"
+      },
+      "sources": [
+        {
+          "name": "MiniMax",
+          "url": "https://www.minimax.io/blog/m4",
+          "originalTitle": "MiniMax M4: The Intelligence Frontier Under Compute Constraints"
+        },
+        {
+          "name": "OpenRouter",
+          "url": "https://openrouter.ai/minimax/minimax-m4",
+          "originalTitle": "MiniMax M4 - API Pricing & Benchmarks"
+        }
+      ]
+    },
+    {
+      "id": "qwen4-35b-a3b-open-weights",
+      "category": "AI科技",
+      "title": "千问公开 Qwen4-35B-A3B 权重",
+      "brief": "千问发布 Qwen4 系列首个开放权重模型，个人开发者可下载后测试本地工作流。",
+      "summary": "12 月 4 日，通义千问在 Hugging Face 开放 Qwen4-35B-A3B 权重。可用自有材料检验文本与图像任务，部署前按模型卡核对本机的内存需求。模型架构与评测见 AI 研发前沿周报。\nEN: Qwen4-35B-A3B weights are available to download. The AI research weekly covers the architecture and evaluations.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "给读者公开权重的入口及试用提醒，完整研发报道归周报。"
+      },
+      "sources": [
+        {
+          "name": "本站·AI 研发前沿周报（完整报道）",
+          "url": "https://rich-richer.github.io/p/ai-architecture/?date=2026-12-07#qwen4-35b-a3b-open-weights"
+        },
+        {
+          "name": "通义千问官方模型卡",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "originalTitle": "Qwen/Qwen4-35B-A3B"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-mai-transcribe-25",
+      "category": "AI科技",
+      "title": "微软升级语音转写，覆盖 65 种语言",
+      "brief": "MAI Transcribe 2.5 增加语言覆盖并改进说话人区分，按每小时音频 0.10 美元计价。",
+      "summary": "微软 12 月 3 日发布 MAI Transcribe 2.5，支持自动识别语言。微软称，对一小时音频的内部转写测试用时不足六秒。模型已在 Microsoft Foundry 等入口上线，多人会议可先用一段有打断或重叠发言的样本复核说话人标注。\nEN: Microsoft's MAI Transcribe 2.5 supports 65 languages and improves speaker attribution at $0.10 per audio hour.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "给出有明确计价和测试口径的日常转写工具更新。"
+      },
+      "sources": [
+        {
+          "name": "Microsoft AI",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "originalTitle": "MAI Transcribe 2.5: The new frontier of speech recognition",
+          "via": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/p9wcv8c5kykn1w3ua1xu01ij0"
+          }
+        }
+      ]
+    },
+    {
+      "id": "comfy-agent-desktop",
+      "category": "AI科技",
+      "title": "Comfy Agent 登陆桌面版 ComfyUI",
+      "brief": "桌面版可用自然语言搭建和运行节点工作流，并根据本机硬件和已安装模型调整建议。",
+      "summary": "Comfy 12 月 4 日宣布在桌面版推出 Comfy Agent。用户描述目标后，助手会在画布上搭建工作流，节点可以手动调整。首次试用可用询问模式（Ask mode），在批准运行前查看额度估算，并确认它推荐调用的模型。\nEN: Comfy Agent now builds and runs workflows in ComfyUI Desktop and can show a credit estimate before a run in Ask mode.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "桌面入口减少手接节点的步骤，额度提示能帮助评估试用成本。"
+      },
+      "sources": [
+        {
+          "name": "Comfy 官方博客",
+          "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+          "originalTitle": "Comfy Agent is now available in Desktop",
+          "via": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah"
+          }
+        }
+      ]
+    },
+    {
+      "id": "openai-anthropic-pqc-migration-2027",
+      "category": "AI安全观察",
+      "title": "OpenAI 与 Anthropic 提前迁移密码系统",
+      "brief": "两家公司证实在内部测试中发现密码学弱点，并把自身后量子迁移提前至 2027 年上半年。",
+      "summary": "美国当地时间 12 月 5 日，OpenAI 与 Anthropic 联合披露内部测试发现部分现用密码学存在弱点。两家公司称现行后量子标准未受影响，计划于 2027 年上半年迁移自身系统，关键系统更早完成。证据为厂商确认的研究发现，未见公开证据显示已遭实际利用。相关密码系统迁移仍在推进。\nEN: OpenAI and Anthropic moved their post-quantum migration plans to the first half of 2027 following internal research findings.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "新增信息限于影响范围和迁移计划，监管背景见安全刊完整报道。"
+      },
+      "sources": [
+        {
+          "name": "本站·AI 安全公开动态（完整报道）",
+          "url": "https://rich-richer.github.io/p/ai-safety/?date=2026-12-05#us-agencies-accelerate-pqc-migration"
+        },
+        {
+          "name": "OpenAI 与 Anthropic",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+          "originalTitle": "Joint statement from OpenAI and Anthropic on recent advances in cryptography"
+        }
+      ]
+    },
+    {
+      "id": "openai-california-government-access",
+      "category": "市场商业",
+      "title": "加州政府机构可按需采购 ChatGPT",
+      "brief": "OpenAI 与加州签订全州协议。合资格机构免月度席位费，用量打五折，无最低采购承诺。",
+      "summary": "OpenAI 12 月 4 日宣布与加州签订采购协议，允许符合条件的州和地方机构采购 ChatGPT Enterprise。协议免每位用户的月度平台费用，用量打五折，无最低席位数或支出承诺。各机构可按采购流程申请报价，再按部门需求决定如何使用。\nEN: Eligible California state and local agencies can buy ChatGPT Enterprise with no monthly seat fee and a 50% usage discount.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "州级采购将平台席位和用量拆开，地方机构可据实际需求决定采购规模。"
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/expanding-ai-access-california-government/",
+          "originalTitle": "Expanding AI access for California’s public servants",
+          "via": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg"
+          }
+        }
+      ]
+    },
+    {
+      "id": "thomson-reuters-qive-acquisition",
+      "category": "市场商业",
+      "title": "汤森路透拟收购巴西电子发票平台 Qive",
+      "brief": "汤森路透拟把 Qive 的电子发票及付款流程接入现有税务软件，交易仍待监管批准。",
+      "summary": "汤森路透 12 月 7 日宣布签署收购 Qive 的最终协议。Qive 可将收票到付款的流程接入企业资源规划（ERP）系统。买方称已有逾 22 万家企业通过 Qive 平台连接，预计在获得所需批准后于 2027 年一季度交割。\nEN: Thomson Reuters agreed to acquire Brazil's Qive e-invoicing platform and expects the deal to close in Q1 2027, subject to approvals.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "交易把面向巴西企业的发票处理与税务合规软件联系起来。"
+      },
+      "sources": [
+        {
+          "name": "Thomson Reuters",
+          "url": "https://www.thomsonreuters.com/en/press-releases/2026/december/thomson-reuters-signs-agreement-to-acquire-brazilian-e-invoicing-platform-qive",
+          "originalTitle": "Thomson Reuters signs agreement to acquire Brazilian e-invoicing platform Qive"
+        }
+      ]
+    },
+    {
+      "id": "europa-clipper-earth-gravity-assist",
+      "category": "科学",
+      "title": "木卫二快船完成地球引力助推",
+      "brief": "木卫二快船以距地表 3,228 公里的高度飞越地球，仪器获得了校准数据。",
+      "summary": "NASA 确认，木卫二快船于北京时间 12 月 4 日 04:14 飞越地球，最近离地表 3,228 公里。航天器状态正常，并在飞越时为校准仪器取数。此次借地球引力调整航线后，任务预计于 2030 年抵达木星系统。\nEN: Europa Clipper completed its Earth gravity assist at an altitude of 3,228 km, with instruments collecting calibration data.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "接续上一期的预告，刊载 NASA 确认的飞越结果和下一里程碑。"
+      },
+      "sources": [
+        {
+          "name": "NASA Science",
+          "url": "https://science.nasa.gov/blogs/europa-clipper/2026/12/03/nasas-europa-clipper-successfully-completes-earth-gravity-assist/",
+          "originalTitle": "NASA’s Europa Clipper Successfully Completes Earth Gravity Assist"
+        },
+        {
+          "name": "NASA Science",
+          "url": "https://science.nasa.gov/mission/europa-clipper/",
+          "originalTitle": "Europa Clipper"
+        }
+      ]
+    },
+    {
+      "id": "gaia-bh27-white-dwarf-companion",
+      "category": "科学",
+      "title": "预印本报告约 421 光年外的黑洞",
+      "brief": "研究者结合盖亚和地面观测，在一颗快速自转的白矮星旁找到更近的黑洞候选。",
+      "summary": "一篇 12 月 3 日提交的预印本报告，Gaia BH27 距地球约 129 秒差距（421 光年），黑洞推算质量约为太阳的 8.9 倍。研究利用白矮星每隔 21.7 分钟的亮度变化校验轨道尺度。若结果获确认，它将是目前已知距地球最近的黑洞。\nEN: A preprint reports a black hole candidate about 421 light-years away, using Gaia and ground-based data plus a white dwarf's light variations.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用一条后续研究说明盖亚公开数据如何与地面观测互证，并注明预印本证据。"
+      },
+      "sources": [
+        {
+          "name": "arXiv·研究者预印本",
+          "url": "https://arxiv.org/abs/2612.05617",
+          "originalTitle": "A magnetic white dwarf merger product orbiting the nearest known black hole"
+        }
+      ]
+    },
+    {
+      "id": "single-mode-metasurface-laser",
+      "category": "科学",
+      "title": "超表面激光器实现窄角度单模发光",
+      "brief": "研究者用纳米结构选出单一发光模式，实验测得光束发散角约 0.65 度。",
+      "summary": "《自然·纳米技术》12 月 4 日发表的研究报告，实验装置可在可见光范围产生方向集中的单模激光。单模表示大部分光集中在同一个共振模式。这类紧凑光源未来可用于传感器和显示系统，本研究展示的是实验室样机。\nEN: A Nature Nanotechnology study demonstrated a directional, single-mode visible metasurface laser with a 0.65° beam divergence.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "实验同时给出单模和出射方向指标，对紧凑光源研究有参考价值。"
+      },
+      "sources": [
+        {
+          "name": "Nature Nanotechnology",
+          "url": "https://www.nature.com/articles/s41565-026-02342-7",
+          "originalTitle": "Single-mode directional metasurface lasing by folded-band truncation"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-09T09:05:14+08:00",
+  "coverage": {
+    "start": "2026-12-03T15:32:30+08:00",
+    "end": "2026-12-07T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "zhuhai-moon-samples-side-by-side",
+      "title": "珠海航展两份月壤同框，能看出什么",
+      "brief": "嫦娥五号、六号月壤在珠海同展。切入：用一张月面图标出两个采样区，讲清样品各从哪来。",
+      "summary": "12 月 7 日珠海航展开幕，国家航天局将嫦娥五号、六号取回的月球正面与背面样品并展。短视频可先用一张月面图标出两处采样区。xHalo 表 22 记录，北京时间 12 月 6 日 22:00，微博话题「中国展示月壤全家福」排第 3，热度 99.3 万。抖音短视频可让观众先猜样品来自哪里，再用地图和展签揭晓，提醒颜色会受展柜照明影响。B 站长视频可从 2025 年上海航天日的同展讲起，接上科研人员怎样从岩屑的矿物组成与年龄追溯采样地的地质历史。",
+      "category": "国内",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "月面地图、展签和样品照片能承担主要叙事，科普受众也能快速理解展柜里的观察与实验室分析各回答什么。"
+      },
+      "sources": [
+        {
+          "name": "国家航天局·本届航展",
+          "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10821300/content.html"
+        },
+        {
+          "name": "国家航天局·2025 年航天日同展",
+          "url": "https://www.cnsa.gov.cn/n6758823/n6758844/n10663475/n10663546/c10663380/content.html"
+        },
+        {
+          "name": "国家航天局·嫦娥六号月壤研究",
+          "url": "https://www.cnsa.gov.cn/n6758823/n6758838/c10633840/content.html"
+        },
+        {
+          "name": "微博·话题搜索",
+          "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%9B%BD%E5%B1%95%E7%A4%BA%E6%9C%88%E5%A3%A3%E5%85%A8%E5%AE%B6%E7%A6%8F",
+          "via": {
+            "name": "xHalo 12 月 6 日热榜存档·表 22",
+            "url": "https://muse.xhalo.co/pages/datas/2026-12-06-data-digest#ch6-h"
+          }
+        }
+      ]
+    },
+    {
+      "id": "flux-31-mask-creative-test",
+      "title": "FLUX 3.1 局部改图，边缘会变吗",
+      "brief": "FLUX 3.1 Image 支持局部重绘。切入：只换商品颜色，放大检查边缘、标签和阴影。",
+      "summary": "Black Forest Labs 发布 FLUX 3.1 Image，支持用蒙版（mask）指定编辑区域。Launchscene 的公开页面数据记录，北京时间 12 月 5 日 19:48，官方 X 发布帖有 158,172 次浏览。抖音短视频可用一张自摄商品照只改杯身颜色，放大检查图案边缘、标签和桌面阴影。B 站长视频可把换色、改标签、补缺角做成同图三轮测试，固定输出尺寸，分别记录模型等待时间、人工修图时间和可交付张数。",
+      "category": "海外",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "同图盲测能把改得快与改得准拆成可复核的结果，电商图和海报创作者可以用自己的素材重做。"
+      },
+      "sources": [
+        {
+          "name": "本站·双语每日新闻（完整报道）",
+          "url": "https://rich-richer.github.io/p/daily-news/?date=2026-12-07#flux-31-image-launch"
+        },
+        {
+          "name": "Black Forest Labs·产品公告",
+          "url": "https://bfl.ai/blog/flux-3-1/",
+          "originalTitle": "Introducing FLUX 3.1 Image"
+        },
+        {
+          "name": "X·Black Forest Labs 发布帖",
+          "url": "https://x.com/bfl_ai/status/2128552176729694556",
+          "publishedAt": "2026-12-03T18:09:20+00:00",
+          "via": {
+            "name": "Launchscene·发布视频数据",
+            "url": "https://launchscene.app/v/black-forest-labs-flux-3-1-image"
+          }
+        }
+      ]
+    },
+    {
+      "id": "formal-papers-lean-checks",
+      "title": "用 Lean 验算，究竟通过了什么",
+      "brief": "DeepMind 开放 Lean 4 论文形式化集合。切入：现场删掉一道例题的前提，看哪一步通不过。",
+      "summary": "Google DeepMind 的 Formal Papers 在 12 月 5 日初始发布，收录用 Lean 4 表达并由机器检查的数学与计算机科学命题。xHalo 表 23 的北京时间 12 月 6 日 22:00 快照显示，相关话题排 B 站热搜第 1，接口未给热度值。B 站短视频可用一道自编例题演示，先让 Lean 检查证明，再移除一个必要前提，看检查在哪里停下。公众号图文可把原题、写入 Lean 的命题和实际通过的证明并排放，标记原文与形式化之间需要人工核对的地方。",
+      "category": "海外",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "小例题可以当场演示，让非技术读者看懂机器检查的对象，也给技术读者留下能复做的材料。"
+      },
+      "sources": [
+        {
+          "name": "本站·AI 研发前沿周报（完整报道）",
+          "url": "https://rich-richer.github.io/p/ai-architecture/?date=2026-12-07#google-deepmind-formal-papers"
+        },
+        {
+          "name": "Google DeepMind·项目仓库",
+          "url": "https://github.com/google-deepmind/formal-papers",
+          "originalTitle": "Formal Papers & PaperLib"
+        },
+        {
+          "name": "哔哩哔哩·话题搜索",
+          "url": "https://search.bilibili.com/all?keyword=%E8%B0%B7%E6%AD%8C%E5%BD%A2%E5%BC%8F%E5%8C%962.8%E4%B8%87%E7%AF%87%E4%BA%BA%E7%B1%BB%E8%AE%BA%E6%96%87",
+          "via": {
+            "name": "xHalo 12 月 6 日热榜存档·表 23",
+            "url": "https://muse.xhalo.co/pages/datas/2026-12-06-data-digest#ch6-h"
+          }
+        }
+      ]
+    }
+  ]
+}

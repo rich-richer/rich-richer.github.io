@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-09T09:05:14+08:00",
+  "coverage": {
+    "start": "2026-12-04T00:00:00+08:00",
+    "end": "2026-12-07T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "connection-terms-and-flexibility-guide",
+      "title": "今日导读：接电条件细化到项目",
+      "brief": "用电成本由谁承担、什么时段可用电、负荷能否调节，正在成为算力园区合同和接入评估中的具体条件。",
+      "summary": "今日主线：大型负荷的接入条件进一步细化。\n导读：①宾州环保部门与亚马逊及QTS签署4份约束性协议，亚马逊承诺5年内另投入3亿美元帮助降低部分地区电费。\n②加州要求3家大型公用事业公司扩展柔性接入选项，在部分扩网工程前先评估其可行性。\n③达茂旗与数科集团签署智算园区合作协议，规划约115兆瓦智算功率和500兆瓦风电。\n④辽宁对调兵山风电制氢耦合绿色甲醇项目拟安排绿电直连进行公示。\n今日一句话：园区的名义装机只是起点，能用多少电、何时能用、谁承担成本，需要逐个项目落到可核查的条款。",
+      "category": "今日导读",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "以监管承诺、柔性接入、项目规划和辽宁实践概括本期。"
+      },
+      "sources": [
+        {
+          "name": "本期·宾州数据中心约束协议",
+          "url": "https://rich-richer.github.io/p/compute-intel/?date=2026-12-07#pennsylvania-grid-consent-agreements"
+        },
+        {
+          "name": "本期·达茂旗绿电直连智算园",
+          "url": "https://rich-richer.github.io/p/compute-intel/?date=2026-12-07#damao-mtt-green-power-campus"
+        },
+        {
+          "name": "本期·调兵山直连项目公示",
+          "url": "https://rich-richer.github.io/p/compute-intel/?date=2026-12-07#diaobingshan-green-direct-list"
+        }
+      ]
+    },
+    {
+      "id": "pennsylvania-grid-consent-agreements",
+      "title": "宾州签四份数据中心约束协议",
+      "brief": "宾州与亚马逊、QTS签4份具约束力的协议。意义：能源成本和清洁电力承诺纳入许可前程序。",
+      "summary": "12月4日，美国宾夕法尼亚州环境保护部门宣布，与亚马逊数据服务及QTS签署4份同意令与协议，覆盖已取得地方同意的4个数据中心项目。根据州长提出的负责任基础设施开发（GRID）要求，州环保部门在项目完成地方审批并签署协议后才审查适用的许可申请。州政府称，两家公司分别为各自的一个项目安排新增电源。州政府公告写明，“根据协议条款，到2036年，4个项目用电的32%将来自清洁能源。”亚马逊就已有购电协议的两个项目承诺在5年内另投入3亿美元，帮助降低两家公用事业公司的客户电费，具体方案将在60天内提交。\n关键数字：4份（约束性协议）｜3亿美元（亚马逊5年额外承诺）｜32%（到2036年清洁电力要求）。\n意义：数据中心对周边电力用户的影响正在进入州级许可前程序，新增电源和已有合同分别对应不同承诺。对辽宁的算力园区而言，研究购电成本时也要厘清资金去向、支付周期、收益对象和核验口径。供电合同、可再生能源采购与地方审批应分别看待，实际义务以适用规定和项目协议为准，须一事一议核实。\nEN: Under the terms of the COAs, by 2036, 32 percent of the power at all four sites will come from clean energy sources.",
+      "category": "海外",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "州环保部门正式公布首批具约束力的执行文件，明确电费资金和清洁电力要求。"
+      },
+      "sources": [
+        {
+          "name": "宾夕法尼亚州环境保护部门·协议公告",
+          "url": "https://www.pa.gov/agencies/dep/newsroom/2026-12-04-shapiro-admin-secures-legally-binding-agreements-with-data-center-devs-amazon-qts",
+          "originalTitle": "Shapiro Administration Secures Legally Binding Agreements with Data Center Developers Amazon and QTS to Protect Pennsylvanians Under Governor Shapiro’s GRID Requirements"
+        },
+        {
+          "name": "宾夕法尼亚州环境保护部门·福尔斯项目签署文件",
+          "url": "https://files.dep.state.pa.us/RegionalResources/SERO/SEROPortalFiles/Community%20Info/AmazonDCFallsTwp/Final_Signed_AWS_Falls_Township_COA.pdf",
+          "originalTitle": "Consent Order and Agreement"
+        },
+        {
+          "name": "宾夕法尼亚州政府·数据中心行政令",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/governor/documents/eo2026_05_protecting%20pennsylvania%20consumers%20from%20data%20center%20impacts_final_executed.pdf",
+          "originalTitle": "Executive Order 2026-05 – Protecting Pennsylvania Consumers from Data Center Impacts"
+        }
+      ]
+    },
+    {
+      "id": "california-flexible-grid-connections",
+      "title": "加州扩展柔性接入选项",
+      "brief": "加州要求三家电力公司扩展柔性接入。意义：部分项目可先评估受约束的用电额度。",
+      "summary": "美西时间12月3日（北京时间12月4日），加州公用事业委员会在公开会议上批准柔性接入方案。委员会要求太平洋燃气电力、南加州爱迪生和圣迭戈燃气电力三家公司扩大柔性接入服务，并在实施部分电网扩建前评估适用性。柔性接入允许客户按双方约定的用电限额接入，公用事业公司还须提供客户用电需求和可用电网容量的信息。委员会明确，是否接受柔性接入由用户决定。委员达西·霍克表示，“更好利用现有基础设施，有助于控制电力用户的成本，并支持加州日益增长的电气化需求。”委员会也要求跟踪实施成本、参与度和电费影响。该决定面向电气化和其他新增负荷，公开说明将其定位为与扩建互补的接入选项。\n关键数字：3家（适用的大型公用事业公司）｜12月3日（加州公开会议）。\n意义：柔性接入把部分项目的接入时间与完整扩网工期分开，也让不同时间能用多少电成为明确条件。辽宁园区若参考这一模式，负荷能否错峰会影响首批机房的可交付规模，也会影响储能、自备电源和后续扩容的成本。如果某类任务要求持续供电，受约束容量的价值需要结合用电曲线和服务承诺衡量。\nEN: Making better use of existing infrastructure can help control costs for ratepayers while supporting California’s growing electrification needs.",
+      "category": "海外",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "监管决定将柔性接入纳入实际配电评估，提供园区分阶段用电的对照方案。"
+      },
+      "sources": [
+        {
+          "name": "加州公用事业委员会·批准新闻稿",
+          "url": "https://www.cpuc.ca.gov/news-and-updates/all-news/cpuc-expands-electric-grid-connection-options",
+          "originalTitle": "CPUC Expands Electric Grid Connection Options to Help Ratepayers Save Money and Accelerate Electrification"
+        },
+        {
+          "name": "加州公用事业委员会·获批提案",
+          "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M633/K695/633695035.PDF",
+          "originalTitle": "Decision Addressing Track 3 Issues Directing Large Investor-Owned Utilities to Support Affordability Through Flexible Service Connections"
+        },
+        {
+          "name": "加州公用事业委员会·公开会议议程",
+          "url": "https://docs.cpuc.ca.gov/PublishedDocs/Published/G000/M633/K675/633675357.pdf",
+          "originalTitle": "Public Agenda 3591"
+        }
+      ]
+    },
+    {
+      "id": "el-paso-meta-generation-approved",
+      "title": "得州批准Meta配套电源项目",
+      "brief": "得州批准为Meta数据中心建设366兆瓦配套电源。意义：监管批复把项目供电成本系于用电方。",
+      "summary": "美国得州公用事业委员会当地时间12月3日批准埃尔帕索电力公司建设麦克劳德（McCloud）发电项目，服务Meta数据中心。埃尔帕索电力当日公告确认，Meta承担发电设施及服务该数据中心所需基础设施的全额成本，并表示，“现有客户无需支付麦克劳德的建设或运营成本。”项目额定容量366兆瓦，企业预计2027年开始运行。Utility Dive援引监管程序称，项目规模约5亿美元，批准附带保护其他电力用户免于分摊项目开支的条件，项目计划先按独立供电资源运行，待相应条件成熟后再考虑接入电网。\n关键数字：366兆瓦（批准容量）｜约5亿美元（Utility Dive报道的项目规模）｜2027年（预计运行）。\n意义：公用事业公司建设专用电源、用电方承担成本的安排，为算力园区供电提供另一种合同结构。对辽宁有大型稳定负荷的园区而言，专用设施的一次性支出和长期运行支出可以分别纳入估算，后续接入条件也需要独立定价。这样才能比较专用供电、公网增容和分期交付的成本及交付确定性。\nEN: Existing customers will not pay the costs of building or operating McCloud.",
+      "category": "海外",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "供电企业确认监管批准，公开了容量、启动预期与费用承担主体。"
+      },
+      "sources": [
+        {
+          "name": "埃尔帕索电力公司·获批公告",
+          "url": "https://www.epelectric.com/news/texas-regulators-approve-el-paso-electrics-mccloud-generation-facility",
+          "originalTitle": "Texas Regulators Approve El Paso Electric’s McCloud Generation Facility"
+        },
+        {
+          "name": "Utility Dive·监管批准报道",
+          "url": "https://www.utilitydive.com/news/texas-puc-approves-el-paso-electrics-500m-gas-plant-to-serve-meta-data-ce/876401/",
+          "originalTitle": "Texas PUC approves El Paso Electric’s $500M gas plant to serve Meta data center"
+        },
+        {
+          "name": "KVIA·当地当日报道",
+          "url": "https://kvia.com/news/abc-7-alert-center/2026/12/03/generation-facility-approved-for-northeast-el-paso-data-center/",
+          "originalTitle": "Generation facility approved for Meta's El Paso data center",
+          "publishedAt": "2026-12-03T21:34:00Z"
+        }
+      ]
+    },
+    {
+      "id": "damao-mtt-green-power-campus",
+      "title": "达茂旗签绿电直连智算园协议",
+      "brief": "达茂旗与数科集团签智算园合作协议，规划风电500兆瓦。意义：负荷和电源分别列出投资及分期指标。",
+      "summary": "12月7日，数科集团在港交所公告称，与包头市达茂联合旗政府签署多用户绿电直连智算产业园的投资合作协议，承接8月与包头市政府达成的框架协议。公告列出的三期规划总投资约47.15亿元，不含服务器，其中智算园区约25亿元、电源端约22.15亿元。规划智算总功率约115兆瓦，风电总装机约500兆瓦，一期规划分别约43.14兆瓦和149兆瓦。三年建设期从正式开工之日起计算。公告同时明确协议属于初步意向，不具法律约束力，最终交易还待磋商，具体规模和指标以主管部门正式批复为准。\n关键数字：47.15亿元（规划投资，不含服务器）｜115兆瓦（规划智算总功率）｜500兆瓦（规划风电总装机）。\n意义：把机房和电源投入分开披露，有助于识别绿电直连项目各阶段的资金需求和用电口径。在辽宁也有多用户直连的制度框架，实际交付取决于各用户分期投产、风电出力与可调负荷之间的匹配。规划中的装机功率和可按时供给的数据中心负荷要分别评估，项目规模及绿电计量安排须一事一议核实。",
+      "category": "中国",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "港交所原始披露明确电源侧和算力侧的投资与功率规划，也明确项目当前只在意向阶段。"
+      },
+      "sources": [
+        {
+          "name": "港交所·数科集团公告",
+          "url": "https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1207/2026120700217_c.pdf",
+          "publishedAt": "2026-12-07T08:15:00+08:00"
+        },
+        {
+          "name": "真灼财经·协议报道",
+          "url": "https://www.zhenzhuoglobal.com/article/122832.html",
+          "publishedAt": "2026-12-07T14:42:05+08:00"
+        }
+      ]
+    },
+    {
+      "id": "china-telecom-tengchong-green-computing",
+      "title": "中国电信在滇发布算电协同成果",
+      "brief": "中国电信发布算电协同与词元调度等成果。意义：跨区域任务调度给绿电消纳增加了用电弹性。",
+      "summary": "12月5日，中国电信和清华大学联合主办的腾冲科学家论坛绿色能源论坛开幕。人民网云南频道报道，中国电信在会场集中发布算电协同、算力节点、词元（Token）调度平台和中医药算力节点等成果。算电协同成果聚焦清洁电力消纳和算力负荷的柔性调节，支撑跨区域、跨集群调度任务。算力节点依托昆明国际通信业务出入口局及“两亚”智算中心，词元平台面向计量、调度与运营。中国电信7日另披露，其智算网络算电协同技术获中国通信学会科技进步一等奖，并已承接高海拔宇宙线观测站的科研计算任务。两项公开资料分别对应论坛发布和技术应用。\n关键数字：4类（腾冲发布的成果）｜12月5日（论坛发布）｜一等奖（获奖级别）。\n意义：任务可以在更多算力节点间分配时，数据中心负荷才可能从固定用电变成可安排的用电。辽宁若结合省内工业与算力园区观察这一模式，批量计算任务的安排会受到数据规模、传输成本与时限约束。适合迁移的负荷规模，决定调度在多大程度上能够提高实际绿电消纳率。",
+      "category": "中国",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "现场报道和运营商披露给出算电调度成果与一项公开科研应用，有较明确的验证对象。"
+      },
+      "sources": [
+        {
+          "name": "人民网云南频道·腾冲论坛现场报道",
+          "url": "https://yn.people.com.cn/n2/2026/1205/c372455-41770916.html",
+          "publishedAt": "2026-12-05T19:09:00+08:00"
+        },
+        {
+          "name": "中国电信·获奖项目及应用说明",
+          "url": "https://www.chinatelecom.com.cn/ct/news/jtxw/169831.html"
+        }
+      ]
+    },
+    {
+      "id": "wangtan-thermal-storage-commercial-operation",
+      "title": "大唐王滩熔盐储热示范投产",
+      "brief": "大唐王滩120兆瓦、480兆瓦时熔盐储热示范投产。意义：存量供热机组可增加净供电的调节空间。",
+      "summary": "12月5日，河北唐山大唐王滩熔盐储热示范工程正式投产。工程承建方12月7日发布消息称，系统规模120兆瓦、480兆瓦时，将电力转为热能储存，在需要时再释放，增加既有供热机组在不同电力供需条件下的调节空间。央视报道，该项目允许机组在保持运行和供热能力的同时，把送入电网的净功率降到零。这里的零指上网净功率，机组仍维持供热和运行。承建方预计年均可增加新能源消纳约2.63亿千瓦时，该数据是投产后的预估，需要运行期数据与统计口径核验。对已经承担供热任务的机组，这一示范提供了公开的改造案例。\n关键数字：120兆瓦（系统功率）｜480兆瓦时（系统容量）｜2.63亿千瓦时（预计年新增消纳）。\n意义：热负荷稳定时，储热可以为供热和发电提供更灵活的时间安排，增加低电力需求时段的消纳空间。对辽宁有采暖和工业蒸汽需求的地区而言，既有机组改造的收益要根据全年热负荷、峰谷价差、热损耗和辅助服务价格共同衡量。项目投产只说明示范进入运行，持续调节能力和收益需要用全年数据验证。",
+      "category": "中国",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "承建公司与央视公开确认示范工程正式投产，并提供可核实的系统规模。"
+      },
+      "sources": [
+        {
+          "name": "山东电建一公司·投产及系统规模",
+          "url": "https://www.sepco1.com/col/col2266/art/2026/art_b9badaa183544ef69ab852d96cbc5dc5.html"
+        },
+        {
+          "name": "央视网·现场报道",
+          "url": "https://tv.cctv.com/2026/12/05/VIDEFCvdFaLIXC0BAjSaoEJr261205.shtml",
+          "publishedAt": "2026-12-05T17:00:00+08:00"
+        },
+        {
+          "name": "IT之家·央视报道转述",
+          "url": "https://www.ithome.com/1/037/534.htm",
+          "publishedAt": "2026-12-05T20:16:29+08:00"
+        }
+      ]
+    },
+    {
+      "id": "diaobingshan-green-direct-list",
+      "title": "调兵山绿色甲醇项目列入直连公示",
+      "brief": "辽宁公示拟安排调兵山绿色甲醇项目实行绿电直连。意义：工业负荷可随项目评审进入直连安排。",
+      "summary": "辽宁省发展改革委11月23日公布拟安排的绿电直连项目，经第三方咨询单位评审后列入公示名单的是辽宁华电调兵山风电制氢耦合绿色甲醇一体化绿电直连项目，项目单位为调兵山市华电清洁能源有限公司。公示延续辽宁省2025年发布的绿电直连实施方案，持续至12月1日，共7个工作日。辽宁省水利厅较早公布的相关文件把同一示范项目的风电规划规模列为45万千瓦。此前的分项手续和本轮拟安排直连公示各对应不同管理事项，公示状态本身只表明项目进入意见反馈环节，实际供电范围和实现时点须一事一议核实。\n关键数字：45万千瓦（较早官方文件中的风电规模）｜7个工作日（公示期）。\n意义：绿电直连从制度到实施，需要解决用电主体、接入条件和项目各阶段用电规模。调兵山案例展示了风电与工业转化负荷结合的一种安排。对辽宁其他工业或算力负荷而言，同一用电规模在不同生产节奏、不同季节和不同可调能力下，会形成不同的绿电消纳比例，也会改变并网或备用供电的需求。",
+      "category": "辽宁",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "省发改委原始公示附项目名单，与上期报道的全省多用户规则为不同进展。"
+      },
+      "sources": [
+        {
+          "name": "辽宁省发展改革委·拟安排项目公示",
+          "url": "https://fgw.ln.gov.cn/fgw/index/wsgs/2026112316270055320/index.shtml"
+        },
+        {
+          "name": "辽宁省发展改革委·公示名单",
+          "url": "https://fgw.ln.gov.cn/fgw/index/wsgs/2026112316270055320/2026112316251182625.xls"
+        },
+        {
+          "name": "辽宁省水利厅·示范项目分项批复",
+          "url": "https://slt.ln.gov.cn/slt/zfxxgk/fdzdgknr/xzxkjd/2026080716003866810/index.shtml"
+        }
+      ]
+    },
+    {
+      "id": "yanshanhu-pumped-storage-resettlement-review",
+      "title": "燕山湖抽蓄安置规划大纲过审",
+      "brief": "朝阳燕山湖抽水蓄能征地移民安置规划大纲通过联合审查。意义：抽蓄项目前期进度须按审批节点判断。",
+      "summary": "辽宁省水利厅11月30日披露，省水利厅与水电水利规划设计总院在11月22日至25日对朝阳燕山湖抽水蓄能电站的建设征地移民安置规划大纲开展联合审查，并审议通过。省水利厅介绍，10月已完成相关公告发布、征求意见和合法性审查等工作。按照公开说明，规划设计单位还要根据初审意见完善文本，经省水利厅复核后按程序报省政府审批。省水利厅将这座电站列为辽宁重点抽水蓄能实施项目。省级部门、地方政府与项目业主参加了本次联合审查。此次公开进展对应建设征地和移民安置环节，大纲报批、项目核准以及后续工作仍分属不同阶段。\n关键数字：11月22日至25日（联合审查时间）｜11月30日（省水利厅公开进展）。\n意义：抽水蓄能能够为长期电力调节提供容量，工程交付同时受到征地安置、核准和建设周期约束。辽宁工业园区和算力负荷若要将未来调节资源纳入区域供电判断，可以按前期审查、核准、开工和投运分别看待各项进展。项目进入规划与形成可调容量之间的时间，最终影响供电方案能否按约交付。",
+      "category": "辽宁",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "省水利厅确认重点抽蓄项目前期事项通过联合审查，公开了后续报批程序。"
+      },
+      "sources": [
+        {
+          "name": "辽宁省水利厅·联合审查进展",
+          "url": "https://slt.ln.gov.cn/slt/xwzx/slyw/lnsslswfwzx/2026113015363695652/index.shtml"
+        },
+        {
+          "name": "国家发展改革委·抽水蓄能开发建设管理暂行办法",
+          "url": "https://zfxxgk.ndrc.gov.cn/web/iteminfo.jsp?id=20481"
+        }
+      ]
+    },
+    {
+      "id": "fuxin-emergency-reserve-public-notice",
+      "title": "阜新一发电机组拟转应急备用",
+      "brief": "辽宁公示拟将阜新发电一台机组转为应急备用。意义：存量发电资产的保供角色可按程序调整。",
+      "summary": "辽宁省发展改革委12月4日发布公示，拟将阜新发电有限责任公司1号机组转作应急备用电源。公示写明，这一安排依据国家发展改革委、国家能源局有关应急备用电源管理要求提出，公开征询意见的时间为12月4日至10日，共5个工作日。截至本期截稿，公示仍在进行，公开文件未给出最终批准日期，也未公布实际启用安排。应急备用是电力供应保障中的一种安排，公示事项只涉及拟变更机组用途，后续执行仍取决于正式程序。省发改委公布的意见反馈渠道在公示期内开放。国家发展改革委、国家能源局此前提出，根据需要保留部分备用机组以应对季节性和极端天气下的保供需求。\n关键数字：1台（本次拟转机组）｜5个工作日（公示期）｜12月10日（公示截止）。\n意义：电力保障既依赖平时能够持续供给的容量，也依赖在特定条件下可以调用的备用资源。辽宁的数据中心和连续生产企业评估项目供电时，区域保供能力、工商业合同容量和设施自有备用能力应当按不同用途核算。备用电源进入公示只能支持对保供资源安排的观察，容量认定和适用条件须一事一议核实。",
+      "category": "辽宁",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "辽宁省发改委公开了具体机组拟调整用途，本期可以准确标示公示阶段。"
+      },
+      "sources": [
+        {
+          "name": "辽宁省发展改革委·阜新备用电源公示",
+          "url": "https://fgw.ln.gov.cn/fgw/index/wsgs/2026120416330623103/index.shtml"
+        },
+        {
+          "name": "国家发展改革委等·电力系统稳定工作指导意见",
+          "url": "https://zfxxgk.ndrc.gov.cn/web/iteminfo.jsp?id=20280"
+        }
+      ]
+    }
+  ]
+}

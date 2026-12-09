@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-09T09:05:14+08:00",
+  "coverage": {
+    "start": "2026-12-03T15:32:30+08:00",
+    "end": "2026-12-07T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "us-november-nonfarm-payrolls",
+      "title": "美国11月非农就业初值净减6000，失业率4.0%",
+      "brief": "美国11月非农就业初值净减6000，失业率4.0%。9月和10月的就业增量合计下修7.8万。",
+      "summary": "本刊仅供学习，不构成投资建议；投资有风险。本期主线：美国11月就业增量转负，美股三只宽基基金较上期回落，比特币和以太币的同一时点报价也明显下跌。北京时间12月4日21:30，美国劳工统计局发布就业报告。11月非农就业（nonfarm payrolls）初值净减6000，失业率为4.0%，该局将两项变化均描述为不大。9月和10月非农就业增量较原报合计下修7.8万。非农就业来自雇主调查，失业率来自住户调查。上期ADP估算覆盖私人部门，样本和方法有所不同，两份报告的增量不能直接比较。",
+      "category": "金融要闻",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "就业报告同时更新本月初值与前值，适合观察议息前的就业状况和统计口径。"
+      },
+      "sources": [
+        {
+          "name": "美国劳工统计局",
+          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+          "originalTitle": "The Employment Situation – November 2026",
+          "publishedAt": "2026-12-04T08:30:00-05:00"
+        },
+        {
+          "name": "美国劳工统计局报告原件",
+          "url": "https://www.bls.gov/news.release/archives/empsit_12042026.pdf",
+          "originalTitle": "The Employment Situation – November 2026",
+          "publishedAt": "2026-12-04T08:30:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "china-dec-7-2027-policy-direction",
+      "title": "中央政治局会议明确2027年财政与货币政策取向",
+      "brief": "12月7日会议提出，2027年实施更加积极有效的财政政策和适度宽松的货币政策。",
+      "summary": "新华社12月7日报道，中共中央政治局当天召开会议，分析研究2027年经济工作。会议提出实施更加积极有效的财政政策、适度宽松的货币政策，强化就业优先，并加强政策协调。扩大内需方面，会议提出促进消费扩容提质和投资止跌回稳，也提出完善资本市场稳市机制。这次通稿给出政策方向，具体赤字安排、预算项目和利率调整需等后续正式文件或操作公告。",
+      "category": "金融要闻",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "全国宏观政策定调具有跨市场影响，说明方向与实际措施各自的发布日期。"
+      },
+      "sources": [
+        {
+          "name": "新华社",
+          "url": "https://www.news.cn/politics/20261207/926182fb39e54137b7fe30bed5f37653/c.html",
+          "originalTitle": "中共中央政治局召开会议 分析研究2027年经济工作 研究部署党风廉政建设和反腐败工作 中共中央总书记习近平主持会议",
+          "publishedAt": "2026-12-07T14:07:33+08:00"
+        }
+      ]
+    },
+    {
+      "id": "payward-national-trust-conditional-approval",
+      "title": "Payward数字资产托管信托申请获初步有条件批准",
+      "brief": "美国货币监理署对Payward拟设全国性信托银行给予初步有条件批准，开业仍需满足前置要求。",
+      "summary": "Payward于美国当地时间12月4日宣布，美国货币监理署（OCC）已对其设立全国性信托银行的申请给予初步有条件批准。拟设机构将主要提供数字资产的受托保管、记录和结算。监管决定书注明，机构须满足全部开业前要求，才能取得最终批准并开始营业。阅读类似牌照新闻时，决定书里的批准阶段和准许业务范围都比笼统的“获批”更具体。",
+      "category": "数字货币与区块链",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "监管决定书明确区分初步批准和开业许可，是本期托管主题的实例。"
+      },
+      "sources": [
+        {
+          "name": "美国货币监理署",
+          "url": "https://occ.gov/topics/charters-and-licensing/interpretations-and-decisions/2026/cd1399.pdf",
+          "originalTitle": "Corporate Decision #1399 — Application to Charter Payward National Trust Company, New York, New York"
+        },
+        {
+          "name": "Payward",
+          "url": "https://www.payward.com/press-release/payward-conditional-approval-national-trust-charter",
+          "originalTitle": "Payward receives conditional approval to charter Payward National Trust Company"
+        }
+      ]
+    },
+    {
+      "id": "us-etf-dec-4-close",
+      "title": "美股三只ETF收跌，QQQ跌幅最大",
+      "brief": "美东12月4日，SPY跌1.50%、QQQ跌2.64%、VTI跌1.36%。三只均低于上期采用的12月2日收盘。",
+      "summary": "按美东12月4日16:00（北京时间12月5日05:00）收盘，交易型开放式指数基金（ETF）SPY报728.08美元，日跌1.50%。QQQ报654.41美元，跌2.64%。VTI报359.90美元，跌1.36%。较上期采用的美东12月2日收盘，依次累计跌1.46%、1.78%、1.26%，按收盘价计算，未计分红再投资。美联社报道，当天与人工智能相关的大型科技股显著下跌，尽管标普500指数多数成分股上涨。持仓权重较高的股票，对指数和跟踪它的基金影响更大。美东12月7日收盘对应北京时间12月8日05:00，晚于本期截稿。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "提供三个固定观察对象的可比收盘价、单日与区间涨跌，并解释截稿时差。"
+      },
+      "sources": [
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/etf/spy/history/",
+          "originalTitle": "SPY Stock Price History"
+        },
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/etf/qqq/history/",
+          "originalTitle": "QQQ Stock Price History"
+        },
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/etf/vti/history/",
+          "originalTitle": "VTI Stock Price History"
+        },
+        {
+          "name": "美联社（《华盛顿邮报》转载）",
+          "url": "https://www.washingtonpost.com/business/2026/12/04/stocks-dow-nasdaq-wall-street/52a1ea4c-f028-11f1-9a60-dca748881cec_story.html",
+          "originalTitle": "How major US stock indexes fared Friday 12/4/2026"
+        }
+      ]
+    },
+    {
+      "id": "cn-hk-dec-7-closes",
+      "title": "沪深收跌、恒指反弹，仍低于上期基准",
+      "brief": "北京时间12月7日，上证指数跌0.50%，深证成指跌0.95%，恒生指数涨0.36%。",
+      "summary": "截至北京时间12月7日各市场收盘，上证指数报3600.62点，日跌0.50%。深证成指报10599.24点，日跌0.95%。恒生指数报22351.86点，日涨0.36%。以上期采用的12月3日沪深收盘为基准，两个A股指数分别累计跌1.73%和3.95%。上期截稿时港股尚未完成12月3日交易，采用的是12月2日恒指收盘，本期较该基准累计跌1.37%。恒指当天反弹，点位仍低于上期采用的收盘值。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "沿用上期分别采用的沪深和港股交易日，说明日涨跌与累计涨跌的基准。"
+      },
+      "sources": [
+        {
+          "name": "证券时报·数据宝（东方财富转载）",
+          "url": "https://finance.eastmoney.com/a/202612073948926114.html",
+          "originalTitle": "43只A股筹码大换手（12月7日）",
+          "publishedAt": "2026-12-07T16:30:00+08:00"
+        },
+        {
+          "name": "新华社",
+          "url": "https://www.news.cn/gangao/20261207/987a3374785a4674958b6052b430128b/c.html",
+          "publishedAt": "2026-12-07T16:53:35+08:00",
+          "originalTitle": "港股7日涨0.36% 收报22351.86点"
+        }
+      ]
+    },
+    {
+      "id": "btc-eth-dec-7-fixed-snapshot",
+      "title": "比特币、以太币较上期快照分别跌21%和13%",
+      "brief": "北京时间12月7日08:00，比特币约4.64万美元、以太币约1431美元，较上期同一钟点均下跌。",
+      "summary": "CoinGecko的历史数据以北京时间12月7日08:00为本次取样点，比特币（BTC）美元汇总价为46,403.46，以太币（ETH）为1,431.28。同一数据源的上期样本为北京时间12月3日08:00，两币分别为58,890.49美元和1,645.41美元，本期较上期分别下跌21.20%和13.01%。两端均为协调世界时（UTC）00:00的快照。数字资产连续交易，实际成交价随平台和时刻变化。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "保持同一来源和两端同一取样钟点，避免把不同市场时段混作相同区间。"
+      },
+      "sources": [
+        {
+          "name": "CoinGecko · 比特币历史样本",
+          "url": "https://api.coingecko.com/api/v3/coins/bitcoin/history?date=07-12-2026&localization=false",
+          "originalTitle": "Coin Historical Data by ID — Bitcoin"
+        },
+        {
+          "name": "CoinGecko · 以太币历史样本",
+          "url": "https://api.coingecko.com/api/v3/coins/ethereum/history?date=07-12-2026&localization=false",
+          "originalTitle": "Coin Historical Data by ID — Ethereum"
+        },
+        {
+          "name": "CoinGecko接口文档",
+          "url": "https://docs.coingecko.com/reference/coins-id-history",
+          "originalTitle": "Coin Historical Data by ID"
+        }
+      ]
+    },
+    {
+      "id": "bitcoin-well-dec-4-security-incident",
+      "title": "Bitcoin Well通报安全事件并暂停部分服务",
+      "brief": "公司称损失约1.56枚自有比特币，部分客户个人资料遭未授权访问，已发送通知并暂停线上与自助终端服务。",
+      "summary": "加拿大比特币服务商Bitcoin Well于当地时间12月4日披露安全事件。按公司公告，约1.56枚比特币从公司自有库存流失，部分客户个人资料遭未授权访问，公司已发出相关通知，并称客户资金未受损。公司仍在确认资料是否被下载。公司暂停线上比特币服务及自助终端网络，在12月5日的客户说明中表示仍在处理。事件涉及公司资产、个人资料和服务可用性三个方面，客户资金情况不能代替其他两项的核查。",
+      "category": "数字货币与区块链",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "有原始公司通报与后续客户说明，便于核对资产、个人资料和服务受到的影响。"
+      },
+      "sources": [
+        {
+          "name": "Bitcoin Well公司通报",
+          "url": "https://bitcoinwell.com/press-releases/bitcoin-well-announces-security-incident-dec-04-2026",
+          "originalTitle": "Bitcoin Well Announces Cyber Security Incident"
+        },
+        {
+          "name": "Bitcoin Well客户说明",
+          "url": "https://bitcoinwell.com/blog/bitcoin-portal-and-bitcoin-atms-are-offline-after-a-cyber-attack",
+          "originalTitle": "Bitcoin Portal and Bitcoin ATMs are offline after a cyber attack"
+        }
+      ]
+    },
+    {
+      "id": "lesson-wallet-private-key-custody",
+      "title": "一词一课：钱包、私钥与托管安全",
+      "brief": "钱包管理授权转账用的凭证。区分自托管和第三方托管，可以先问谁掌握授权。",
+      "summary": "数字资产钱包（wallet）像钥匙盒，私钥（private key）用来授权链上交易，资产归属由链上账本记录。自托管（self-custody）时，使用者负责保管授权凭证，丢失后可能无法恢复控制。第三方托管（third-party custody）时，托管方负责管理授权凭证，读合同要看资产保管方式、谁能转移、出了问题如何处理。小练习：一个应用显示你有余额，但只有服务商有权授权链上转账。按这项条件，谁保管授权凭证？A. 服务商 B. 每一位客户 C. 交易对手。答案是A，显示余额和拥有链上转账权限是两回事。",
+      "category": "一词一课",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "按轮换解释钱包、私钥和托管，并与本期监管新闻衔接。"
+      },
+      "sources": [
+        {
+          "name": "美国证监会投资者教育网站",
+          "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/crypto-asset-custody-basics-retail-investors-investor-bulletin-0",
+          "originalTitle": "Crypto Asset Custody Basics for Retail Investors – Investor Bulletin"
+        }
+      ]
+    },
+    {
+      "id": "read-hang-seng-tech-index-expansion",
+      "title": "新闻怎么读：恒生科技指数从30只增至50只",
+      "brief": "恒生科技指数扩容12月7日生效。比较新旧组合除了看数量，还要看权重和行业暴露。",
+      "summary": "恒生指数公司11月20日宣布调整，恒生科技指数成分股由30只增至50只，于12月4日收市后实施，12月7日起生效。同一份公告里，恒生指数成分股维持95只。读到“恒指扩容”这类标题，先问指的是哪个指数，再找实施和生效日。要判断单个行业或少数股票对指数的影响，还需比较新旧权重，因为成分股更多时，原本权重较高的股票仍可能主导表现。生效日的涨跌也需结合当日成分股价格来读。",
+      "category": "新闻怎么读",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用本期真实生效的指数调整练习核对主体、日期和权重。"
+      },
+      "sources": [
+        {
+          "name": "恒生指数公司",
+          "url": "https://www.hsi.com.hk/content/dam/wpb/hsil/zh_hk/press_releases/content/20261120T174500.pdf",
+          "originalTitle": "恒生指數公司宣佈指數檢討結果"
+        },
+        {
+          "name": "每日经济新闻（同花顺转载）",
+          "url": "https://news.10jqka.com.cn/20261207/c682619034.shtml",
+          "originalTitle": "港股顽强反弹！又有个股闪崩，限售股解禁前大跌67%",
+          "publishedAt": "2026-12-07T18:26:58+08:00"
+        }
+      ]
+    },
+    {
+      "id": "calendar-fed-dec-9-decision",
+      "title": "12月10日凌晨美联储公布议息结果",
+      "brief": "按美联储日历，北京时间12月10日03:00公布议息结果，03:30召开新闻发布会。",
+      "summary": "美联储日历列明，联邦公开市场委员会（FOMC）于美东12月8日至9日举行会议。按截稿时的日程，美东12月9日14:00公布议息结果、14:30召开新闻发布会，对应北京时间12月10日03:00和03:30。阅读时，可先核对利率目标区间是否调整，再看声明如何描述就业与物价，以及发布会是否补充了政策判断所依据的数据。",
+      "category": "财经日历",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "给出下期前议息决定及发布会的准确北京时间。"
+      },
+      "sources": [
+        {
+          "name": "美国联邦储备委员会",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+          "originalTitle": "Calendar: December 2026"
+        }
+      ]
+    }
+  ]
+}
