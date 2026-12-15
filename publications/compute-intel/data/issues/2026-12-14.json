@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-15T09:36:00+08:00",
+  "coverage": {
+    "start": "2026-12-11T00:00:00+08:00",
+    "end": "2026-12-14T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "power-queue-and-storage-guide",
+      "title": "今日导读：接网资格和储能收益更明晰",
+      "brief": "算力用电要落实接网资格，独立储能收益要落实项目清单。两者都要核对实际进度和能提供的能力。",
+      "summary": "今日主线：电力容量需要由项目进度和规则兑现。\n导读：①得州电网运营商公布首批大负荷资格核查结果，18个负荷项目不合格，涉及11.237吉瓦。\n②挪威议会要求政府研究数据中心许可制度、供电成本分担和清理电网排队等措施。\n③国家能源局拟更新新型储能项目管理规范，细化备案、配套工程和并网验收要求。\n④辽宁就独立新型储能清单征求意见，草案拟将可靠容量补偿限于清单内的合格容量。\n今日一句话：电算项目要尽早厘清两件事，哪一段用电可以按期接入，哪一部分调节能力具备获得补偿的条件。",
+      "category": "今日导读",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "汇总本期接入资格、用电规则及新型储能项目管理的主要变化。"
+      },
+      "sources": [
+        {
+          "name": "本期·得州公布大负荷核查",
+          "url": "https://rich-richer.github.io/p/compute-intel/?date=2026-12-14#ercot-batch-zero-audit-results"
+        },
+        {
+          "name": "本期·国家储能规范征求意见",
+          "url": "https://rich-richer.github.io/p/compute-intel/?date=2026-12-14#nea-storage-project-rule-draft"
+        },
+        {
+          "name": "本期·辽宁发布储能清单草案",
+          "url": "https://rich-richer.github.io/p/compute-intel/?date=2026-12-14#liaoning-independent-storage-list-draft"
+        }
+      ]
+    },
+    {
+      "id": "ercot-batch-zero-audit-results",
+      "title": "得州核查淘汰18个大负荷项目",
+      "brief": "得州首批接网资格核查排除18个大负荷项目。意义：合格容量仍需区分已接电与待研究。",
+      "summary": "得州电力可靠性委员会（ERCOT）于当地时间12月10日下午发布首批大负荷（Batch Zero）核查和数据中心影响两份报告。监管收件记录显示，核查报告在当地时间16时32分提交，对应北京时间12月11日。汇总表中344个负荷项目符合相应资格，合计180.072吉瓦，其中包含部分已通电的负荷。18个项目不合格，涉及11.237吉瓦。合格名单中有136个项目、107.296吉瓦进入待研究类别。ERCOT公告称，“ERCOT预计最迟将在2026年12月14日星期一下午5点通知所有适用主体审核结果。”该公告将首批接入研究安排在2027年1月启动。\n关键数字：18个（核查不合格）｜11.237吉瓦（不合格项目负荷）｜107.296吉瓦（合格且归入研究类别）。\n意义：同一排队名单里的申请容量、符合资格的容量与获准接电的容量分别对应不同阶段。大型算力投资看重的是能按期交付的电力，资格筛选只确定后续接入路径。对辽宁工业园区的算力项目而言，明确负荷投产节奏、可用电时点和供电承诺，有助于把规划中的需求与可以核验的进度对应起来。\nEN: ERCOT expects to notify all applicable entities of the results no later than 5 pm, Monday, December 14, 2026.",
+      "category": "海外",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "电网运营商公布可核验的审计结果，并区分合格口径、待研究负荷与后续计划。"
+      },
+      "sources": [
+        {
+          "name": "ERCOT·市场通知",
+          "url": "https://www.ercot.com/services/comm/mkt_notices/M-A121026-01",
+          "originalTitle": "Issuance of Batch Zero Eligibility Verification and Audit Report and Data Center State and Community Impact Report",
+          "publishedAt": "2026-12-10T17:33:00-06:00"
+        },
+        {
+          "name": "ERCOT·提交监管机构的结果表",
+          "url": "https://www.ercot.com/files/docs/2026/12/10/Cover-Letter-for-PUC-Filing-of-Batch-Zero-Eligibility-Verification-and-Audit-Report.pdf",
+          "originalTitle": "Cover Letter for PUC Filing of Batch Zero Eligibility Verification and Audit Report"
+        },
+        {
+          "name": "Calyx·监管文件登记时间",
+          "url": "https://register.calyxos.ai/e/tx-ercot-batch-zero-verification-audit-report/",
+          "originalTitle": "ERCOT Batch Zero Eligibility Verification and Audit Report, filed in PUCT Project No. 59142, Item 100 (Dec. 10, 2026)"
+        }
+      ]
+    },
+    {
+      "id": "norway-parliament-data-centre-measures",
+      "title": "挪威议会要求研究数据中心许可",
+      "brief": "挪威议会通过多项数据中心行业要求。意义：接网排序、供电费用、余热利用进入政策议程。",
+      "summary": "挪威议会12月11日审议并表决数据中心相关提案，要求政府研究全国性许可制度，并分析数据中心如何多承担其引致的电力系统成本，或通过新增生产贡献电源。议会还要求清理不成熟的接网申请，并讨论余热利用和场地规划。当地行业媒体DataCenter Norway在12月14日解释，“这一时限与Statnett暂停为数据中心新增预留电网容量的安排一致，暂停最迟持续至2027年8月1日。”接入预留暂停出自挪威输电运营商此前的安排，12月11日的进展是议会通过了对政府的任务要求，具体许可制度仍需制定。五党参与形成这批措施的共识。\n关键数字：5党（参与形成共识）｜12月11日（议会表决）｜2027年8月1日（电网新增预留暂停最迟期限）。\n意义：当数据中心在同一电网区域集中申请接电，监管方会同时衡量项目成熟度、长期供电成本和对当地产业的带动。辽宁有大量存量工业负荷，也有可利用余热的场景，园区可比较不同用电项目对电网资源的实际占用。政策讨论中的成本分担原则，还需要具体合同和实施规则才能用于项目测算。\nEN: The deadline matches Statnett’s pause on new grid reservations for data centres, which runs until 1 August 2027 at the latest.",
+      "category": "海外",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "议会记录证实新的表决节点，涉及电网排队与供电成本。"
+      },
+      "sources": [
+        {
+          "name": "挪威议会·会议记录",
+          "url": "https://www.stortinget.no/no/saker-og-publikasjoner/publikasjoner/referater/stortinget/2026-2027/refs-202627-12-11/?all=true",
+          "originalTitle": "Møte fredag den 11. desember 2026"
+        },
+        {
+          "name": "DataCenter Norway·议会表决报道",
+          "url": "https://www.datacenternorway.no/news/policy/storting-adopts-data-centre-requirements-government-wants-to-stop-crypto-mining-through-concessions/",
+          "originalTitle": "Storting adopts data-centre requirements; government wants to stop crypto mining through concessions"
+        }
+      ]
+    },
+    {
+      "id": "doe-centralia-winter-order",
+      "title": "美国延长一台煤电机组应急可用期",
+      "brief": "美国能源部要求华盛顿州一台煤电机组继续保持应急可用。意义：冬季保供仍需要可调用的可靠容量。",
+      "summary": "12月11日，美国能源部依据《联邦电力法》第202(c)条发布第202-26-54号应急命令，要求华盛顿州森特勒利亚（Centralia）发电设施的一台机组继续保持可用，在相关电网机构调度要求下提供电力。能源部说明，“本命令自2026年12月12日起生效，至2027年3月11日止。”此前一轮应急命令到12月11日结束。两份文件列出的有效期相接，保持机组可用是一项有期限的安排，发电运行仍由系统需要和命令约束决定。新命令的公开材料同时涉及发电资源供应以及新增大负荷背景。\n关键数字：202-26-54号（应急命令）｜1台（机组）｜2027年3月11日（命令截止）。\n意义：在用电增长较快、稳定电源交付需要时间的地区，存量机组可以被用于覆盖一段时期的系统风险。对辽宁的园区供电评估而言，区域临时保障、可持续供电能力和单个项目获得的合同功率需要分别衡量。冬季短期可用的资源能帮助应对保供压力，长期项目仍要核查供电能力的持续性和成本。\nEN: This order is in effect beginning on December 12, 2026, through March 11, 2027.",
+      "category": "海外",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "美国能源部发布正式应急命令，披露续期范围和生效时段。"
+      },
+      "sources": [
+        {
+          "name": "美国能源部·应急命令说明",
+          "url": "https://www.energy.gov/ceser/federal-power-act-section-202c-transalta-order-no-202-26-54",
+          "originalTitle": "Federal Power Act Section 202(c): TransAlta Order No. 202-26-54"
+        },
+        {
+          "name": "美国能源部·命令全文",
+          "url": "https://www.energy.gov/documents/202-26-54-202c-centralia-order",
+          "originalTitle": "DOE 202(c) Order No. 202-26-54 Centralia Generating Facility"
+        }
+      ]
+    },
+    {
+      "id": "nea-storage-project-rule-draft",
+      "title": "新型储能项目管理规范公开征求意见",
+      "brief": "国家能源局拟修订新型储能项目管理规范。意义：项目备案、接网验收和运行监管进一步衔接。",
+      "summary": "国家能源局综合司12月7日签发公告、12月11日在官网公开《新型储能项目管理规范》征求意见稿，反馈期限为自公告发布之日起30日。草案共六章34条，适用于抽水蓄能以外、输入电力并以输出电力为主的储能项目，覆盖规划、备案建设、并网运行和监督。备案拟分别记录交流侧额定充电、放电功率和能量。草案提出，配套送出工程应与储能项目同步规划、建设和投运，并要求更细地核查项目备案后两年内没有开工或办理其他手续的情形。草案拟设五年有效期，允许符合条件的新能源配储作为独立运营主体参与电力市场。目前仍处于公开征求意见阶段。\n关键数字：34条（草案条文）｜30日（征求意见期限）｜2年（备案后核查门槛）。\n意义：只用名义容量衡量储能，会掩盖可充可放的实际能力和项目从备案到运行的差异。对辽宁电网侧和园区侧储能而言，设备规模、建设时序和接入条件会共同影响项目能否按期交付，运营阶段还要看可调节能力和实际使用情况。草案条款须待正式文本确定后才能用来判断项目义务。",
+      "category": "中国",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "国家能源局公开原文及附件，区分全国管理框架与项目执行要求。"
+      },
+      "sources": [
+        {
+          "name": "国家能源局·公开征求意见公告",
+          "url": "https://www.nea.gov.cn/20261211/4238af637ed34e2d97665acd6ffee027/c.html"
+        },
+        {
+          "name": "国家能源局·征求意见稿全文",
+          "url": "https://www.nea.gov.cn/20261211/4238af637ed34e2d97665acd6ffee027/202612114238af637ed34e2d97665acd6ffee027_37890bfa1909cf4c0888f66c9912ae93ba.docx"
+        }
+      ]
+    },
+    {
+      "id": "ndrc-work-conference-green-power-compute",
+      "title": "全国发改工作会议部署强化算电协同",
+      "brief": "全国发改工作会议提出2027年加大绿电供给、强化算电协同。意义：绿色电源与算力负荷被放在同一部署中。",
+      "summary": "12月10日至11日，全国发展和改革工作会议在北京召开，国家发展改革委于12月12日发布会议消息。会议研究部署2027年重点工作，将加大绿电供给和强化算电协同列入绿色低碳转型任务，同时提出落实“十五五”碳达峰行动方案、做好碳达峰碳中和综合评价考核。会议还把能源资源安全保障列入重点领域工作，要求做好岁末年初迎峰度冬和保暖保供。九方面重点工作同时覆盖内需、现代化产业体系与绿色转型。公开通稿给出年度工作方向，涉及特定园区的电价、项目规模和实施方式仍需后续政策或项目文件核实。\n关键数字：2027年（部署年度）｜9方面（年度重点工作）｜12月12日（会议消息公开）。\n意义：把绿电供给与算力协同放在年度工作中，有助于把两类基础设施的时序放到同一张项目计划上衡量。对于辽宁的算力园区，可取得的绿电电量、负荷增长节奏与稳定供电条件共同影响项目用电安排。年度部署提供了政策方向，区域接入标准、结算口径和项目条件须一事一议核实。",
+      "category": "中国",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "全国发展改革主管部门的年度工作会议明确提出绿电供给和算电协同，属能源专项进展。"
+      },
+      "sources": [
+        {
+          "name": "国家发展改革委·工作会议通稿",
+          "url": "https://www.ndrc.gov.cn/fzggw/wld/llh/zyhd/202612/t20261212_1410544.html"
+        }
+      ]
+    },
+    {
+      "id": "changchun-hybrid-storage-grid-connection",
+      "title": "长春50兆瓦混合储能电站并网",
+      "brief": "长春寰奥朝阳50兆瓦混合储能电站并网。意义：不同储能介质可以覆盖不同调节需求。",
+      "summary": "寰泰能源12月14日对外披露，其投资建设的长春寰奥朝阳混合储能电站于12月12日并网。项目位于吉林省长春市，整体额定功率50兆瓦，采用磷酸铁锂电池与超级电容组合。企业在公开消息中将其称为自身投建的首个电网侧储能电站，也是吉林省首个电网侧混合储能电站。披露对应电站并网节点。按企业说法，待项目投运后，将向电网提供调频、调峰等服务。不同介质的工程价值仍要看并网后实际承担的调节服务、效率及维护成本。本次公告披露的是整体额定功率，电量和持续放电时间需另看项目运行资料。\n关键数字：50兆瓦（额定功率）｜2类（储能介质）｜12月12日（并网节点）。\n意义：大功率响应和跨时段供电是不同的调节服务，混合储能可用不同介质分别承担相应任务。对辽宁同样面临冬季低温工况的项目而言，工程比较还需纳入可用能量、运行温度、响应稳定性和收益来源。并网后的调频和调峰表现，才足以判断增加一种储能技术能否弥补额外设备和运营成本。",
+      "category": "中国",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "项目投资企业公开并网时间、额定功率和技术组合，适合东北地区案例比较。"
+      },
+      "sources": [
+        {
+          "name": "寰泰能源·项目消息（世纪新能源网发布）",
+          "url": "https://www.ne21.com/news/show-236710.html"
+        },
+        {
+          "name": "中国储能网·项目报道",
+          "url": "https://www.escn.com.cn/news/show-2344907.html"
+        }
+      ]
+    },
+    {
+      "id": "liaoning-independent-storage-list-draft",
+      "title": "辽宁拟对独立储能实行清单补偿管理",
+      "brief": "辽宁就电网侧独立储能清单征求意见。意义：可靠容量补偿拟与项目管理条件挂钩。",
+      "summary": "辽宁省发展改革委12月14日公开征求电网侧独立新型储能项目清单管理意见，征求期至12月16日。草案面向服务电力系统运行、未参与配储的电网侧独立项目，特定电源或用户专用储能及台区储能排除在其范围之外。草案拟明确清单外项目不予可靠容量补偿，清单年度编制、月度跟踪并动态调整，原则上每年6月集中调整。拟入清单项目公示不少于5个工作日。文件同时提出准入和退出条件，并把项目实际运行效果纳入年度评价。首批项目申报时间仍待正式文件明确，具体资格和补偿须一事一议核实。\n关键数字：12月16日（意见征集截止）｜每年6月（原则上的集中调整时间）｜5个工作日（拟入清单公示下限）。\n意义：清单拟把可获得补偿的容量与建设进度、实际可调能力和履约条件连起来，储能收益的估计需要考虑持续满足这些条件的成本。辽宁的独立电站与园区配套储能承担不同角色，能获得的价格和服务收入也会不同。对具体项目而言，纳入清单的容量、电站实际运行安排和市场交易应一起核查。",
+      "category": "辽宁",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "省级公示和原始草案明确本地独立储能补偿范围、准入与日常管理。"
+      },
+      "sources": [
+        {
+          "name": "辽宁省发展改革委·征求意见公示",
+          "url": "https://fgw.ln.gov.cn/fgw/index/wsgs/2026121411065692074/index.shtml"
+        },
+        {
+          "name": "辽宁省发展改革委·清单管理草案全文",
+          "url": "https://fgw.ln.gov.cn/fgw/index/wsgs/2026121411065692074/2026121411053477147.docx"
+        }
+      ]
+    },
+    {
+      "id": "liaoning-short-term-green-power-exports",
+      "title": "辽宁披露省间短期外送66.4亿度",
+      "brief": "辽宁披露今年省间短期外送交易66.4亿千瓦时。意义：省间交易与省内用电移峰都能提高消纳。",
+      "summary": "辽宁省政府网站12月10日转载《辽宁日报》报道，披露辽宁今年省间短期外送交易电量达66.4亿千瓦时，报道将其与新能源利用率提升2.4个百分点联系起来。省内现货市场的分时价格也在引导部分高耗能企业把用电从夜间移向中午光伏大发时段，报道估算扩展消纳空间约100万千瓦。该报道另列明，截至10月底，全省风光新能源装机4259.77万千瓦。外送电量、用电时段调整带来的消纳空间和发电装机采用不同口径。报道给出的全年新能源利用率为预测数据。\n关键数字：66.4亿千瓦时（省间短期外送交易）｜2.4个百分点（报道所述利用率提升）｜约100万千瓦（省内移峰消纳空间）。\n意义：电力消纳除了增加发电设施，还可以靠省间交易和省内用户调整用电时段。对辽宁的算力园区而言，有交付时限弹性的任务可能与风光出力在部分时段匹配，其余负荷仍要依靠稳定供电。判断园区可消纳绿电的规模，需要结合可调计算任务比例、实际运行时段、电价约束和供电合同逐项测算。",
+      "category": "辽宁",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "省政府转载报道披露此前本刊未刊的省间短期交易与移峰口径，区别于先前的储能充放统计。"
+      },
+      "sources": [
+        {
+          "name": "辽宁省政府·辽宁日报专题",
+          "url": "https://www.ln.gov.cn/web/ywdt/jrln/wzxx2018/2026121006302060455/index.shtml"
+        }
+      ]
+    },
+    {
+      "id": "xingcheng-pumped-storage-construction-milestone",
+      "title": "兴城抽蓄电站完成一项主体施工节点",
+      "brief": "兴城抽蓄下水库大坝填筑封顶。意义：新增调节能力要看分阶段的施工和运行验收。",
+      "summary": "辽宁省政府网站12月6日转载《辽宁日报》消息，国网新源辽宁兴城抽水蓄能电站于12月4日完成下水库大坝填筑封顶。中国能建葛洲坝集团12月14日发布的报道补充，该节点比合同工期提前9个月，5月至12月的大坝填筑历时6个多月。项目方认为，这一进度使后续相关主体工程具备更好的施工衔接条件。工程目前处于主体施工阶段，后续仍有混凝土面板施工及蓄水等建设环节。公开时间表对应具体工作节点，项目建设进度还需结合后续公开信息核实。抽水蓄能作为区域调节电源，可用容量仍取决于各项工程陆续完工及后续验收。\n关键数字：12月4日（完成填筑封顶）｜9个月（较合同提前）｜6个多月（填筑历时）。\n意义：抽水蓄能从完成一项主体工程到具备稳定调节能力，需要继续经过施工、机电和验收等阶段。辽宁园区判断未来区域供电条件时，可以把已形成的调节能力与工程计划分别计入，以便与园区要求的交付时间逐项核对。各项目能何时参与调节，仍应以实际建设和验收进展为依据。",
+      "category": "辽宁",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "辽宁省政府与承建方公开材料相互印证，核实的是建设节点。"
+      },
+      "sources": [
+        {
+          "name": "辽宁省政府·辽宁日报工程报道",
+          "url": "https://www.ln.gov.cn/web/ywdt/jrln/wzxx2018/2026120608051352962/index.shtml"
+        },
+        {
+          "name": "中国能建葛洲坝集团·后续报道",
+          "url": "https://www.cggc.ceec.net.cn/art/2026/12/14/art_7442_2530582.html"
+        }
+      ]
+    }
+  ]
+}

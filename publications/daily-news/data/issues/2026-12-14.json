@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-15T09:36:00+08:00",
+  "coverage": {
+    "start": "2026-12-07T23:59:59+08:00",
+    "end": "2026-12-14T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "gpt-63-astra-release",
+      "category": "AI科技",
+      "title": "OpenAI 推出 GPT‑6.3 Astra",
+      "brief": "新旗舰开始进入 ChatGPT、Codex 和 API，符合条件的用户可直接分析录音和视频。",
+      "summary": "OpenAI 于美西时间 12 月 11 日推出 GPT‑6.3 Astra。符合条件的用户可用同一模型分析录音或视频，并把素材交给 Codex 处理。ChatGPT 分批开放给 Plus、Pro、Business、Enterprise 和 Edu，音视频入口的开放范围因产品和方案而异。试用时先在模型选择器核对版本与可上传的素材。\nEN: OpenAI began rolling out GPT‑6.3 Astra in ChatGPT, Codex and the API, with audio and video analysis for eligible users.",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "新旗舰扩展可分析的素材，实际使用取决于入口、方案和分批上线范围。"
+      },
+      "sources": [
+        {
+          "name": "OpenAI 帮助中心",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "originalTitle": "ChatGPT release notes"
+        },
+        {
+          "name": "OpenAI API 文档",
+          "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+          "originalTitle": "GPT-6.3 Astra Model"
+        }
+      ]
+    },
+    {
+      "id": "gemini-nano-banana-3",
+      "category": "AI科技",
+      "title": "Gemini 上线 Nano Banana 3 图像编辑",
+      "brief": "Gemini 可编辑单个物体，并将参考图保存为自定义风格，方便系列素材保持统一。",
+      "summary": "谷歌于美西时间 12 月 8 日推出 Nano Banana 3，并更新 Gemini 的图片创作界面。用户可从图库选模板、保存参考图风格，或在画布上选中单个物体再调整。可在 Gemini 先拿一张旧海报测试局部改字，检查字体、边缘与其他元素是否保持一致。\nEN: Gemini added Nano Banana 3, with object-level edits, reusable styles from reference images, templates and transparent backgrounds.",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "局部可控和风格复用对连续制作海报、商品图和社媒素材直接有用。"
+      },
+      "sources": [
+        {
+          "name": "Google 官方博客",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+          "originalTitle": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+          "publishedAt": "2026-12-08T17:00:00Z"
+        },
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/models/nano-banana/nano-banana-3/",
+          "originalTitle": "Nano Banana 3"
+        }
+      ]
+    },
+    {
+      "id": "kling-45-preview",
+      "category": "AI科技",
+      "title": "可灵 4.5 预览版单次生成最长 45 秒",
+      "brief": "可灵向订阅用户开放 4.5 预览版，单次最多 45 秒，可以先用低分辨率样片试镜头。",
+      "summary": "北京时间 12 月 14 日晚，可灵向订阅用户开放 Kling 4.5 Preview。单次生成最长 45 秒，支持对白及音效。创作者可先用 480p 样片模式检查分镜、动作或人物连续性，再以 1080p 生成最终版本。\nEN: Kling 4.5 Preview is open to subscribers and generates up to 45 seconds per run, with a 480p draft option before 1080p output.",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "更长的出片时间配合样片入口，改变创作者测试分镜和叙事节奏的方法。"
+      },
+      "sources": [
+        {
+          "name": "可灵官方博客",
+          "url": "https://kling.ai/blog/kling45preview-is-now-live-subscribers-get-early-access",
+          "originalTitle": "Kling 4.5 Preview is Now Live! Subscribers Get Early Access"
+        },
+        {
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/041/808.htm",
+          "publishedAt": "2026-12-14T23:11:09+08:00"
+        }
+      ]
+    },
+    {
+      "id": "claude-duet-general-availability",
+      "category": "AI科技",
+      "title": "Claude Duet 取消等候名单",
+      "brief": "Claude Duet 结束研究预览，向四档订阅开放。团队版计划 12 月 17 日启用，管理员可调整。",
+      "summary": "Anthropic 12 月 10 日宣布 Claude Duet 退出研究预览，支持地区的 Pro、Max、Ultra 和 Team 订阅者无需再排队。欧洲经济区、英国和瑞士仍待开放。Team 默认开启日为 12 月 17 日，管理员可提前开启或保持关闭。试用时可先给它一个只需起草的任务。\nEN: Claude Duet left research preview and dropped its waitlist for eligible Pro, Max, Ultra and Team subscribers.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "核实取消等候名单这一变化以及地区与团队启用条件。"
+      },
+      "sources": [
+        {
+          "name": "Claude 官方博客",
+          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+          "originalTitle": "Work has a new rhythm with Claude Duet"
+        },
+        {
+          "name": "Claude 更新日志",
+          "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+          "originalTitle": "Claude Duet is out of research preview",
+          "via": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/po0uc8rmzyaagf1jaf74y9wgp"
+          }
+        }
+      ]
+    },
+    {
+      "id": "google-gemini-eyewear-on-sale",
+      "category": "AI科技",
+      "title": "谷歌 Gemini 智能眼镜在美韩开售",
+      "brief": "谷歌与三星等合作的眼镜 12 月 10 日开售，可听实时翻译及导航，并通过镜头提问。",
+      "summary": "谷歌 12 月 10 日宣布，Gentle Monster 与 Warby Parker 两家品牌的智能眼镜开始在线上和门店销售。眼镜使用 Gemini，可通过镜头提问，或听实时翻译和导航。购买前可先核对谷歌账户所在地区和配对手机型号，首发只支持美国和韩国账户。\nEN: Google's Gemini eyewear went on sale, with live translation and audio navigation. It initially supports US and South Korean accounts.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "正式开售是先前预订之后的新节点，核实首发地区和可配对条件。"
+      },
+      "sources": [
+        {
+          "name": "Google 官方博客",
+          "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+          "originalTitle": "Intelligent eyewear is here: 10 ways to get the most out of your frames"
+        },
+        {
+          "name": "Google 官方博客",
+          "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/",
+          "originalTitle": "You can now pre-order intelligent eyewear"
+        }
+      ]
+    },
+    {
+      "id": "gemini-transcribe-1-launch",
+      "category": "AI科技",
+      "title": "谷歌推出实时与长录音两款转写模型",
+      "brief": "谷歌推出两款语音转写模型，分别面向直播、通话与最长八小时的录音。",
+      "summary": "谷歌 12 月 10 日推出 Gemini Transcribe Live 1 和 Gemini Transcribe 1。实时版覆盖 88 种语言，离线录音版可处理最多八小时音频并提供词级时间戳。两款可在 Google AI Studio 或 Gemini API 试用，批量转写前可先核对样本中的人名和行话。\nEN: Google released Gemini Transcribe Live 1 for streaming and Gemini Transcribe 1 for recordings up to eight hours.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "以两款工具适用的不同音频工作流程说明发布价值。"
+      },
+      "sources": [
+        {
+          "name": "Google 官方博客",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "originalTitle": "Accurate, robust transcription for real-world audio",
+          "via": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6"
+          }
+        }
+      ]
+    },
+    {
+      "id": "uk-aisi-frontier-safety-draft-practices",
+      "category": "AI安全观察",
+      "title": "英国发布前沿 AI 安全实践草案",
+      "brief": "英国 AI 安全研究所公布三份自愿草案，涉及内部部署监控、研发透明度和风险记录。",
+      "summary": "英国 AI 安全研究所 12 月 10 日发布首批三份自愿实践草案，建议为高风险内部部署设监控，向适当机构说明 AI 研发自动化进展，并保留高风险活动的审查记录。证据为官方发布的征求反馈草案，尚待与开发者、政府和独立专家讨论修订。\nEN: The UK AI Security Institute released voluntary drafts on monitoring, AI R&D transparency and documenting high-risk activities.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "聚焦公开防御治理建议和草案状态。"
+      },
+      "sources": [
+        {
+          "name": "英国政府",
+          "url": "https://www.gov.uk/government/news/uk-drives-global-conversation-on-ai-safety-as-aisi-sets-out-best-practice",
+          "originalTitle": "UK drives global conversation on AI safety as AISI sets out best practice"
+        },
+        {
+          "name": "英国 AI 安全研究所",
+          "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+          "originalTitle": "Towards safer frontier AI development: our first technical best practices",
+          "via": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/qbbn1wjxlpfm0jjnj93abjkq2"
+          }
+        }
+      ]
+    },
+    {
+      "id": "caac-power-bank-flight-draft",
+      "category": "市场商业",
+      "title": "民航局就充电宝乘机规则公开征求意见",
+      "brief": "草案拟将随身携带充电宝限定为每人最多两个，并禁止机上使用，意见反馈截至 12 月 24 日前。",
+      "summary": "中国民航局 12 月 11 日发布征求意见稿，拟规定充电宝只能随身或放入手提行李，每人最多两个，且不得在机上使用。额定能量超过 100 瓦时但不超过 160 瓦时的，草案要求经航司批准。公众可在 12 月 24 日前反馈，施行日期尚未确定。\nEN: China's aviation regulator proposed a two-power-bank carry-on limit and a ban on in-flight use, with comments due before Dec. 24.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "明确区分征求意见稿与生效规定，并核对容量分档和反馈日期。"
+      },
+      "sources": [
+        {
+          "name": "中国民航局",
+          "url": "https://www.caac.gov.cn/HDJL/YJZJ/202612/t20261211_232202.html",
+          "publishedAt": "2026-12-11T16:26:00+08:00"
+        },
+        {
+          "name": "中国民航局·征求意见稿",
+          "url": "https://www.caac.gov.cn/HDJL/YJZJ/202612/P020261211592297363556.pdf"
+        }
+      ]
+    },
+    {
+      "id": "getty-stability-uk-appeal-2026",
+      "category": "市场商业",
+      "title": "英国上诉法院驳回 Getty 版权上诉",
+      "brief": "上诉法院维持对 Getty 间接侵权主张的驳回，判决范围集中在 Stable Diffusion 模型权重。",
+      "summary": "英格兰及威尔士上诉法院 12 月 10 日驳回 Getty Images 对 Stability AI 的上诉。法院维持涉案权重未包含 Getty 作品副本、因而不构成相关条款下的侵权复制品的结论。判决针对本案提出的间接侵权主张，训练阶段的复制行为不在这次上诉的裁决范围内。\nEN: The Court of Appeal dismissed Getty's UK secondary-copyright appeal concerning Stable Diffusion's model weights.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用正式判决固定上诉的法律范围，对图像模型版权讨论有直接影响。"
+      },
+      "sources": [
+        {
+          "name": "英国国家档案馆·法院判决",
+          "url": "https://caselaw.nationalarchives.gov.uk/ewca/civ/2026/1599",
+          "originalTitle": "Getty Images (US) Inc & Ors v Stability AI Limited [2026] EWCA Civ 1599"
+        }
+      ]
+    },
+    {
+      "id": "bfl-acquires-mimic-robotics",
+      "category": "市场商业",
+      "title": "BFL 收购机器人公司 mimic",
+      "brief": "Black Forest Labs 将机器人硬件和部署纳入业务，苏黎世成为其第三个据点。",
+      "summary": "Black Forest Labs 12 月 10 日披露收购苏黎世机器人公司 mimic robotics。双方此前合作推出 FLUX-mimic。买方称，此次收购将其工作从图像与视频模型延伸到机器人硬件、控制系统和实际部署，现有图像和视频业务会继续开展。\nEN: Black Forest Labs acquired Zurich-based mimic robotics, adding robot hardware, control systems and deployment capabilities.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "收购把内容生成模型企业与机器人产品交付联系起来。"
+      },
+      "sources": [
+        {
+          "name": "Black Forest Labs",
+          "url": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics",
+          "originalTitle": "A note from the team: Black Forest Labs acquires mimic robotics",
+          "via": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/v7vg05na8s61tukwvjvtihlzs"
+          }
+        }
+      ]
+    },
+    {
+      "id": "swiss-re-waymo-liability-study",
+      "category": "市场商业",
+      "title": "瑞再公布 Waymo 责任险理赔研究",
+      "brief": "研究覆盖五个美国都会区 2.207 亿英里全无人驾驶，样本中的人身伤害责任索赔率低于对照。",
+      "summary": "瑞士再保险 12 月 10 日发布报告，比较 Waymo 与同邮区人类司机的第三方汽车责任险索赔率。按里程计，样本中 Waymo 的人身伤害索赔率低 95.2%，财产损害索赔率低 93.7%。比较范围为报告覆盖的五个都会区和责任险索赔口径。\nEN: Swiss Re found lower third-party liability claim rates for Waymo than for human drivers in the same ZIP codes across five US regions.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "把运营规模与风险研究对应，并将结论限定在理赔及比较样本。"
+      },
+      "sources": [
+        {
+          "name": "Swiss Re",
+          "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+          "originalTitle": "What insurance claims data shows about Waymo's safety"
+        },
+        {
+          "name": "Waymo",
+          "url": "https://waymo.com/blog/2026/12/swissre220milestudy/",
+          "originalTitle": "Over 220 Million Miles Later: New Swiss Re Study Shows Waymo’s Safety Advantage Sharpened at Commercial Scale",
+          "via": {
+            "name": "AIHOT",
+            "url": "https://aihot.news/items/emlm6ixr984hix3hr7h0i1is1"
+          }
+        }
+      ]
+    },
+    {
+      "id": "youtube-india-creator-led-shows",
+      "category": "创作者平台",
+      "title": "YouTube 公布印度创作者原创节目",
+      "brief": "YouTube 在印度公布一批由创作者主导的定期节目，题材包括体育、喜剧和美妆。",
+      "summary": "YouTube 印度团队于 12 月 10 日披露一组计划在平台播出的系列节目。节目由创作者主持，部分内容会搭配可购物的商品推荐。YouTube 将这批节目列为品牌赞助合作的新入口，现有公告介绍了节目内容和合作形态。\nEN: YouTube India announced scheduled creator-led originals in sports, comedy and lifestyle, with sponsorship and shopping opportunities.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "从节目和商业合作的官方公告观察平台对系列化内容的投入。"
+      },
+      "sources": [
+        {
+          "name": "YouTube·Google 印度博客",
+          "url": "https://blog.google/intl/en-in/products/platforms/new-creator-shows-coming-to-youtube-redefining-sports-comedy-and-lifestyle-entertainment/",
+          "originalTitle": "New creator shows coming to YouTube: Redefining sports, comedy, and lifestyle entertainment"
+        },
+        {
+          "name": "YouTube·Google 印度博客",
+          "url": "https://blog.google/intl/en-in/products/platforms/brandcast-2026-welcome-to-the-new-era-of-youtube/",
+          "originalTitle": "Brandcast 2026: Welcome to the New Era of YouTube"
+        }
+      ]
+    },
+    {
+      "id": "roman-space-telescope-first-images",
+      "category": "科学",
+      "title": "NASA 公布罗曼空间望远镜首批图像",
+      "brief": "罗曼望远镜公布七个新视野，展示大范围近红外巡天与恒星遮光观测能力。",
+      "summary": "北京时间 12 月 8 日，NASA 在美国地球物理学会年会上公布南希·格雷斯·罗曼空间望远镜的首批图像。广角仪器展示了大麦哲伦云等区域，另有一段日冕仪拍摄的影像，用来展示压制恒星亮光、为寻找暗弱伴星或行星做准备的技术。\nEN: NASA unveiled Roman's first views, including wide-field images and a coronagraph recording demonstrating starlight suppression.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "首批实拍验证了此前规划的宽视场巡天和日冕仪技术能力。"
+      },
+      "sources": [
+        {
+          "name": "NASA 喷气推进实验室",
+          "url": "https://www.jpl.nasa.gov/news/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+          "originalTitle": "NASA Releases First Images From Nancy Grace Roman Space Telescope"
+        },
+        {
+          "name": "NASA Science",
+          "url": "https://science.nasa.gov/mission/roman-space-telescope/first-images/",
+          "originalTitle": "Roman's First Images"
+        }
+      ]
+    },
+    {
+      "id": "agu-arctic-report-card-2026",
+      "category": "科学",
+      "title": "北极报告记录冬季海冰新低",
+      "brief": "年度北极报告显示，3 月海冰最大覆盖范围创卫星记录新低，格陵兰冰盖连续 30 年净失冰。",
+      "summary": "美国地球物理学会年会于美国西部时间 12 月 8 日发布 2026 年北极报告。报告称，3 月海冰年度最大范围创 48 年卫星记录新低，格陵兰冰盖连续第 30 年失去质量。卫星记录也显示，北极苔原生长季的平均峰值绿度达到新高。\nEN: The 2026 Arctic Report Card documents record-low winter maximum sea ice and Greenland's 30th straight year of ice loss.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "汇集不同观测指标，并明确海冰范围是年度最大值而非全年最低值。"
+      },
+      "sources": [
+        {
+          "name": "美国地球物理学会",
+          "url": "https://news.agu.org/press-release/the-arctic-is-becoming-greener-and-more-fire-prone-while-its-ocean-waters-are-increasingly-acidic",
+          "originalTitle": "The Arctic is becoming greener and more fire-prone while its ocean waters are increasingly acidic"
+        },
+        {
+          "name": "Arctic Report Card",
+          "url": "https://arcticreportcard.org/",
+          "originalTitle": "Arctic Report Card 2026"
+        }
+      ]
+    },
+    {
+      "id": "ai2-vernier-weather-downscaling",
+      "category": "科学",
+      "title": "Vernier 把天气预报细化至百米网格",
+      "brief": "Ai2 的研究模型可细化美国预报中的近地面风、气温和露点，试验显示局部预报误差降低。",
+      "summary": "Ai2 于美西时间 12 月 7 日介绍 Vernier。它将美国海洋和大气管理局的两天预报从约 3 公里的网格细化至 100 米。Ai2 在未用于训练的站点和月份对比发现，近地面风速和气温的预测误差分别下降 59% 和 26%。这是对测试区域与样本的研究结果。\nEN: Ai2's Vernier refines NOAA's two-day forecast to a 100-meter grid and reduced wind and temperature errors in held-out tests.",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "细化可解释地形附近天气变化，稿件给出测试口径并避免外推。"
+      },
+      "sources": [
+        {
+          "name": "Ai2",
+          "url": "https://allenai.org/blog/weather-downscaling",
+          "originalTitle": "Introducing Vernier, our new model that learns how the land shapes surface weather at high resolutions"
+        }
+      ]
+    }
+  ]
+}

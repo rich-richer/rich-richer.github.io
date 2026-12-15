@@ -1,0 +1,286 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-15T09:36:00+08:00",
+  "coverage": {
+    "start": "2026-12-07T23:59:59+08:00",
+    "end": "2026-12-14T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "fed-december-rate-increase",
+      "title": "美联储加息25个基点，目标利率升至4.00%–4.25%",
+      "brief": "北京时间12月10日，美联储加息25个基点。与会者对2027年底利率的预测中位数为4.6%。",
+      "summary": "本刊仅供学习，不构成投资建议；投资有风险。本期主线：美联储加息25个基点，随后公布的美国通胀数据呈现总体环比下跌、核心环比上涨。北京时间12月10日03:00，联邦公开市场委员会（FOMC）以12票赞成、0票反对通过声明，把联邦基金利率目标区间提高至4.00%–4.25%。声明认为通胀仍处高位，把物价回归2%目标列为此次加息的考虑。同期经济预测中，与会者对2027年底联邦基金利率的预测中位数为4.6%，反映各人在不同经济判断下认为合适的政策路径，未来会议仍将依据更新的数据作决定。",
+      "category": "金融要闻",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "采用官方决议和预测原表，明确当次加息与未来政策判断的区别。"
+      },
+      "sources": [
+        {
+          "name": "美联储议息声明",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "originalTitle": "Federal Reserve issues FOMC statement",
+          "publishedAt": "2026-12-09T14:00:00-05:00"
+        },
+        {
+          "name": "美联储经济预测原表",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+          "originalTitle": "December 9, 2026: FOMC Projections materials, accessible version",
+          "publishedAt": "2026-12-09T14:00:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "us-november-cpi-december-release",
+      "title": "美国11月CPI同比升3.7%，核心环比上涨",
+      "brief": "美国11月总体CPI环比降0.1%、同比涨3.7%。汽油价格拉低总体指数，核心CPI仍环比上涨。",
+      "summary": "北京时间12月10日21:30，美国劳工统计局公布11月消费者价格指数（CPI）。总体CPI经季节调整后环比下降0.1%，未季调同比上涨3.7%。汽油价格环比下降8.6%，是总体指数走低的最大因素。剔除食品和能源后的核心CPI环比上涨0.2%、同比上涨2.9%。同一份报告的几个数分别回答上月物价如何变、过去一年涨了多少，以及排除两个波动较大的分项后物价如何走。这份数据在此次美联储加息决定公布后发布。",
+      "category": "金融要闻",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "同一份统计发布中核对总体、核心、同比、环比四项，写明相对议息的先后。"
+      },
+      "sources": [
+        {
+          "name": "美国劳工统计局",
+          "url": "https://www.bls.gov/news.release/archives/cpi_12102026.htm",
+          "originalTitle": "Consumer Price Index News Release",
+          "publishedAt": "2026-12-10T08:30:00-05:00"
+        },
+        {
+          "name": "Kiplinger",
+          "url": "https://www.kiplinger.com/investing/economy/november-cpi-report-what-the-inflation-data-is-expected-to-show",
+          "originalTitle": "November CPI Shows Inflation Remains Elevated"
+        }
+      ]
+    },
+    {
+      "id": "fdic-payment-stablecoin-final-rule",
+      "title": "美国FDIC发布支付稳定币最终规则",
+      "brief": "终规规定受监管银行通过子公司申请发行的流程，以及储备和赎回要求，2027年1月18日生效。",
+      "summary": "美国联邦存款保险公司（FDIC）的支付稳定币最终规则于美国当地时间12月14日刊登在《联邦公报》。受FDIC监管的参保存款机构如计划通过子公司发行支付稳定币，须向FDIC申请批准。终规也规定受其监管发行人的储备、赎回、披露和风险管理要求，并明确稳定币持有人不因发行人的储备存款而享有穿透式存款保险。规则定于2027年1月18日生效，具体发行仍须按适用流程获批。",
+      "category": "数字货币与区块链",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "刊登的终规为发行与赎回设定要求，读者尤其需要理解储备和存款保险的关系。"
+      },
+      "sources": [
+        {
+          "name": "美国联邦公报",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-14/pdf/2026-25361.pdf",
+          "originalTitle": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions"
+        },
+        {
+          "name": "美国联邦公报公开查阅文本",
+          "url": "https://public-inspection.federalregister.gov/2026-25361.pdf",
+          "originalTitle": "Approval Requirements for Issuance of Payment Stablecoins by Subsidiaries of FDIC-Supervised Insured Depository Institutions and GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions"
+        }
+      ]
+    },
+    {
+      "id": "us-etf-dec-11-close",
+      "title": "美股三只ETF收涨，较上期均下跌",
+      "brief": "美东12月11日，SPY涨0.25%、QQQ涨1.26%、VTI涨0.26%，较上期采用的12月4日收盘均下跌。",
+      "summary": "美东12月11日16:00（北京时间12月12日05:00）收盘，交易型开放式指数基金（ETF）SPY报705.29美元，日涨0.25%。QQQ报640.57美元，涨1.26%。VTI报348.38美元，涨0.26%。与上期采用的美东12月4日收盘相比，分别累计下跌3.13%、2.11%和3.20%，未计分红再投资。美联社报道，部分AI芯片股企稳回升，原油走低也带动航空股上涨。美东12月14日收盘对应北京时间12月15日05:00，超出本期截稿时间。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "固定比较三只ETF的日变化和上期以来累计变化，明确时区与收盘口径。"
+      },
+      "sources": [
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/etf/spy/history/",
+          "originalTitle": "SPY Historical Stock Price Data"
+        },
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/etf/qqq/history/",
+          "originalTitle": "QQQ Historical Stock Price Data"
+        },
+        {
+          "name": "Stock Analysis",
+          "url": "https://stockanalysis.com/etf/vti/history/",
+          "originalTitle": "VTI Historical Stock Price Data"
+        },
+        {
+          "name": "美联社",
+          "url": "https://apnews.com/article/stocks-markets-inflation-nvidia-oil-rates-c7c4583ff8491399ed73805531756146",
+          "originalTitle": "Wall Street halts a global sell-off after oil prices drop and AI stocks stabilize, at least for now"
+        }
+      ]
+    },
+    {
+      "id": "cn-hk-dec-14-closes",
+      "title": "沪深港同日收涨，恒指略低于上期",
+      "brief": "12月14日，上证指数涨0.10%，深证成指涨0.60%，恒生指数涨0.47%。",
+      "summary": "北京时间12月14日收盘，上证指数报3632.59点，较前一交易日涨0.10%。深证成指报10748.88点，涨0.60%。恒生指数报22332.37点，涨0.47%。与上期采用的北京时间12月7日收盘相比，上证指数累计涨0.89%，深证成指涨1.41%，恒生指数跌0.09%。恒指当日虽上涨，收盘仍比上期低19.49点。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用沪深港各自正式收盘数据，给出同日表现及与上一期同口径的区间变化。"
+      },
+      "sources": [
+        {
+          "name": "金投网行情数据",
+          "url": "https://stock.cngold.org/c/2026-12-14/c10942723.html",
+          "originalTitle": "今日（12月14日）大盘走势分析 沪深两市成交金额超14895亿元",
+          "publishedAt": "2026-12-14T15:31:07+08:00"
+        },
+        {
+          "name": "新华社",
+          "url": "https://www.news.cn/fortune/20261214/91a0a00c0c64430c86ed9a4b1c4a4c3b/c.html",
+          "originalTitle": "港股14日涨0.47% 收报22332.37点",
+          "publishedAt": "2026-12-14T17:47:37+08:00"
+        }
+      ]
+    },
+    {
+      "id": "btc-eth-dec-14-fixed-snapshot",
+      "title": "比特币与以太币较上期同刻样本均上涨",
+      "brief": "北京时间12月14日08:00，比特币约4.76万美元、以太币约1469美元，较上期同刻分别涨2.53%和2.64%。",
+      "summary": "CoinGecko历史数据显示，北京时间12月14日08:00，比特币（BTC）美元汇总价为47,577.08，以太币（ETH）为1,469.09。对照上一期12月7日08:00的46,403.46美元和1,431.28美元，分别上涨2.53%和2.64%。两端都取协调世界时（UTC）00:00的历史快照。数字资产持续交易，不同平台和不同取样时点的报价会有所差别。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "沿用上期供应商和取样钟点，以独立供应商的近时点价格交叉核对。"
+      },
+      "sources": [
+        {
+          "name": "CoinGecko · 比特币历史样本",
+          "url": "https://api.coingecko.com/api/v3/coins/bitcoin/history?date=14-12-2026&localization=false",
+          "originalTitle": "Coin Historical Data by ID — Bitcoin"
+        },
+        {
+          "name": "CoinGecko · 以太币历史样本",
+          "url": "https://api.coingecko.com/api/v3/coins/ethereum/history?date=14-12-2026&localization=false",
+          "originalTitle": "Coin Historical Data by ID — Ethereum"
+        },
+        {
+          "name": "CoinGecko接口文档",
+          "url": "https://docs.coingecko.com/reference/coins-id-history",
+          "originalTitle": "Coin Historical Data by ID"
+        }
+      ]
+    },
+    {
+      "id": "eu-digital-euro-political-agreement",
+      "title": "欧盟就数字欧元法案达成政治协议",
+      "brief": "欧盟理事会与欧洲议会达成政治协议，文本仍需正式批准，首次发行时间由欧洲央行决定。",
+      "summary": "12月10日，欧盟理事会与欧洲议会就数字欧元（digital euro）及欧元现金保护措施达成政治协议。根据理事会通告，拟议数字欧元支持离线支付，并向消费者免费提供持有、发送、接收等基本服务。相关法规文本仍需定稿并由两机构正式批准，首次发行的时间由欧洲中央银行决定。欧盟理事会预计2027年开展试点。",
+      "category": "数字货币与区块链",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "区分数字货币立法中的政治协议、正式批准、试点和发行四个阶段。"
+      },
+      "sources": [
+        {
+          "name": "欧盟理事会",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+          "originalTitle": "Single currency package: Council and Parliament secure agreement on digital euro and cash safeguards"
+        },
+        {
+          "name": "欧洲中央银行",
+          "url": "https://www.ecb.europa.eu/euro/digital_euro/faqs/html/ecb.faq_digital_euro.en.html",
+          "originalTitle": "FAQs on the digital euro"
+        }
+      ]
+    },
+    {
+      "id": "lesson-stablecoins-and-digital-renminbi",
+      "title": "一词一课：稳定币与数字人民币",
+      "brief": "支付稳定币依靠发行人和储备维持锚定。数字人民币属于人民币体系，先看余额对应的权利和义务。",
+      "summary": "法币储备型稳定币（stablecoin）可以类比为按规则兑回法币的电子凭证。名称写着“稳定”，能否按面值兑回仍取决于储备和赎回安排。数字人民币（e-CNY）是人民币的数字形式。按中国人民银行2026年的计量框架，银行类运营机构客户所持数字人民币属于商业银行负债，商业银行用于央行端结算的对应余额属于央行直接负债。读本期美国稳定币规则时，可用一道题区分两者：某公司声称每枚代币可兑回1美元，最先核对哪项？A. 代币图标 B. 储备管理和赎回条款 C. 钱包界面。答案B，兑回承诺要靠对应资产和程序兑现。",
+      "category": "一词一课",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "按轮换讲稳定币与数字人民币，并按2026年框架解释数字人民币的零售与批发安排。"
+      },
+      "sources": [
+        {
+          "name": "中国人民银行报告（湖南省政府转载）",
+          "url": "https://www.hunan.gov.cn/zqt/zcsd/202611/34114192/files/f921dcadd1fc4cccbe724e18552258c4.pdf#page=91",
+          "originalTitle": "中国金融稳定报告2026 · 专题四 数字人民币新计量框架平稳实施"
+        },
+        {
+          "name": "美联储研究简报",
+          "url": "https://www.federalreserve.gov/econres/notes/feds-notes/payment-stablecoins-and-cross-border-payments-benefits-and-implications-for-monetary-policy-20260330.html",
+          "originalTitle": "Payment Stablecoins and Cross Border Payments: Benefits and Implications for Monetary Policy Implementation"
+        }
+      ]
+    },
+    {
+      "id": "read-ny-fed-inflation-expectations",
+      "title": "新闻怎么读：家庭预期通胀下降",
+      "brief": "纽约联储调查的一年期通胀预期降至3.5%。这个数字回答的是谁对哪段时间的判断？",
+      "summary": "北京时间12月8日00:00，纽约联储发布11月消费者预期调查（SCE）。受访者的一年期通胀预期中位数降至3.5%，三年期降至3.2%，五年期维持3.0%。读这类报道时可问三个问题：样本是什么人？公布的是平均值还是中位数？不同期限是否同步变化？这项调查跟踪约1300名轮换参与的家庭户主。数字记下受访者当时对未来物价的判断，实际物价变化要看另行发布的价格指数。",
+      "category": "新闻怎么读",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用本期家庭调查练习核对调查对象、统计口径和预测期限。"
+      },
+      "sources": [
+        {
+          "name": "纽约联储调查原文",
+          "url": "https://www.newyorkfed.org/newsevents/news/research/2026/20261207",
+          "originalTitle": "Short- and Medium-Term Inflation Expectations Decline; Household Finance Expectations Mixed",
+          "publishedAt": "2026-12-07T11:00:00-05:00"
+        },
+        {
+          "name": "纽约联储数据日历",
+          "url": "https://www.newyorkfed.org/research/calendars/i-dec26.html",
+          "originalTitle": "Economic Indicators Calendar – December 2026"
+        }
+      ]
+    },
+    {
+      "id": "calendar-cn-november-economic-activity",
+      "title": "12月15日发布中国11月经济运行情况",
+      "brief": "北京时间12月15日10:00，国新办将举行发布会，介绍中国11月国民经济运行情况。",
+      "summary": "据12月11日发布的预告，国新办拟于北京时间12月15日10:00举行发布会，由国家统计局介绍2026年11月国民经济运行情况并答记者问。阅读时可以把工业生产、消费和投资分开看，再确认数字是11月单月变化，还是年初以来的累计变化。这样能避免用不同区间的增速直接判断哪个领域变化更快。",
+      "category": "财经日历",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "给出下一期前国内主要经济指标的公布时间与最基本的口径提示。"
+      },
+      "sources": [
+        {
+          "name": "国家统计局",
+          "url": "https://www.stats.gov.cn/xw/tjxw/tzgg/202512/t20251224_1962137.html"
+        },
+        {
+          "name": "财联社发布会预告",
+          "url": "https://api3.cls.cn/share/article/2559974?app=&os=CailianpressWeb&sv=838",
+          "originalTitle": "预告：12月15日上午10时 国新办就2026年11月份国民经济运行情况举行新闻发布会",
+          "publishedAt": "2026-12-11T18:03:54+08:00"
+        }
+      ]
+    },
+    {
+      "id": "calendar-us-ppi-and-retail-sales",
+      "title": "12月15日至16日美国发布PPI与零售销售",
+      "brief": "北京时间12月15日21:30发布美国11月PPI，16日21:30发布11月零售与餐饮销售初值。",
+      "summary": "按美国劳工统计局和人口普查局日历，11月生产者价格指数（PPI）安排在北京时间12月15日21:30发布，11月零售与餐饮销售初值安排在12月16日21:30发布。PPI观察生产者取得的销售价格，零售与餐饮销售衡量销售金额。结合两份报告阅读时，要留意销售额的变化还可能受到售价变化的影响。",
+      "category": "财经日历",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "按两家发布机构的日程换算北京时间，并提示价格与销售额指标所回答的问题。"
+      },
+      "sources": [
+        {
+          "name": "美国劳工统计局",
+          "url": "https://www.bls.gov/schedule/news_release/ppi.htm?year=2026",
+          "originalTitle": "Schedule of Releases for the Producer Price Index"
+        },
+        {
+          "name": "美国人口普查局",
+          "url": "https://www.census.gov/retail/release_schedule.html",
+          "originalTitle": "Monthly Retail Trade - Release Schedule"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-15T09:36:00+08:00",
+  "coverage": {
+    "start": "2026-12-07T23:59:59+08:00",
+    "end": "2026-12-14T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "deepseek-v41-flash-1214",
+      "title": "DeepSeek 更新 Flash 权重，测试并行调用缩短任务耗时",
+      "brief": "DeepSeek-V4.1-Flash-1214 上线网页、App 和 API，同步公开 MIT 许可权重。团队测试显示，多步任务的整体耗时下降。",
+      "summary": "12 月 8 日至 14 日，NeurIPS 表彰分阶段强化学习研究，Meta 发布长任务评测，DeepSeek 更新 Flash。对多步工作，完成整项任务的时间比单次生成速度更能反映实际效率。12 月 14 日，DeepSeek-V4.1-Flash-1214 上线网页、App 和 API，原 API 调用方式继续适用。1214 是继 1017 之后的更新，官方在独立仓库按 MIT 许可证公开 1214 权重，模型卡列出 100 万词元上下文。DeepSeek 报告，在输出长度相近的条件下，并行调用工具降低了其编程和长流程测试的端到端耗时。结果来自厂商测试，实际收益取决于任务中有多少操作可以并行，以及外部工具的响应速度。",
+      "category": "开放权重模型",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "版本更新有权重和托管入口可核实，并将耗时口径放在完整任务上。"
+      },
+      "sources": [
+        {
+          "name": "DeepSeek API 文档",
+          "url": "https://api-docs.deepseek.com/news/news261214/",
+          "originalTitle": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort"
+        },
+        {
+          "name": "Hugging Face · DeepSeek",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "originalTitle": "DeepSeek-V4.1-Flash-1214"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-nemotron-cascade-rl-neurips",
+      "title": "英伟达分阶段强化学习获 NeurIPS 最佳论文",
+      "brief": "按领域顺序训练，让数学、代码和指令任务各用合适的设置。作者实验中，后续阶段大多保住了此前的评测收益。",
+      "summary": "12 月 8 日公布的 NeurIPS 2026 主赛道最佳论文包括英伟达 Boxin Wang 等人的《Nemotron-Cascade：面向通用推理模型的级联强化学习》（Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models）。预印本于 2025 年 12 月 15 日 UTC 首次提交，论文已经会议同行评审并获选口头报告。该方法按领域依次进行强化学习，以分别设定回答与验证开销不同的任务。作者报告，140 亿参数模型在三个 LiveCodeBench 版本上超过其微调教师 DeepSeek-R1-0528，在 2025 年国际信息学奥赛题上达到银牌分数线。结果来自特定模型、领域顺序和题集，换一套训练顺序能否保住收益仍需验证。",
+      "category": "本周重要论文",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "会议表彰有明确一手原文，可用来理解不同任务的训练设置为何需要分阶段。"
+      },
+      "sources": [
+        {
+          "name": "arXiv · NVIDIA",
+          "url": "https://arxiv.org/abs/2512.13607",
+          "originalTitle": "Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models",
+          "publishedAt": "2025-12-15T18:02:35Z"
+        },
+        {
+          "name": "NeurIPS",
+          "url": "https://blog.neurips.cc/2026/12/08/neurips-2026-best-paper-awards/",
+          "originalTitle": "NeurIPS 2026 Best Paper Awards"
+        }
+      ]
+    },
+    {
+      "id": "meta-psival-long-horizon-agent-benchmark",
+      "title": "Meta 用数周模拟考察个人智能体能否收尾",
+      "brief": "PSIVal 让智能体在持续变化的模拟环境里安排计划并处理意外，评测关注长周期任务最终是否落实。",
+      "summary": "12 月 11 日，Meta 超级智能实验室披露个人智能体基准 PSIVal。模型通过模拟的消息、日历和表格等应用行动，场景里的其他角色会独立决定和行动。以协调青少年球队为例，评测跟踪模型能否在数月里应对赛程变化并持续完成沟通与安排。测试为智能体设定每周计算预算，提前耗尽预算会暂停其活动，模拟仍继续推进。Meta 将场景与评分器保留为内部隔离评测，外部团队无法凭公告独立复现。成绩反映的是这些模拟场景下的表现。",
+      "category": "智能体与应用",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "提供单轮回答以外的评测视角，明确长时任务中预算、外部事件与结果之间的关系。"
+      },
+      "sources": [
+        {
+          "name": "Meta AI Research",
+          "url": "https://research.meta.ai/blog/psival",
+          "originalTitle": "PSIVal: Measuring Personal Superintelligence Over Long Horizons"
+        }
+      ]
+    },
+    {
+      "id": "ens-neural-representation-metric-similarity-neurips",
+      "title": "获奖研究比较神经表征内部几何",
+      "brief": "同一任务可能由不同计算方式完成。研究者沿数据表征的内部结构量距离，以区分传统相似度可能漏掉的差异。",
+      "summary": "12 月 8 日，巴黎高等师范学校（巴黎文理研究大学）N. Alex Cayco-Gajic 和 Arthur Pellegrino 的《黎曼与统计流形上神经表征的几何感知相似度量》（Geometry-Aware Similarity Metrics for Neural Representations on Riemannian and Statistical Manifolds）获 NeurIPS 2026 主赛道最佳论文。预印本于 3 月 30 日 UTC 首次提交，论文已经会议同行评审并获选口头报告。作者提出度量相似性分析，沿表征形成的曲面比较内在距离，示范了如何区分不同训练条件下的网络计算，以及比较循环网络与状态空间模型。方法依赖可计算的网络函数和对输入曲面的刻画，稀疏数据或未知高维输入结构会增加使用难度。",
+      "category": "本周重要论文",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "补充了一个独立于跑分的诊断角度，帮助理解模型如何组织信息并指出适用条件。"
+      },
+      "sources": [
+        {
+          "name": "arXiv · ENS / PSL",
+          "url": "https://arxiv.org/abs/2603.28764",
+          "originalTitle": "Geometry-Aware Similarity Metrics for Neural Representations on Riemannian and Statistical Manifolds",
+          "publishedAt": "2026-03-30T17:59:22Z"
+        },
+        {
+          "name": "PR[AI]RIE",
+          "url": "https://www.prairie-psai.fr/2026/12/08/neurips-best-paper-award/",
+          "originalTitle": "NeurIPS -Best Paper Award - Prairie"
+        }
+      ]
+    },
+    {
+      "id": "qwen-svg-unified-multimodal-code",
+      "title": "通义用 SVG 统一表达画面、动画与声音",
+      "brief": "通义尝试让模型生成一份可编辑的代码文件，浏览器用它呈现文字、画面、动画并播放声音。",
+      "summary": "北京时间 12 月 10 日，阿里通义 Qwen-Image 团队的 Zekai Zhang 等提交未经同行评审的预印本《Qwen-SVG：用纯代码表示统一生成视觉、语言和音频》（Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation）。团队用 SVG 的路径、渐变和变换表达图像与运动，同时把音频编码成系数，由浏览器中的脚本还原声音。论文演示了从文本生成排版、图像和有声动画等九类任务。同一文件里的图形和动画参数可以编辑。证据主要来自论文演示，复杂场景下的保真度和通用性还需量化评测。",
+      "category": "本周重要论文",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "给常见的多模态生成问题提供统一的可编辑表示，当前证据边界明确。"
+      },
+      "sources": [
+        {
+          "name": "arXiv · Qwen-Image",
+          "url": "https://arxiv.org/abs/2612.15631",
+          "originalTitle": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+          "publishedAt": "2026-12-09T18:28:08Z"
+        },
+        {
+          "name": "GitHub · QwenLM",
+          "url": "https://github.com/QwenLM/Qwen-SVG",
+          "originalTitle": "Qwen-SVG"
+        }
+      ]
+    },
+    {
+      "id": "classic-paper-goodfellow-generative-adversarial-nets",
+      "title": "经典论文回顾｜GAN 怎样学习生成样本",
+      "brief": "生成器与判别器在训练中相互竞争，使网络能从数据学习生成样本，后来用于图像合成和转换。",
+      "summary": "第 10 篇经典论文是蒙特利尔大学 Ian Goodfellow 等人的《生成对抗网络》（Generative Adversarial Nets）。预印本在 2014 年 6 月 10 日 UTC 提交，论文正式发表于同年的 NIPS。生成器把随机输入转成样本，判别器学习区分真实样本和生成样本，生成器根据判别反馈逐步改进。该方法使研究者可以从数据学习生成过程，推动了后来的图像合成和图像到图像转换。论文给出的收敛分析依赖理想条件，现实训练中两方进度可能失衡，生成器也可能只覆盖数据的部分类型。",
+      "category": "经典论文回顾",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "沿经典顺序补上生成模型的重要方法，说明理论条件与实际训练的区别。"
+      },
+      "sources": [
+        {
+          "name": "NeurIPS 论文集",
+          "url": "https://papers.nips.cc/paper_files/paper/2014/hash/f033ed80deb0234979a61f95710dbe25-Abstract.html",
+          "originalTitle": "Generative Adversarial Nets"
+        },
+        {
+          "name": "AIggy · AI 论文目录",
+          "url": "https://github.com/rich-richer/rich-richer.github.io/blob/main/editorial/paper-catalog.md",
+          "originalTitle": "AI 论文目录"
+        },
+        {
+          "name": "arXiv",
+          "url": "https://arxiv.org/abs/1406.2661",
+          "originalTitle": "Generative Adversarial Networks"
+        }
+      ]
+    }
+  ]
+}

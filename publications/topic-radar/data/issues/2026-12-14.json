@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-15T09:36:00+08:00",
+  "coverage": {
+    "start": "2026-12-07T23:59:59+08:00",
+    "end": "2026-12-14T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "power-bank-draft-label-explainer",
+      "title": "充电宝乘机征求意见，三张标签怎么读",
+      "brief": "民航局就携带充电宝乘机公开征求意见。短视频可用三张模拟标签，解释额定能量、3C 标识和型号批次各看哪里。",
+      "summary": "12 月 11 日，民航局就携带充电宝乘机规定公开征求意见，草案中的生效日期仍留空。短视频可用三张模拟标签，讲清额定能量、3C 标识、型号批次各解决什么问题。xHalo 12 月 13 日采样的微博榜单上，相关话题排第 5，热度 64.8 万，存档未列时分。抖音可拿一张字迹模糊的模拟标签，让观众先自己找信息，再用特写指出三项各在哪里。小红书图文可把「出门前查什么」和「草案拟改什么」分栏，保留民航局原文入口，出行时以正式规定和承运航司提示为准。",
+      "category": "国内",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "三张模拟标签让常见出行疑问变成可以当场核对的动作，也能让读者分清草案与现行要求。"
+      },
+      "sources": [
+        {
+          "name": "本站·双语每日新闻（完整报道）",
+          "url": "https://rich-richer.github.io/p/daily-news/?date=2026-12-14#caac-power-bank-flight-draft"
+        },
+        {
+          "name": "中国民航局·征求意见函",
+          "url": "https://www.caac.gov.cn/HDJL/YJZJ/202612/t20261211_232202.html",
+          "publishedAt": "2026-12-11T16:26:00+08:00"
+        },
+        {
+          "name": "中国民航局·征求意见稿",
+          "url": "https://www.caac.gov.cn/HDJL/YJZJ/202612/P020261211592297363556.pdf"
+        },
+        {
+          "name": "微博·话题搜索",
+          "url": "https://s.weibo.com/weibo?q=%E4%BB%853C%E8%AE%A4%E8%AF%81%E7%9A%84%E5%85%85%E7%94%B5%E5%AE%9D%E6%88%96%E4%B8%8D%E8%83%BD%E7%99%BB%E6%9C%BA",
+          "via": {
+            "name": "xHalo 12 月 13 日热榜存档·表 22",
+            "url": "https://muse.xhalo.co/pages/datas/2026-12-13-data-digest#ch6-h"
+          }
+        }
+      ]
+    },
+    {
+      "id": "nano-banana-3-flat-poster-layers",
+      "title": "一张旧海报还能拆出几层",
+      "brief": "Google 发布 Nano Banana 3。可拿一张自制海报拆出背景、物件与文字，再只改活动日期。",
+      "summary": "Google 发布图像模型 Nano Banana 3，可尝试把一张平面图拆成背景、物件和文字等图层。Launchscene 的公开记录显示，北京时间 12 月 10 日 15:34，Google DeepMind 的 X 发布帖有 7,256,354 次浏览。抖音短视频可用一张自制活动海报演示拆层，移动主物件后检查补出的背景有没有接缝。B 站长视频可用同一张扁平海报做横版与竖版，再只换日期，逐项核对文字、阴影和主体轮廓，记录需要手修的位置。",
+      "category": "海外",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "用自有海报做重排，让创作者直观看到拆层对旧图复用的帮助，也能展示会在哪里产生返工。"
+      },
+      "sources": [
+        {
+          "name": "本站·双语每日新闻（完整报道）",
+          "url": "https://rich-richer.github.io/p/daily-news/?date=2026-12-14#gemini-nano-banana-3"
+        },
+        {
+          "name": "Google DeepMind·发布公告",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "originalTitle": "Nano Banana 3 brings precise creative control to your images"
+        },
+        {
+          "name": "X·Google DeepMind 发布帖",
+          "url": "https://x.com/GoogleDeepMind/status/2130347348953845824",
+          "publishedAt": "2026-12-08T17:02:42+00:00",
+          "via": {
+            "name": "Launchscene·发布视频数据",
+            "url": "https://launchscene.app/v/google-nano-banana-3-is-here"
+          }
+        }
+      ]
+    },
+    {
+      "id": "deepseek-flash-1214-desk-work-test",
+      "title": "DeepSeek 新版能把资料整理到可交付吗",
+      "brief": "DeepSeek 更新 V4.1-Flash-1214。用一套短资料做活动排期，核对来源和需要返工的地方。",
+      "summary": "DeepSeek 在 12 月 14 日推出 V4.1-Flash-1214，官方把长任务列为此次更新的重点。ranking.is 存档显示，北京时间 12 月 14 日 23:46，相关讨论在知乎排第 1。B 站短视频可用三份自制活动公告，让模型做一张排期表，逐项核对时间、地点和来源。公众号图文可把另一套资料中的冲突日期和缺字段单列，记录它是否标出缺口、要补问几轮，以及人工校对花了多少时间。",
+      "category": "国内",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "活动资料和排期表是受众熟悉的任务，可以按出处、错误和人工用时检验成品的可用程度。"
+      },
+      "sources": [
+        {
+          "name": "本站·AI 研发前沿周报（完整报道）",
+          "url": "https://rich-richer.github.io/p/ai-architecture/?date=2026-12-14#deepseek-v41-flash-1214"
+        },
+        {
+          "name": "DeepSeek·官方发布说明",
+          "url": "https://api-docs.deepseek.com/news/news261214/",
+          "originalTitle": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort"
+        },
+        {
+          "name": "知乎·讨论原帖",
+          "url": "https://www.zhihu.com/question/2115879674416981763",
+          "via": {
+            "name": "ranking.is·知乎热榜时间线",
+            "url": "https://ranking.is/en/china-pulse/topic/2026-12-15-deepseek-v4-1-flash-1214-177847/"
+          }
+        }
+      ]
+    }
+  ]
+}
