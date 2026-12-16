@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-16T17:55:18+08:00",
+  "coverage": {
+    "start": "2026-12-05T23:59:59+08:00",
+    "end": "2026-12-12T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "nist-ai-risk-framework-2-draft",
+      "title": "NIST 就 AI 风险管理框架 2.0 征求意见",
+      "brief": "NIST 保留四项核心治理职能，将生成式 AI 与智能体纳入更新重点。",
+      "summary": "本周监测结论：12 月 6—12 日，本刊从公开材料中未收录通过核验与安全刊发标准的漏洞、提示词注入、越狱研究或厂商修复类新动态。意义在于企业可沿用既有风险台账，同时把智能体也纳入评估。【证据等级：不适用】美国国家标准与技术研究院（NIST）12 月 9 日发布 AI 风险管理框架（AI RMF）2.0 征求意见稿，官方新版名称为 SI RMF。草案保留治理、梳理、衡量、管理四项职能和 72 个子项，澄清全生命周期的职责，补充生成式系统和智能体的适用情境。公开反馈截至 2027 年 2 月 8 日。修复状态：不适用。",
+      "category": "政策监管",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "覆盖智能体和生成式系统的风险框架更新，会直接影响沿用旧版本的企业如何分配责任和复用记录。"
+      },
+      "sources": [
+        {
+          "name": "NIST",
+          "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+          "originalTitle": "NIST Drafts Updated Super Intelligence Risk Management Framework, Seeks Public Comment"
+        },
+        {
+          "name": "NIST 征求意见稿",
+          "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf",
+          "originalTitle": "Super Intelligence Risk Management Framework (SI RMF 2.0)"
+        }
+      ]
+    },
+    {
+      "id": "california-keeping-human-control-of-ai-act",
+      "title": "加州议员提案审查前沿 AI 研发算力",
+      "brief": "加州参议员拟要求大厂公开算力分配，提案把监管延伸至内部研发。",
+      "summary": "【证据等级：不适用】加州参议员乔希·贝克尔 12 月 7 日提出《保持人类对 AI 的控制法案》。提案要求大型前沿 AI 开发商公布经独立核验的月度算力分配，覆盖研发、风险缓解和客户服务。在满足监管认定条件时，加州州长应急服务办公室可限制部分研发算力，或推迟新模型用于内部自动化研发。意义在于企业需要区分内部研发、对外服务和安全测试各用了多少资源，才有可能提供可核验的凭证。截至 12 月 12 日，这仍是立法提案。修复状态：不适用。",
+      "category": "政策监管",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "立法提案提出可核验的算力披露和附条件干预，值得持续观察立法进展。"
+      },
+      "sources": [
+        {
+          "name": "加州参议员乔希·贝克尔办公室",
+          "url": "https://sd13.senate.ca.gov/news/press-release/december-7-2026/senator-becker-introduces-first-its-kind-legislation-to-ensure",
+          "originalTitle": "Senator Becker Introduces First-of-Its-Kind Legislation to Ensure AI Safety Keeps Pace with Innovation"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-december-rd-risk-update",
+      "title": "Anthropic 将自动化研发风险改列不确定",
+      "brief": "厂商推迟下代模型预训练，内部模型投入研发前也开始试行等待期。",
+      "summary": "【证据等级：不适用】Anthropic 12 月 10 日更新 8 月风险报告。公司认为前沿模型用于自动化研发的灾难性风险，已无法有把握地归为低，对齐风险仍评为低、但较 8 月上升。公司披露，将下一代前沿模型的预训练推迟到 2027 年 1 月，并在试验将新模型用于能力研发前设置 14 天等待期。意义在于企业安全评估也要覆盖只在内部使用的模型。这些是厂商的风险判断和试行措施，等待期尚未纳入本次所评估模型。修复状态：不适用。",
+      "category": "厂商框架",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "该更新将内部研发的上线门槛纳入公开风险管理，且披露了等待期的适用范围。"
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "originalTitle": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
+        }
+      ]
+    },
+    {
+      "id": "nist-map-ai-risks-to-controls",
+      "title": "技术解析：把 AI 风险对应到控制措施",
+      "brief": "NIST 草案要求先评估使用场景，再为具体风险选控制、设责任人。",
+      "summary": "【证据等级：不适用】美国国家标准与技术研究院（NIST）12 月 11 日公告 IR 8605 系列首批两份征求意见稿。其方法是先界定系统和数据流，再将具体风险对应到可检查的安全控制。模型与应用、数据和权限相连，单测模型容易漏过部署后的权限缺口。开发者可限定模型接触的数据和工具，并保存权限变更记录；企业可为控制指定负责人，定期审查日志和例外；使用者可在授权前查看共享范围，敏感操作保留人工确认。随同发布的控制目录面向预测系统，生成式与智能体分卷计划 2027 年发布。修复状态：不适用。",
+      "category": "技术解析",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "读者可以用场景、风险和证据三者的对应关系检查防护，不直接搬用预测系统的控制清单。"
+      },
+      "sources": [
+        {
+          "name": "NIST",
+          "url": "https://www.nist.gov/news-events/news/2026/12/control-overlays-si-systems-nist-invites-public-comment-new-ir-8605-series",
+          "originalTitle": "Control Overlays for SI Systems: NIST Invites Public Comment on the New IR 8605 Series"
+        }
+      ]
+    },
+    {
+      "id": "cnil-paname-privacy-audit",
+      "title": "法国机构推出模型隐私审计工具",
+      "brief": "PANAME 测试模型记忆个人数据的风险，审计结果只覆盖已测场景。",
+      "summary": "【证据等级：不适用】法国数据保护监管机构（CNIL）12 月 9 日确认，与 Inria、PEReN、ANSSI 合作的首版 PANAME 隐私审计工具在 12 月 7 日的 AI 评估与安全会议上发布。工具帮助机构以统一口径评估模型是否可能记住训练数据中的个人信息。CNIL 称，约 30 家自愿参加的产业伙伴试用了这套工具。意义在于团队可在开发流程留下测试记录，并在数据或模型迭代后重新评估。单次检测未发现风险，结论仅适用于已测试的条件。修复状态：不适用。",
+      "category": "防御与缓解",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "介绍法国监管机构提供的隐私审计工具，并说明结果的适用边界。"
+      },
+      "sources": [
+        {
+          "name": "法国数据保护监管机构 CNIL",
+          "url": "https://www.cnil.fr/en/paname",
+          "originalTitle": "The CNIL, Inria, PEReN, and ANSSI publish PANAME, the open-source library for assessing the privacy of AI models"
+        }
+      ]
+    },
+    {
+      "id": "uk-aisi-safety-draft-monitoring-takeaway",
+      "title": "英国前沿 AI 草案强调验证监控效果",
+      "brief": "英国发布三份自愿实践草案，安全团队可据此审查监控和暂停流程。",
+      "summary": "【证据等级：不适用】英国 AI 安全研究所（AISI）12 月 10 日公布三份供各方反馈的自愿实践草案。对安全团队，最直接的工作是核验监控能否及时发现异常、谁有权叫停，以及记录能否供独立专家复查。对于风险更高的训练或内部部署，AISI 建议事前形成风险记录，安排独立评审，并由指定负责人决定是否接受风险。详细背景参见本站双语每日新闻。草案本身不产生新的法定义务。修复状态：不适用。",
+      "category": "防御与缓解",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "本站已有该事件的完整报道，此条只补充安全团队的监控与审查视角。"
+      },
+      "sources": [
+        {
+          "name": "本站·双语每日新闻（完整报道）",
+          "url": "https://rich-richer.github.io/p/daily-news/?date=2026-12-14#uk-aisi-frontier-safety-draft-practices"
+        },
+        {
+          "name": "英国 AI 安全研究所",
+          "url": "https://www.aisi.gov.uk/blog/towards-safer-frontier-ai-development-our-first-technical-best-practices",
+          "originalTitle": "Towards safer frontier AI development: our first technical best practices"
+        }
+      ]
+    }
+  ]
+}

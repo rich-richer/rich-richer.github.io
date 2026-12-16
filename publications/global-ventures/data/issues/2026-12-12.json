@@ -1,0 +1,261 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-16T17:54:51+08:00",
+  "coverage": {
+    "start": "2026-12-05T23:59:59+08:00",
+    "end": "2026-12-12T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "report-dock-unloading-summary",
+      "title": "执行摘要：国内物流仓会为单月台自动装卸付费吗？",
+      "brief": "高频固定线路值得验证单月台试点，能省下的整班人工和等待费用决定付费意愿。",
+      "summary": "本期问题：国内合同物流仓会为单月台自动装卸付费吗？分析：优先试固定路线、车型稳定的高频仓，把整班节省写进验收。12 月 2 日，波士顿动力披露其 Stretch 已在商用场地累计卸下逾 5000 万箱，国际机器人联合会 2026 年调查也显示物流是专业服务机器人的最大应用类别。置信度中。两项信号能说明品类已商用，国内客户的租金承受力与续约率仍要从付费试点取证。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "把机器人能力落到单月台采购决策和付费证据。"
+      },
+      "sources": [
+        {
+          "name": "Boston Dynamics",
+          "url": "https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes",
+          "originalTitle": "Boston Dynamics Stretch Robots Have Autonomously Unloaded 50 Million Boxes"
+        },
+        {
+          "name": "国际机器人联合会（经 Presseportal 发布）",
+          "url": "https://www.presseportal.de/en/pm/115415/6362146",
+          "originalTitle": "Global Sales of Professional Service Robots Surge 24%"
+        }
+      ]
+    },
+    {
+      "id": "slip-robotics-series-c",
+      "title": "Slip Robotics 获 6000 万美元 C 轮融资",
+      "brief": "Slip 为工厂和物流中心提供装卸机器人，获 6000 万美元融资。启示：先找货型与车辆稳定的月台。",
+      "summary": "美国亚特兰大的 Slip Robotics 向制造商、零售仓和包裹网络提供能整载进出车厢的装卸机器人，采用设备即服务（RaaS）模式，公告未披露统一费率。12 月 10 日，公司宣布获得 6000 万美元 C 轮融资，累计融资 1.05 亿美元。公司自报自 2023 年起已搬运逾 17 亿磅货物，属累计作业量。⚠️ 待核实：未找到经审计或权威披露的营收数据。中国试点可选固定干线的托盘货，先比较现有叉车或输送线的总成本。风险集中在车辆适配、载荷安全和本地维保成本。",
+      "category": "机会新闻",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "融资伴随已经披露的实际作业量，适合作为月台自动化的商业线索。"
+      },
+      "sources": [
+        {
+          "name": "Slip Robotics",
+          "url": "https://www.sliprobotics.com/resources/articles/slip-robotics-series-c-60-million",
+          "originalTitle": "Slip Robotics Raises $60 Million to Make Moving the Heaviest Loads Simple"
+        }
+      ]
+    },
+    {
+      "id": "tapstitch-series-a",
+      "title": "Tapstitch 获 4200 万美元 A 轮融资",
+      "brief": "Tapstitch 为服装小品牌提供按单生产，获 4200 万美元融资。启示：用交期和退货成本检验无库存模式。",
+      "summary": "美国 Tapstitch 为小型服装品牌和创作者提供按需生产、店铺对接和直发。Shopify 的应用可免费安装，商品按单计价。公司在美东时间 12 月 9 日发布融资消息，12 月 10 日更新了投资方等信息。公司宣布 A 轮融资 4200 万美元，并自报年化营收超过 1.5 亿美元，属年化口径。⚠️ 待核实：未找到经审计的全年营收及利润。其 Shopify 页面列有中国和美国供货地。分析：国内合作方可从一类基础服装做小批量履约，先核对图案授权、返工率、跨境退货成本和平台规则。",
+      "category": "机会新闻",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "同时有融资、公司自报经营口径与公开履约收费方式。"
+      },
+      "sources": [
+        {
+          "name": "Tapstitch（经 PR Newswire 发布）",
+          "url": "https://www.prnewswire.com/news-releases/tapstitch-raises-42m-in-series-a-funding-surpasses-150m-in-annualized-revenue-302961637.html",
+          "originalTitle": "Tapstitch Raises $42M in Series A Funding, Surpasses $150M in Annualized Revenue",
+          "publishedAt": "2026-12-10T13:25:00-05:00"
+        },
+        {
+          "name": "Shopify App Store",
+          "url": "https://apps.shopify.com/odmpod-dropshipping",
+          "originalTitle": "Tapstitch: Print on Demand"
+        }
+      ]
+    },
+    {
+      "id": "rematiq-series-a",
+      "title": "REMATIQ 获 2300 万美元 A 轮融资",
+      "brief": "REMATIQ 为药械企业自动整理合规文档，获 2300 万美元融资。启示：先卖可追溯的资料核对。",
+      "summary": "德国 REMATIQ 为制药和医疗器械企业提供产品合规软件，用于整理要求、质量文档和审计证据。投资方把它归入软件订阅（SaaS）类别，成交价和收费单位未公开。12 月 10 日，公司和投资方披露 2300 万美元 A 轮融资。⚠️ 待核实：未找到经审计或权威披露的营收数据。国内机会可从器械企业的版本核对和证据追溯切入，把人工审批留在现有质量流程。主要风险是错误引用监管要求、敏感资料权限和接入既有系统的成本。",
+      "category": "机会新闻",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "合规文档是可量化的企业工作流，融资可以与价格、营收证据分开看。"
+      },
+      "sources": [
+        {
+          "name": "REMATIQ",
+          "url": "https://rematiq.com/articles/rematiq-raises-23m-series-a",
+          "originalTitle": "REMATIQ Raises $23 Million Series A to Accelerate Medical Innovation with AI-Powered Regulatory Automation"
+        },
+        {
+          "name": "Acton Capital",
+          "url": "https://www.actoncapital.com/news/rematiq-raises-23-million-series-a-to-accelerate-medical-innovation-with-ai--powered-regulatory-automation",
+          "originalTitle": "REMATIQ Raises $23 Million Series A to Accelerate Medical Innovation with AI- Powered Regulatory Automation"
+        },
+        {
+          "name": "国家市场监督管理总局",
+          "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2023/art_568880e3ee344c45b38d073bba1c53ad.html",
+          "originalTitle": "医疗器械注册与备案管理办法"
+        }
+      ]
+    },
+    {
+      "id": "report-dock-unloading-demand",
+      "title": "需求与市场：先找高频等待的月台",
+      "brief": "11 月物流景气指数为 50.9%。先找车辆等待时间长、且由仓库承担费用的站点。",
+      "summary": "商务部电商公共服务网 12 月 4 日转载中国物流与采购联合会的调查，11 月物流业景气指数为 50.9%，新订单指数为 50.3%，分别环比回落 0.3 和 1.2 个百分点。行业活动仍在扩张，单月台需求还要看本地作业记录。分析：优先寻找一天多班、月台固定、常有加班或车辆滞留费的合同物流仓。访谈时分别问货主、承运商和仓库谁承担等待费用，再按车型与货型查看近四周等候记录。优先看旺季外也有持续作业的线路。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用行业数据交代背景，再说明如何从站点记录确认真实需求。"
+      },
+      "sources": [
+        {
+          "name": "商务部电商公共服务网（转载央视）",
+          "url": "https://dzswgf.mofcom.gov.cn/news/43/2026/12/1796352015700.html",
+          "originalTitle": "11月中国物流业景气指数为50.9% 连续7个月保持扩张",
+          "publishedAt": "2026-12-04T10:39:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "report-dock-unloading-benchmarks",
+      "title": "对标公司：纸箱与袋装先分开",
+      "brief": "Stretch 主做箱件，皓博已落地袋装卸车。试点前先统计货型、重量和包装状态。",
+      "summary": "波士顿动力在 2026 年产品资料中把 Stretch 定位为箱件卸车方案，标称每小时可卸 600 至 800 箱，实际应按现场货型验收。12 月 2 日，南京市政府网站转载的报道披露，南京皓博袋装物料装卸机器人已在化工、医药等行业落地 4 套。两家公布的指标分别是设备标称速度和部署套数。分析：箱体变形、袋体下垂和高低混装会改变抓取与码放难度。比较供应商时先用同一批货物检验吞吐、损伤和人工接管，再讨论能否扩到下一条线。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "把国内外对标落实到不同货物类别和可比指标。"
+      },
+      "sources": [
+        {
+          "name": "Boston Dynamics",
+          "url": "https://bostondynamics.com/wp-content/uploads/2026/03/Stretch-Brochure-2026-Final-1.pdf#page=3",
+          "originalTitle": "Stretch"
+        },
+        {
+          "name": "南京市人民政府网站（转载南京日报）",
+          "url": "https://www.nanjing.gov.cn/zt/njjkdzznzzsjbydzyfzxzscl/tpjj/202612/t20261202_6053863.html",
+          "originalTitle": "全国首款袋装物料卸车具身智能机器人投产",
+          "publishedAt": "2026-12-02T14:50:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "report-dock-unloading-economics",
+      "title": "商业模式与收入成本：按整班算账",
+      "brief": "包月可覆盖维保，验收算完整班次的人工、等待成本和人工兜底支出。",
+      "summary": "Slip Robotics 的 Valeo 客户案例披露，该项目按月收取服务费，含维护、软件更新和支持，金额未公开。公司同时在 2026 年 7 月的展会说明中推广装卸机器人即服务。分析：供应端成本主要是设备折旧、备件、驻场与空闲时段，仓库端收益来自实际减少的加班、等待费用或新增可交付车次。报价可将一次性勘测与稳定月租拆开，验收记录从车辆就位到释放月台的全流程，并扣除新增人工接管。可接受的价格区间须用当地班次和真实报价测算。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "把已披露的包月服务模式与需要现场验证的单位经济分开。"
+      },
+      "sources": [
+        {
+          "name": "Slip Robotics",
+          "url": "https://www.sliprobotics.com/case-studies/valeo",
+          "originalTitle": "6x faster truck loading and unloading"
+        },
+        {
+          "name": "Slip Robotics",
+          "url": "https://www.sliprobotics.com/resources/articles/parcel-forum-2026-orlando-guide",
+          "originalTitle": "PARCEL Forum 2026 in Orlando"
+        }
+      ]
+    },
+    {
+      "id": "report-dock-unloading-competition",
+      "title": "竞争与进入门槛：对照固定输送线",
+      "brief": "把机器人、现有叉车和输送线放进同一报价表，比全班吞吐、停机和跨月台调度。",
+      "summary": "波士顿动力公布的 Arvato 案例显示，仓库原有扫描、分拣和码垛能力，移动卸车设备补上的是前端进料环节。该案例在 12 月 12 日前已公开，网页未列首发日。分析：有足够固定吞吐、适合长期改造的场地，输送线或伸缩皮带机有竞争力。货量更分散的仓可能更看重跨月台调度。原有叉车班组也应作为成本和恢复速度的对照。持续壁垒来自跨车型验收数据、稳定备件供应和故障后的人工接管能力。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "区分移动方案、固定设备和人工班组的适用范围。"
+      },
+      "sources": [
+        {
+          "name": "Boston Dynamics",
+          "url": "https://bostondynamics.com/case-studies/stretch-improves-safety-and-throughput-for-arvato/",
+          "originalTitle": "Stretch Improves Safety and Throughput for Arvato"
+        }
+      ]
+    },
+    {
+      "id": "report-dock-unloading-china",
+      "title": "中国落地条件：规格与责任要写清",
+      "brief": "下单前确认设备类别，逐项验收车辆适配、人车隔离、本地维保及停机处理。",
+      "summary": "全国标准信息公共服务平台显示，2026 年 9 月 28 日发布的无人驾驶工业车辆及其系统推荐性标准 GB/T 10827.4-2026 将于 2027 年 4 月 1 日实施，届时替代 2023 版。设备所属类别、适用标准及现场责任应结合具体型号向采购方安全团队和专业机构核实。分析：优先对接具备本地常驻维护能力的系统集成商，和仓方一并测量桥板、坡度、车厢净高与货型分布。涉及作业影像时把留存范围、访问权限与数据去向写入合同。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "明确国内标准的实施时点，并把落地前需要确认的责任转成验收项。"
+      },
+      "sources": [
+        {
+          "name": "全国标准信息公共服务平台",
+          "url": "https://std.samr.gov.cn//gb/search/gbDetailed?id=5CB12E0EFAD02034E06397BE0A0A34FB",
+          "originalTitle": "工业车辆 安全要求和验证 第4部分：无人驾驶工业车辆及其系统"
+        }
+      ]
+    },
+    {
+      "id": "report-dock-unloading-risks",
+      "title": "主要风险：把人工兜底计入合同",
+      "brief": "货损和停机都能抵消速度收益。事前约定复原流程、人工接管和备件响应。",
+      "summary": "美国职业安全与健康管理局在 2026 年 7 月 9 日的简报中将叉车、搬运设备、举升和过道状态列为仓储安全关注项，自动化项目也要将货物交接时的人机混行纳入风险评估。分析：用载荷、货损与异常率作验收条件，在签约前确定停机时谁恢复作业、谁承担损失。持续经营风险来自单一备件渠道、售后半径不足和旺季利用率被外推到全年。把班组纳入试点，减少设备突然交接引发的作业和声誉风险。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "把安全、货损、售后与利用率纳入项目预算和采购条款。"
+      },
+      "sources": [
+        {
+          "name": "美国职业安全与健康管理局",
+          "url": "https://www.osha.gov/quicktakes/070926",
+          "originalTitle": "July 9, 2026"
+        }
+      ]
+    },
+    {
+      "id": "report-dock-unloading-scenarios",
+      "title": "情景预测：用付费续租区分需求",
+      "brief": "基准情景是先签一个月台。付费续租和相同货型的第二站点最能检验可复制性。",
+      "summary": "交通运输部 11 月发布的物流降本推进会信息将人工智能应用和物流网建设列为推进方向。以下为分析情景。乐观情景：核心线路连续多班稳定作业，客户付费试点后愿在同类第二站复用，触发信号是书面续租计划。基准情景：先签单月台，客户用一个完整排班周期核算实际人工和等候成本，达标再谈扩点。保守情景：车厢和货型波动导致人工接管过多，或者承运商和仓库分担成本不一致，触发信号是试点后仍无法落实预算。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "为试点续约、同类场景复制和停止扩张分别给出可观察信号。"
+      },
+      "sources": [
+        {
+          "name": "交通运输部",
+          "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202611/t20261104_4227202.html",
+          "originalTitle": "二〇二六年交通物流降本提质增效现场推进会在广州召开 加快推进交通物流向新向优向好"
+        }
+      ]
+    },
+    {
+      "id": "report-dock-unloading-action",
+      "title": "30 天可验证行动：完整跑一个班次",
+      "brief": "访谈 → 记录基线 → 现场对照 → 争取付费意向，四步检验月台自动化是否值得做。",
+      "summary": "Slip Robotics 在 2026 年公开的 Four Hands 案例把月台吞吐、货物搬动次数和夜班劳务成本作为效果指标。分析：用 30 天做四项验证。第一周访谈 8 位站点负责人，问清谁能签试点、谁付等待费用。第二周记录一个月台人工作业的任务时长、损伤和等待时间。第三周用同货型、同班次做受控样机对照，逐车记录是否接管。第四周给运营和安全负责人看对照数据，争取带验收条件的付费意向。若无预算或现场安全未通过，就暂停扩大试点。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "以现场可比较指标和一份真实付费信号结束一个月验证。"
+      },
+      "sources": [
+        {
+          "name": "Slip Robotics",
+          "url": "https://www.sliprobotics.com/downloads/slip-robotics-four-hands-case-study.pdf#page=2",
+          "originalTitle": "How Four Hands Achieved 4X Throughput at the Dock"
+        }
+      ]
+    }
+  ]
+}
