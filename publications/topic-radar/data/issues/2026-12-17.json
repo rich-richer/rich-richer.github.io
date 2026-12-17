@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T20:57:33+08:00",
+  "coverage": {
+    "start": "2026-12-14T23:59:59+08:00",
+    "end": "2026-12-17T20:57:33+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "apple-intelligence-china-three-entry-test",
+      "title": "国行苹果智能上线，千问三入口怎么测",
+      "brief": "国行苹果智能上线，部分功能接入千问。切入：用同一条自制素材比较 Siri、写作工具和视觉智能。",
+      "summary": "苹果12月15日在中国大陆上线首批 Apple 智能，部分 Siri、写作工具和视觉智能体验可接入千问。北京时间12月17日20:56复核，微博「苹果国行AI落地，千问上车门槛不低」音频显示298次播放，环球网科技频道同题短视频显示36次观看。「什么火了」12月15日综合榜归并记录显示该事件最高第7。播放数各属单条内容，榜位属聚合站。B站长视频可用同一份自制活动海报与活动文案，比较三个入口的提问、改写和图像理解。抖音短视频可录下启用、授权提示和结果三屏，标注机型、系统号，注明本次更新对下一代 Siri 的范围。",
+      "category": "国内",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "国内用户可复现，适合用细分入口、授权提示及兼容性替代抽象能力讨论。"
+      },
+      "sources": [
+        {
+          "name": "本站·双语每日新闻（完整报道）",
+          "url": "https://rich-richer.github.io/p/daily-news/?date=2026-12-17#apple-intelligence-mainland-china"
+        },
+        {
+          "name": "Apple 中国大陆",
+          "url": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/",
+          "originalTitle": "Apple 智能现已面向中国用户推出"
+        },
+        {
+          "name": "微博·叶建勛音频",
+          "url": "https://weibo.com/2/detail/5376516668261008",
+          "originalTitle": "苹果国行AI落地，千问上车门槛不低",
+          "publishedAt": "2026-12-15T22:28:00+08:00"
+        },
+        {
+          "name": "微博·环球网科技频道",
+          "url": "https://weibo.com/2/detail/5376389769331985",
+          "originalTitle": "12月15日苹果国行Apple智能上线 适配多设备支持千问",
+          "publishedAt": "2026-12-15T14:04:00+08:00"
+        },
+        {
+          "name": "什么火了·12月15日综合榜存档",
+          "url": "https://whatshot.top/events/history/2026-12-15",
+          "originalTitle": "2026-12-15 热点事件回顾 - 综合榜往期"
+        }
+      ]
+    },
+    {
+      "id": "gemini-agent-draft-confirmation-test",
+      "title": "Gemini 智能体排日程，哪步要人确认",
+      "brief": "Gemini 智能体分地区推送。切入：用虚构活动邮件测试待办、日程和发送前确认。",
+      "summary": "Google 开始在部分市场推出可跨其应用处理日程、邮件草稿等任务的新版 Gemini 智能体。北京时间12月17日20:56，YouTube 官方讲解页面显示196922次观看，Grace Leung 的工作流解说显示41062次观看，均为单视频快照。YouTube 或 B站长视频可用虚构活动邮件，从只提炼事项、生成日程草稿做到模拟发送，标出每一步的内容来源、授权提示和人工确认。小红书图文可做「权限、可撤回、待核对」三栏卡，提醒观众以自己账号的地区和上线状态为准。没有测试账号时，可逐项标出哪些来自公开演示。",
+      "category": "海外",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "公开视频已有明确观看样本，选题把智能体能做的事与用户该确认的步骤落到同一案例。"
+      },
+      "sources": [
+        {
+          "name": "本站·双语每日新闻（完整报道）",
+          "url": "https://rich-richer.github.io/p/daily-news/?date=2026-12-17#gemini-consumer-agent-rollout"
+        },
+        {
+          "name": "Google 澳大利亚",
+          "url": "https://blog.google/intl/en-au/products/explore-get-answers/the-new-gemini-agent-australia/",
+          "originalTitle": "The new Gemini agent is now rolling out in Australia"
+        },
+        {
+          "name": "YouTube·Google Gemini",
+          "url": "https://www.youtube.com/watch?v=8olBU_vS62c",
+          "originalTitle": "Everything You Need to Know About the New Gemini Agent",
+          "publishedAt": "2026-12-14T12:03:30-08:00"
+        },
+        {
+          "name": "YouTube·Grace Leung",
+          "url": "https://www.youtube.com/watch?v=Dr222Xcx1xM",
+          "originalTitle": "Gemini Agent Is Your NEW Way to Work (Gemini Tasks)",
+          "publishedAt": "2026-12-15T05:00:27-08:00"
+        }
+      ]
+    },
+    {
+      "id": "lyria-4-original-loop-local-edit-test",
+      "title": "Lyria 4 只改四小节，能保住主旋律吗",
+      "brief": "Lyria 4 支持分段编辑。切入：拿一段自录旋律做改前改后对照，让观众听出哪些部分变了。",
+      "summary": "Google DeepMind 发布支持原始录音输入与局部编曲编辑的 Lyria 4。北京时间12月17日20:56，YouTube 上 Google DeepMind 与 Mathame 的制作示范显示19751次观看，Grégory Beyrouti 的法语试用显示3236次观看，均为单视频快照。B站或 YouTube 短视频可用自录旋律做三段对照，先放原片段，再放生成版和仅改四小节的版本，标出节拍、接缝和保留的主旋律。长视频可追踪同一段副歌做两次修改，截取前后音轨，记录是否误改其他段落，并把素材来源、实际工具入口与授权条件写进片尾。",
+      "category": "海外",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "用听得见的对照展示分段修改的实际效果，同时给观众保留素材权属和功能入口的线索。"
+      },
+      "sources": [
+        {
+          "name": "本站·双语每日新闻（完整报道）",
+          "url": "https://rich-richer.github.io/p/daily-news/?date=2026-12-17#google-lyria-4-music-coproduction"
+        },
+        {
+          "name": "Google DeepMind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+          "originalTitle": "Lyria 4: Evolving music generation into co-production"
+        },
+        {
+          "name": "YouTube·Google DeepMind",
+          "url": "https://www.youtube.com/watch?v=7xRooahzm-8",
+          "originalTitle": "Making a track with Mathame and Lyria 4",
+          "publishedAt": "2026-12-15T09:57:04-08:00"
+        },
+        {
+          "name": "YouTube·Grégory Beyrouti",
+          "url": "https://www.youtube.com/watch?v=drlTgwQKEDA",
+          "originalTitle": "Lyria 4 EXPLIQUÉ : la nouvelle IA MUSIQUE de Google (essai)",
+          "publishedAt": "2026-12-15T13:48:32-08:00"
+        }
+      ]
+    }
+  ]
+}

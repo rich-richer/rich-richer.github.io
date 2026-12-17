@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T20:54:56+08:00",
+  "coverage": {
+    "start": "2026-12-10T20:54:56+08:00",
+    "end": "2026-12-17T20:54:56+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "altman-federal-ai-agency-proposal",
+      "title": "奥尔特曼：推动设立美国联邦 AI 监管机构",
+      "brief": "OpenAI 管理层向美国联邦层面提出专设 AI 机构的构想，关注权限与国际协调如何落地。",
+      "summary": "美东时间 12 月 15 日，美联社援引 OpenAI 政策传播负责人称，萨姆·奥尔特曼与格雷格·布罗克曼正向美国国会和政府推介设立联邦 AI 监管机构。意义在于美国 AI 治理讨论已涉及由谁负责评估和协调。构想还包括由一个国际机构与美国机构合作。Axios 援引 OpenAI 全球事务负责人报道，拟议机构的权力大小尚未确定，仍需由国会和行政部门讨论。这是公司的政策主张，尚无获批时间表。",
+      "category": "AI 产业",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "主管机构的设计会影响前沿 AI 的独立评估与跨国协调，程序状态可明确核实。"
+      },
+      "sources": [
+        {
+          "name": "美联社（AP）",
+          "url": "https://apnews.com/article/14e2ef3f802a02e266c9feddda746e7a",
+          "originalTitle": "OpenAI's leaders are pushing for a new federal agency to regulate AI tech",
+          "publishedAt": "2026-12-15T15:25:27Z"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies",
+          "originalTitle": "Exclusive: OpenAI pitches new federal, global AI agencies",
+          "publishedAt": "2026-12-15T11:22:33Z"
+        }
+      ]
+    },
+    {
+      "id": "fei-fei-li-open-science-access",
+      "title": "李飞飞：提议分层开放 AI 研究资源",
+      "brief": "李飞飞主张按资源与风险分层开放。可从权重、数据和研究访问三方面检视一份发布。",
+      "summary": "12 月 15 日，李飞飞发表个人文章，借公共资助的人类基因组研究说明，研究成果的开放方式会影响谁能参与后续发现。她建议默认分享数据集与基准，对中等规模模型开放权重、代码及数据，对敏感模型为合格研究人员提供受控访问，并让前沿系统在开放前接受独立检验。她也主张扩大公共研究算力资源。对研究团队而言，可以逐项核对发布材料是否支持复测或复用，以及哪些条件只能靠机构合作满足。",
+      "category": "AI 产业",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "本人文章明确给出不同模型和资源的开放范围，可用于审视公开研究能否被外部核验。"
+      },
+      "sources": [
+        {
+          "name": "李飞飞个人通讯",
+          "url": "https://drfeifei.substack.com/p/could-you-patent-the-sun-why-ai-must",
+          "originalTitle": "Could You Patent the Sun? Why AI Must Remain an Open Science, Especially Now"
+        }
+      ]
+    },
+    {
+      "id": "jensen-huang-house-integrated-system-ownership",
+      "title": "黄仁勋：向美国国会说明设备所有权方案",
+      "brief": "黄仁勋提出部分境外交付改用整机，并由英伟达保留所有权。关注范围及实施时间。",
+      "summary": "美东时间 12 月 10 日，黄仁勋提交给美国众议院情报委员会的书面开场陈述提出，英伟达未来将在部分交易中供应整套计算系统，并在设备的使用期内保留所有权。按照陈述，英伟达希望借此掌握系统部署位置与使用方，减少设备流向未经授权的最终用户。Axios 报道称，这项主张比他此前接受国会问询时的陈述更具体。重点看哪些产品、客户和地区适用，以及合同和交付何时开始改变。",
+      "category": "AI 产业",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "原陈述直接说明从交付设备到保留资产所有权的拟议变化，值得观察执行范围。"
+      },
+      "sources": [
+        {
+          "name": "黄仁勋书面陈述（Courthouse News 公开件）",
+          "url": "https://www.courthousenews.com/wp-content/uploads/2026/12/jensen-huang-house-intel-cmte-opening-statement.pdf",
+          "originalTitle": "Statement of Jensen Huang"
+        },
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/10/nvidia-jensen-huang-congress-chip-diversion",
+          "originalTitle": "Nvidia CEO Jensen Huang unveils new chip security measures in Congress"
+        }
+      ]
+    },
+    {
+      "id": "amodei-cbs-frontier-development-oversight",
+      "title": "阿莫迪：在 CBS 访谈中谈研发节奏",
+      "brief": "阿莫迪在访谈中解释为何谨慎推进自动化 AI 研发，可追踪公开承诺如何落实。",
+      "summary": "美东时间 12 月 13 日，Anthropic 首席执行官达里奥·阿莫迪在 CBS《60 分钟》访谈中谈到先进模型用于加速自身后续研发的风险。他把公司内部研发与面向用户的发布分开讨论，并支持政府对开发速度设限。关于模型能在多大程度上缩短研发时间，阿莫迪描述的是公司内部观察。对外部读者，后续可以观察独立验证、公开发布条件和实际发布时间。",
+      "category": "AI 产业",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "采访是本人当周公开表态，可解释公司既有风险判断与实际研发节奏的关系。"
+      },
+      "sources": [
+        {
+          "name": "CBS《60 分钟》采访实录",
+          "url": "https://www.cbsnews.com/news/anthropic-ceo-dario-amodei-on-promises-and-perils-of-ai-60-minutes-transcript/",
+          "originalTitle": "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI",
+          "publishedAt": "2026-12-13T19:00:00-05:00"
+        }
+      ]
+    }
+  ]
+}

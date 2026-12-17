@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T20:54:19+08:00",
+  "coverage": {
+    "start": "2026-12-14T23:59:59+08:00",
+    "end": "2026-12-17T20:54:19+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "boe-december-bank-rate-hold",
+      "title": "英格兰银行以5比4维持利率在4%",
+      "brief": "英格兰银行维持政策利率4%，少数四票主张升至4.25%。英国11月CPI同比涨3.6%。",
+      "summary": "本刊仅供学习，不构成投资建议；投资有风险。本期主线：英格兰银行以一票之差维持利率，美国科技股反弹，三只美股ETF仍低于上期基准。北京时间12月17日20:00，英格兰银行公布货币政策委员会（MPC）结果。五人支持维持4%，四人主张加息25个基点至4.25%。英国11月消费者价格指数（CPI）同比上涨3.6%。英央行称，全球能源价格较上次会议时回落，但仍高于冲突前水平，并预计通胀可能在2027年年中升至约4%。投票结果决定当前利率，通胀路径和下一次行动仍是判断。",
+      "category": "金融要闻",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "用央行投票原文与统计局数据交代政策分歧和通胀背景。"
+      },
+      "sources": [
+        {
+          "name": "英格兰银行",
+          "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+          "originalTitle": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+          "publishedAt": "2026-12-17T12:00:00+00:00"
+        },
+        {
+          "name": "英国国家统计局",
+          "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+          "originalTitle": "Consumer price inflation, UK: November 2026",
+          "publishedAt": "2026-12-16T07:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "id": "us-etf-dec-16-close",
+      "title": "美股三只ETF收涨，较上期仍跌",
+      "brief": "美东12月16日，SPY涨1.10%、QQQ涨1.98%、VTI涨1.05%，均低于上期采用的收盘价。",
+      "summary": "美东12月16日16:00（北京时间12月17日05:00）收盘，交易型开放式指数基金（ETF）SPY报696.15美元，日涨1.10%。QQQ报638.94美元，涨1.98%。VTI报343.82美元，涨1.05%。与上期采用的美东12月11日收盘相比，分别累计下跌1.30%、0.25%和1.31%，按收盘价计算，未计分红再投资。美联社收盘报道指出，美光、英伟达等与人工智能相关的科技股领涨。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "同时给出单日收盘和同口径区间变化，防止把反弹读成已收复跌幅。"
+      },
+      "sources": [
+        {
+          "name": "Stock Analysis · SPY",
+          "url": "https://stockanalysis.com/etf/spy/history/",
+          "originalTitle": "SPY Historical Stock Price Data"
+        },
+        {
+          "name": "Stock Analysis · QQQ",
+          "url": "https://stockanalysis.com/etf/qqq/history/",
+          "originalTitle": "QQQ Historical Stock Price Data"
+        },
+        {
+          "name": "Stock Analysis · VTI",
+          "url": "https://stockanalysis.com/etf/vti/history/",
+          "originalTitle": "VTI Historical Stock Price Data"
+        },
+        {
+          "name": "美联社",
+          "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-06c2cab741b294aee574c10ebe5e6073",
+          "originalTitle": "How major US stock indexes fared Wednesday 12/16/2026",
+          "publishedAt": "2026-12-16T21:20:30+00:00"
+        }
+      ]
+    },
+    {
+      "id": "boe-systemic-sterling-stablecoin-final",
+      "title": "英国明确系统性英镑稳定币储备规则",
+      "brief": "英央行要求相关发行人原则上至少30%储备存放央行，每种稳定币初期有400亿英镑发行上限。",
+      "summary": "英格兰银行12月15日发布系统性英镑稳定币最终政策和操作准则。常态下，发行人至少把30%的支持资产存入英央行的无息存款，最多70%可持有剩余期限不超过六个月的英国政府债券。每种系统性稳定币初期的发行上限为400亿英镑，按在外发行余额计。遇到大额意外赎回，储备可在规定条件下暂时偏离。英央行与英国金融行为监管局计划在2027年进一步说明两套规则如何衔接。",
+      "category": "数字货币与区块链",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "监管原文给出储备流动性约束、发行上限及下一步衔接安排。"
+      },
+      "sources": [
+        {
+          "name": "英格兰银行",
+          "url": "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+          "originalTitle": "Final sterling-denominated systemic stablecoins policy statement and Code of Practice"
+        }
+      ]
+    },
+    {
+      "id": "cn-hk-dec-17-closes",
+      "title": "上证与恒指收跌，深成指微涨",
+      "brief": "12月17日，上证跌0.17%，深成指涨0.07%，恒指跌0.38%。较上期基准，恒指下跌2.06%。",
+      "summary": "北京时间12月17日收盘，上证指数报3616.04点，日跌0.17%。深证成指报10813.23点，涨0.07%。恒生指数报21872.67点，跌0.38%。以上一期采用的北京时间12月14日收盘为基准，三项指数分别变动−0.46%、+0.60%和−2.06%。新华财经收盘报道指出，当天沪深主要指数冲高回落，消费电子板块延续前一日的强势，深成指最终小幅收高。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "按同一指数对照上一期所用收盘，区分日涨跌和区间表现。"
+      },
+      "sources": [
+        {
+          "name": "新华财经",
+          "url": "https://m.cnfin.com/yw-lb/zixun/20261217/4510397_1.html",
+          "originalTitle": "收评：指数冲高回落沪指跌0.17% 消费电子板块领涨"
+        },
+        {
+          "name": "东方财富·天天基金",
+          "url": "https://fund.eastmoney.com/a/202612173957932024.html",
+          "originalTitle": "12月17日港股收盘：恒指跌0.38% 恒生科技指数跌0.08%",
+          "publishedAt": "2026-12-17T16:10:00+08:00"
+        },
+        {
+          "name": "本站·金融与加密简报（上期基准）",
+          "url": "https://rich-richer.github.io/p/finance-crypto/?date=2026-12-14#cn-hk-dec-14-closes",
+          "originalTitle": "沪深港同日收涨，恒指略低于上期"
+        }
+      ]
+    },
+    {
+      "id": "btc-eth-dec-17-fixed-snapshot",
+      "title": "比特币与以太币同刻样本均低于上期",
+      "brief": "北京时间12月17日08:00，比特币约4.40万美元，以太币约1359美元，较上期同刻均跌约7.5%。",
+      "summary": "北京时间12月17日08:00，CoinGecko历史快照显示，比特币（BTC）美元汇总价为43,997.73，以太币（ETH）为1,359.26。以上期采用的12月14日08:00价格47,577.08美元和1,469.09美元为基准，分别下跌7.52%和7.48%。两端均使用协调世界时（UTC）00:00的同一供应商数据。数字资产全天交易，单一交易平台的成交价和之后的盘中价格可能与这组样本不同。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "沿用上期同一供应商、同一钟点的快照计算变化。"
+      },
+      "sources": [
+        {
+          "name": "CoinGecko · 比特币12月17日样本",
+          "url": "https://api.coingecko.com/api/v3/coins/bitcoin/history?date=17-12-2026&localization=false",
+          "originalTitle": "Coin Historical Data by ID — Bitcoin"
+        },
+        {
+          "name": "CoinGecko · 以太币12月17日样本",
+          "url": "https://api.coingecko.com/api/v3/coins/ethereum/history?date=17-12-2026&localization=false",
+          "originalTitle": "Coin Historical Data by ID — Ethereum"
+        },
+        {
+          "name": "CoinGecko · 比特币12月14日样本",
+          "url": "https://api.coingecko.com/api/v3/coins/bitcoin/history?date=14-12-2026&localization=false",
+          "originalTitle": "Coin Historical Data by ID — Bitcoin"
+        },
+        {
+          "name": "CoinGecko · 以太币12月14日样本",
+          "url": "https://api.coingecko.com/api/v3/coins/ethereum/history?date=14-12-2026&localization=false",
+          "originalTitle": "Coin Historical Data by ID — Ethereum"
+        }
+      ]
+    },
+    {
+      "id": "sec-wisdomtree-tokenized-etf",
+      "title": "美证监会工作人员发函回应通证化ETF",
+      "brief": "美国证监会工作人员就一只基金的通证化份额方案表示不建议执法，结论受申请所述条件约束。",
+      "summary": "美国证券交易委员会（SEC）投资管理部工作人员于当地时间12月15日向 WisdomTree 发出不建议执法函（no-action letter）。按来函描述，基金拟让传统份额和以数字通证记录及转移的份额同属一个份额类别。工作人员依据申请材料，对按所述方案运作的基金和相关主体，在函列条款下不建议采取执法行动。该立场限于所述事实、主体和规则。是否有其他产品可采用相同做法，要看各自的结构和适用规则。",
+      "category": "数字货币与区块链",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "通过监管来函及发行方回应解释个案工作人员立场的边界。"
+      },
+      "sources": [
+        {
+          "name": "美国SEC投资管理部",
+          "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/wt-tok-etf-response-121526",
+          "originalTitle": "WisdomTree Digital Management, Inc. – Tokenized Exchange-Traded Funds"
+        },
+        {
+          "name": "WisdomTree",
+          "url": "https://ir.wisdomtree.com/news-events/press-releases/detail/822/wisdomtree-receives-first-of-its-kind-sec-staff-no-action",
+          "originalTitle": "WisdomTree Receives First-of-Its-Kind SEC Staff No-Action Letter, Paving the Way for Tokenized ETF Shares"
+        }
+      ]
+    },
+    {
+      "id": "us-november-retail-sales",
+      "title": "美国11月零售与餐饮销售额环比持平",
+      "brief": "美国11月零售和餐饮销售初值约7487亿美元，环比大致持平，同比上涨6.2%，未扣除价格变化。",
+      "summary": "北京时间12月16日21:30，美国人口普查局发布11月零售与餐饮销售初值，经季节和日历因素调整后约为7487亿美元，环比大致持平，同比上涨6.2%。报告给出的环比误差幅度为±0.4个百分点，估计区间包含零。上月环比估值从增加0.2%修订为增加0.3%。这些数衡量销售金额，仍含价格变化。判断商品买得更多还是售价改变，需要继续查看对应的价格和实物量数据。",
+      "category": "金融要闻",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "核对金额、调整口径、抽样误差和上一月修订，说明初值边界。"
+      },
+      "sources": [
+        {
+          "name": "美国人口普查局",
+          "url": "https://www.census.gov/retail/sales.html?release=CB26-203",
+          "originalTitle": "Advance Monthly Sales for Retail and Food Services",
+          "publishedAt": "2026-12-16T08:30:00-05:00"
+        },
+        {
+          "name": "美国人口普查局 · CB26-203 原表",
+          "url": "https://www.census.gov/retail/marts/www/marts_current.pdf?release=20261216#page=1",
+          "originalTitle": "Advance Monthly Sales for Retail and Food Services, November 2026",
+          "publishedAt": "2026-12-16T08:30:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "lesson-emergency-fund-and-cash-flow",
+      "title": "一词一课：应急金与现金流",
+      "brief": "月度结余之外，再看钱什么时候进出。应急金储备要覆盖发薪前可能出现的临时缺口。",
+      "summary": "应急金（emergency fund）是为意外开支或收入中断单设的现金储备，像家里的备用电源。现金流（cash flow）记录收入和支出分别何时发生。本期美国零售额是一个月加总，家庭记账还要留意月中余额。常见误区是用月末结余估算任意一天可动用的钱。小练习：租金10日扣，工资25日发，月末通常仍有结余。要判断10日能否付租，先看哪一项？A. 上月总收入。B. 10日前可用余额和到期支出。C. 本月预计结余。答案B，付款能力取决于钱能否在到期前到账。",
+      "category": "一词一课",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "按轮换回到第一课，用具体收支日期解释流动性。"
+      },
+      "sources": [
+        {
+          "name": "美国消费者金融保护局",
+          "url": "https://www.consumerfinance.gov/an-essential-guide-to-building-an-emergency-fund/",
+          "originalTitle": "An essential guide to building an emergency fund"
+        }
+      ]
+    },
+    {
+      "id": "how-to-read-us-november-ppi",
+      "title": "新闻怎么读：PPI环比降意味着什么",
+      "brief": "美国11月最终需求PPI环比跌0.1%、同比涨5.7%。看见两个方向时，先问各自用什么基数。",
+      "summary": "美国劳工统计局12月15日公布，11月最终需求生产者价格指数（PPI）经季节调整后环比下降0.1%，未经季节调整的同比指数上涨5.7%。这些是统计结果。把月度跌幅直接解读为零售物价即将普降，是需要另找证据的推断。读标题先问三件事。第一，比较的是上月还是去年同期？第二，数据有无季节调整？第三，指标观察的是生产者收到的价格，还是家庭支付的价格？结论：先比较相同口径，再观察价格变化如何传到零售端。",
+      "category": "新闻怎么读",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用真实统计发布练习区分环比、同比、季调和观察对象。"
+      },
+      "sources": [
+        {
+          "name": "美国劳工统计局",
+          "url": "https://www.bls.gov/news.release/archives/ppi_12152026.htm",
+          "originalTitle": "Producer Price Index News Release",
+          "publishedAt": "2026-12-15T08:30:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "calendar-ecb-boj-december-meetings",
+      "title": "财经日历：欧日央行公布议息决定",
+      "brief": "北京时间12月17日21:15欧洲央行按日程公布利率决定。日本央行12月18日结束政策会议。",
+      "summary": "按欧洲央行日程，北京时间12月17日21:15公布货币政策决定，21:45举行记者会。日本央行安排在当地时间12月17日至18日举行货币政策会议，日程表未列具体决定发布时间。读政策消息时，可以分开核对正式决定、官员对经济形势的说明和市场对未来利率的预测。两家央行的结果按各自正式发布时间确认。",
+      "category": "财经日历",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "按机构日程换算北京时间，仅列截稿时尚待发布的议息决定。"
+      },
+      "sources": [
+        {
+          "name": "欧洲中央银行",
+          "url": "https://www.ecb.europa.eu/press/calendars/weekly/html/index.uk.html",
+          "originalTitle": "Weekly schedule"
+        },
+        {
+          "name": "日本银行",
+          "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/m_ref/mref250731a.pdf",
+          "originalTitle": "Scheduled Dates of Monetary Policy Meetings in 2026"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17T20:56:35+08:00",
+  "coverage": {
+    "start": "2026-12-14T23:59:59+08:00",
+    "end": "2026-12-17T20:56:35+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "apple-intelligence-mainland-china",
+      "title": "Apple 智能在中国大陆推出首批功能",
+      "brief": "苹果随 27.3 系统更新开放首批功能，兼容设备可在系统工具中选择千问。",
+      "summary": "苹果 12 月 15 日面向中国大陆推出首批 Apple 智能功能，兼容设备可以直接使用写作和实时翻译工具。部分 Siri、写作工具和视觉智能请求可选择交由阿里巴巴千问处理，下一代 Siri 尚未开放；请先核对机型，再将 Siri 和设备语言设为同一种受支持语言。\nEN: Apple Intelligence reached mainland China, with optional Qwen support in select features. The next-generation Siri is not part of this rollout.",
+      "category": "AI科技",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "核心 AI 功能进入大陆设备，与海外版本的上线范围和调用模型不同。"
+      },
+      "sources": [
+        {
+          "name": "Apple 中国新闻中心",
+          "url": "https://www.apple.com.cn/newsroom/2026/12/apple-intelligence-features-are-available-to-users-in-china/",
+          "originalTitle": "Apple 智能现已面向中国用户推出"
+        },
+        {
+          "name": "Apple 中国支持",
+          "url": "https://support.apple.com/zh-cn/127035",
+          "originalTitle": "如何在中国获取 Apple 智能"
+        }
+      ]
+    },
+    {
+      "id": "google-lyria-4-music-coproduction",
+      "title": "谷歌 Lyria 4 支持分段编辑音乐",
+      "brief": "Lyria 4 可接续自有录音、重做副歌或替换单轨，便于保留其余片段。",
+      "summary": "谷歌 12 月 15 日公布音乐模型 Lyria 4，支持以自有录音为起点，按时间标记编辑段落或替换音轨，曲目长度上限为五分钟。想试分段修改可先看 Flow Music 的开放范围，Gemini 应用首批仅向符合条件的 Ultra 用户提供预览，编辑功能随后开放。\nEN: Lyria 4 can build on audio recordings and revise individual sections or stems. Editing arrives first in supported surfaces such as Flow Music.",
+      "category": "AI科技",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "创作者可迭代已经生成的音乐，省去反复重做整段的工序。"
+      },
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+          "originalTitle": "Lyria 4: Evolving music generation into co-production"
+        },
+        {
+          "name": "Google DeepMind 模型卡",
+          "url": "https://deepmind.google/models/model-cards/lyria-4/",
+          "originalTitle": "Lyria 4"
+        }
+      ]
+    },
+    {
+      "id": "multistate-high-risk-ai-safety-lawsuit",
+      "title": "美国多州起诉多家前沿 AI 企业",
+      "brief": "多位州总检察长寻求独立安全评估和临时禁令，申请范围聚焦高风险 AI。",
+      "summary": "美国当地时间 12 月 16 日，新墨西哥州等州的总检察长在罗得岛联邦地区法院起诉多家 AI 企业并申请临时禁令，要求特定被告在独立评估确认安全之前暂停训练和发布新的高风险系统。此举把内部安全评估能否由第三方核验带入诉讼，禁令仍是原告的请求。\nEN: State attorneys general sued major AI companies and sought preliminary relief that would require independent safety assessments for high-risk AI.",
+      "category": "市场商业",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "区分美国多州提出的具体司法请求和企业倡议，帮助读者判断诉讼当前阶段。"
+      },
+      "sources": [
+        {
+          "name": "新墨西哥州司法部",
+          "url": "https://nmdoj.gov/press-release/attorney-general-raul-torrez-leads-bipartisan-lawsuit-against-major-ai-companies-seeking-independent-safety-oversight-and-safer-development-practices/",
+          "originalTitle": "Attorney General Raúl Torrez Leads Bipartisan Lawsuit Against Major AI Companies, Seeking Independent Safety Oversight and Safer Development Practices"
+        }
+      ]
+    },
+    {
+      "id": "gemini-consumer-agent-rollout",
+      "title": "Gemini 智能体向四国用户推送",
+      "brief": "谷歌向四国符合资格的用户免费推送 Gemini 智能体，可在同一会话处理多步任务。",
+      "summary": "谷歌澳大利亚团队 12 月 15 日确认，Gemini 新智能体已在澳大利亚、美国、加拿大和韩国向符合资格的用户免费推送，可在一个持续对话中处理计划和后台任务。符合资格的用户可在 Gemini 找到 Agent 标签，购买或对外联系前可先核对任务确认提示。\nEN: Google began rolling out its Gemini agent to eligible users in Australia, the United States, Canada and South Korea.",
+      "category": "AI科技",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "明确消费版智能体的初始地域和入口，便于区分发布公告与用户实际获得权限的时间。"
+      },
+      "sources": [
+        {
+          "name": "Google 澳大利亚",
+          "url": "https://blog.google/intl/en-au/products/explore-get-answers/the-new-gemini-agent-australia/",
+          "originalTitle": "The new Gemini agent is now rolling out in Australia"
+        },
+        {
+          "name": "Google 产品博客",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "originalTitle": "Meet the new Gemini agent, built to stay steps ahead"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-embedded-evaluators-policy",
+      "title": "Anthropic 提议引入驻场评估员",
+      "brief": "Anthropic 公布七项原则，主张独立评估员能够检查前沿模型及研发安全措施。",
+      "summary": "【证据等级：不适用】Anthropic 12 月 15 日公布立法建议，列出七项原则，主张独立、可驻场的评估员检查前沿模型风险及开发者的缓解措施，并在有强证据表明存在灾难性风险时由政府获授权介入。这是公司提出的政策方案，修复状态不适用。\nEN: Anthropic proposed seven principles for independent evaluators embedded at frontier AI developers and for public oversight.",
+      "category": "AI安全观察",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "观察独立评估如何获得信息和问责权，区别企业政策提案与实施中的安全义务。"
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+          "originalTitle": "Policy principles for embedding independent evaluators in frontier AI companies"
+        }
+      ]
+    },
+    {
+      "id": "sysco-jetro-restaurant-depot-close",
+      "title": "Sysco 完成收购 Restaurant Depot",
+      "brief": "Sysco 完成交割，餐饮配送和面向小餐馆的仓储批发将并入同一集团。",
+      "summary": "美国当地时间 12 月 16 日，餐饮配送商 Sysco 宣布完成对 Jetro Restaurant Depot 的收购，交易已取得所需的监管许可。Jetro 的仓储批发允许餐厅经营者自行采购并提货，交易将这一渠道与 Sysco 的配送业务纳入同一集团。\nEN: Sysco closed its acquisition of Jetro Restaurant Depot, bringing restaurant delivery and cash-and-carry wholesale into one group.",
+      "category": "市场商业",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "关系到餐饮经营者在配送与门店自提两种进货方式之间能获得哪些服务。"
+      },
+      "sources": [
+        {
+          "name": "Sysco 投资者关系",
+          "url": "https://investors.sysco.com/annual-reports-and-sec-filings/news-releases/2026/12-16-2026-133129374",
+          "originalTitle": "Sysco Completes Acquisition of Jetro Restaurant Depot"
+        }
+      ]
+    },
+    {
+      "id": "trimble-transport-logistics-divestiture",
+      "title": "Trimble 拟出售交通物流业务",
+      "brief": "Trimble 已签署两项业务出售协议，合计对价约 22 亿美元现金。",
+      "summary": "美国当地时间 12 月 15 日，Trimble 宣布达成两项最终协议，拟将交通与物流业务整体出售，合计对价为 22 亿美元现金并受交割调整约束。公司计划把经营重心放在建筑技术，公告时这两笔交易尚处于待交割阶段。\nEN: Trimble agreed to sell its Transportation and Logistics segment in two deals worth a combined $2.2 billion in cash, subject to adjustments.",
+      "category": "市场商业",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "说明软件业务组合变化和拟议金额，避免把签约写成完成交易。"
+      },
+      "sources": [
+        {
+          "name": "Trimble 新闻中心",
+          "url": "https://news.trimble.com/2026-12-15-Trimble-Accelerates-Growth-as-a-Global-Construction-Technology-Leader-with-2-2-Billion-Sale-of-Transportation-Logistics-Segment",
+          "originalTitle": "Trimble Accelerates Growth as a Global Construction Technology Leader with $2.2 Billion Sale of Transportation & Logistics Segment"
+        }
+      ]
+    },
+    {
+      "id": "youtube-looping-video-channel-banners",
+      "title": "YouTube 推出频道视频横幅",
+      "brief": "创作者可把横屏视频片段放在频道页顶部，在网页和手机静音循环播放。",
+      "summary": "YouTube 通过官方创作者频道介绍视频横幅。Tubefilter 12 月 16 日北京时间报道称，创作者可从至少六秒的公开或不公开列出（unlisted）横屏视频截取片段，作为电脑和手机频道页上的静音循环横幅；电视端仍显示静态横幅。\nEN: YouTube is adding looping, muted video banners for creator channel pages on desktop and mobile, while TVs retain static banners.",
+      "category": "创作者平台",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "为创作者带来新的频道展示位，有必要分别交代素材条件和播放端。"
+      },
+      "sources": [
+        {
+          "name": "YouTube Insider",
+          "url": "https://www.youtube.com/shorts/jnHL94e74PI",
+          "originalTitle": "New! Video channel banners on YouTube"
+        },
+        {
+          "name": "Tubefilter",
+          "url": "https://www.tubefilter.com/2026/12/15/youtube-dynamic-video-channel-banners/",
+          "originalTitle": "YouTube adds video channel banners to help creators put their “best moments” front and center",
+          "publishedAt": "2026-12-16T00:26:58+00:00"
+        }
+      ]
+    },
+    {
+      "id": "earth-ocean-glint-apex",
+      "title": "从远处看地球，海面反光能入光谱",
+      "brief": "APEX 观测为在远处识别行星表面液体提供了一个地球参照。",
+      "summary": "《自然》12 月 16 日发表研究，团队利用 NASA 的 APEX 飞船在 2025 年取得的遥远地球观测，发现近红外波段反射信号的一部分可由海面反光解释，同期影像也支持这一解读。它为将来辨认系外行星的表面液体提供了可用地球校验的信号。\nEN: NASA’s APEX spacecraft recorded an ocean-glint signal from distant Earth, providing a reference for interpreting exoplanet spectra.",
+      "category": "科学",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "为寻找系外行星表面液体提供地球观测基准，保留对信号归因的限定。"
+      },
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/s41586-026-11395-6",
+          "originalTitle": "Spectral observations of Earth as a habitable exoplanet analogue"
+        },
+        {
+          "name": "Nature Portfolio",
+          "url": "https://www.natureasia.com/en/info/press-releases/detail/9502",
+          "originalTitle": "Astronomy: A pale blue dot with a glint (Nature)"
+        }
+      ]
+    },
+    {
+      "id": "ancient-basalt-deep-ocean-oxygenation",
+      "title": "古老玄武岩留下深海增氧线索",
+      "brief": "中科院海洋所团队用海底玄武岩推断，深海约六亿年前开始增氧。",
+      "summary": "中科院 12 月 15 日披露，海洋研究所牵头团队分析横跨约二十亿年的海底玄武岩地球化学记录，推断全球深海约在六亿年前开始增氧。结果来自古海水与岩石作用留下的间接证据，研究将这次变化与同期的大气增氧联系起来。\nEN: A study led by the Chinese Academy of Sciences used ancient seafloor basalts to infer that deep-ocean oxygenation began about 600 million years ago.",
+      "category": "科学",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "报道中国团队的古海洋研究，给出年代、证据类型及推断范围。"
+      },
+      "sources": [
+        {
+          "name": "中国科学院",
+          "url": "https://english.cas.ac.cn/newsroom/research-news/202612/t20261215_1240911.shtml",
+          "originalTitle": "Study Finds Deep Ocean Began Oxygenating 600 Million Years Ago"
+        }
+      ]
+    },
+    {
+      "id": "fossil-fish-pituitary-evolution",
+      "title": "古鱼头骨揭示垂体前叶的成对起源",
+      "brief": "化石与现生软骨鱼的比较表明，早期有颌脊椎动物的垂体前叶成对分布。",
+      "summary": "《自然》12 月 16 日发表研究，团队对比早期有颌鱼类化石和现生银鲛的头骨结构，发现成对分布在口腔顶部的垂体前叶更可能是祖先状态。论文提出，演化中若干不同支系各自形成了位于颅内的中线融合结构。\nEN: Fossil and living fish anatomy suggests that early jawed vertebrates had paired pituitary lobes on the roof of the mouth.",
+      "category": "科学",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "比较化石与现生动物，修正对一个重要内分泌器官的演化认识。"
+      },
+      "sources": [
+        {
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/s41586-026-11390-x",
+          "originalTitle": "A paired superficial adenohypophysis is ancestral for jawed vertebrates"
+        },
+        {
+          "name": "捷克科学院",
+          "url": "https://cms11-avcr.avcr.cz/en/media/press-releases/The-Pituitary-Gland-An-Evolutionary-Origin-in-the-Mouth/",
+          "originalTitle": "The Pituitary Gland: An Evolutionary Origin in the Mouth"
+        }
+      ]
+    }
+  ]
+}
