@@ -1,0 +1,274 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T12:21:30+08:00",
+  "coverage": {
+    "start": "2026-12-12T12:21:30+08:00",
+    "end": "2026-12-19T12:21:30+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "report-cold-chain-evidence-summary",
+      "title": "执行摘要：食品货主会为冷链异常取证付费吗？",
+      "brief": "优先从更换承运商后容易产生货损争议的城际线路验证，先卖可核验的异常报告。",
+      "summary": "本期问题：国内食品货主会为跨承运商的冷链异常记录付费吗？分析：先做一条货值高、交接多的城际线路，验证记录能否缩短收货复核和争议处理。百胜中国披露把物联网在途监控延伸到原料供应商负责的进向物流，Sensitech也于9月1日推出可跟随货物跨运输方式的监测产品。置信度中。两者说明交接过程已有实际监测需求，独立报告能否获得额外预算仍要看真实付费。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "把冷链数字化收窄为单线路、跨承运商、可单独验收的服务。"
+      },
+      "sources": [
+        {
+          "name": "百胜中国",
+          "url": "https://www.yumchina.com/sustainability/Food/Safety",
+          "originalTitle": "食品安全与质量"
+        },
+        {
+          "name": "Carrier · Sensitech",
+          "url": "https://www.carrier.com/us/en/news/cold-chain-refrigeration/2026/sensitech-launches-temptale-geo-apx-global/",
+          "originalTitle": "Sensitech Launches TempTale GEO APX Global for Real-Time Visibility of Perishable Food Shipments Across Ocean, Road and Rail"
+        }
+      ]
+    },
+    {
+      "id": "clickhouse-december-series-e",
+      "title": "ClickHouse 获5亿美元E轮融资",
+      "brief": "实时分析平台 ClickHouse 获5亿美元融资。启示：先用一项高频查询验证云服务账单。",
+      "summary": "美国 ClickHouse 为企业提供实时分析数据库，主要用于日志、产品分析及人工智能（AI）应用查询。托管云按计算、存储等用量计价，备份和部分数据传输另计。12月14日，公司宣布完成5亿美元E轮，披露融资估值250亿美元，并自报服务客户超过5000家。⚠️ 待核实：未找到经审计或权威披露的营收数据。分析：国内机会可从日志或订单实时聚合迁移切入，用现有查询同口径比较性能和总成本。客户授权、数据部署边界及不同云环境的维护能力决定能否交付。",
+      "category": "机会新闻",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "可直接对照融资额、估值、客户数及按用量计费的收费机制。"
+      },
+      "sources": [
+        {
+          "name": "ClickHouse",
+          "url": "https://clickhouse.com/blog/clickhouse-raises-500-million-series-e",
+          "originalTitle": "ClickHouse raises $500 million Series E led by Goldman Sachs to unify the enterprise data stack for the agentic AI era"
+        },
+        {
+          "name": "ClickHouse Cloud",
+          "url": "https://clickhouse.com/pricing",
+          "originalTitle": "Pricing"
+        }
+      ]
+    },
+    {
+      "id": "halter-december-series-f",
+      "title": "Halter 获3.85亿澳元F轮融资",
+      "brief": "牧场管理公司 Halter 获3.85亿澳元融资。启示：按头月费应与每头牛节省的作业时间一起测。",
+      "summary": "新西兰创立的 Halter 为奶牛场和肉牛牧场提供太阳能项圈、定位和远程放牧管理。其奶牛场产品按每头牛每月收费，可选不同功能包。12月16日，公司澳大利亚公告披露F轮融资3.85亿澳元、投后估值80亿澳元。公司自报全球累计售出逾250万只项圈，过去一季度生产逾100万只，产量与销量是不同口径。⚠️ 待核实：未找到经审计或权威披露的营收数据。分析：国内适合先验证项圈监测能否节省人工巡查，落地还需评估牧场通信、耐用性、动物福利和本地售后。",
+      "category": "机会新闻",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "披露累计销量和按头收费规则，有条件判断复制该服务所需的线下成本。"
+      },
+      "sources": [
+        {
+          "name": "Halter 澳大利亚",
+          "url": "https://www.halterhq.com/en-au/news/halter-raises-series-f",
+          "originalTitle": "Halter at $8B, raises AU$385M Series F to build more of what farmers ask for"
+        },
+        {
+          "name": "Halter",
+          "url": "https://www.halterhq.com/dairy",
+          "originalTitle": "Dairy Farm Automation & Herd Management"
+        }
+      ]
+    },
+    {
+      "id": "crux-december-series-c",
+      "title": "Crux 获1亿美元C轮融资",
+      "brief": "清洁能源项目融资平台 Crux 获1亿美元融资。启示：国内可验证项目资料标准化的服务需求。",
+      "summary": "美国 Crux 为清洁能源项目开发商和资金方提供融资对接和交易工作流，业务涵盖税收抵免相关交易、股权和债务。平台条款载明部分交易可以计收费用，公开资料没有统一费率。12月17日，公司宣布获1亿美元C轮，领投方为G2 Venture Partners与加州教师退休基金。公司自报自2023年以来参与逾220笔交易，支持项目规模逾14吉瓦，这是服务量口径。⚠️ 待核实：未找到经审计或权威披露的营收数据。分析：国内更适合验证项目资料核对和交割进度软件，资金对接业务须按当地规则判断适用资质。",
+      "category": "机会新闻",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "把公司融资和平台服务规模分开，比较可迁移的软件功能与制度依赖。"
+      },
+      "sources": [
+        {
+          "name": "Crux",
+          "url": "https://www.crux.com/blog/why-were-building-a-new-kind-of-capital-platform",
+          "originalTitle": "Why we’re building a new kind of capital platform"
+        },
+        {
+          "name": "Crux",
+          "url": "https://www.crux.com/terms-of-service",
+          "originalTitle": "Terms of Service"
+        },
+        {
+          "name": "美国国税局",
+          "url": "https://www.irs.gov/credits-deductions/elective-pay-and-transferability",
+          "originalTitle": "Elective pay and transferability"
+        }
+      ]
+    },
+    {
+      "id": "report-cold-chain-evidence-demand",
+      "title": "需求与市场：先找货损争议集中的线路",
+      "brief": "前三季度食品冷链需求约3.2亿吨。看单线的争议频率、单票损失和质检复核人时。",
+      "summary": "央视新闻12月18日转述中物联冷链专业委员会测算，2026年前三季度全国食品冷链物流需求3.2亿吨，同比增长4.7%，冷链服务企业总收入4413.2亿元，同比增长3.9%。两项是物流行业口径。分析：试点优先看重复发运、承运商常切换、收货方要求核对温度记录的线路。访谈时核对近两个月退货、争议和复核工单，区分货损金额与已经由合同覆盖的损失。可争取预算的价值，是实际缩短的处理时间与有依据的损失变化。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用当周披露的真实需求量交代市场，再把问题收窄到付费方可查看的工单。"
+      },
+      "sources": [
+        {
+          "name": "央视新闻客户端（经北京日报客户端转载）",
+          "url": "https://xinwen.bjd.com.cn/content/s6b24c919e4b039a8e2f4f635.html",
+          "originalTitle": "视频丨今年前三季度总需求3.2亿吨！冷链行业发展规模稳中有进",
+          "publishedAt": "2026-12-18T13:48:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "report-cold-chain-evidence-benchmarks",
+      "title": "对标公司：独立追踪与园区服务",
+      "brief": "Tive 提供随货追踪，玉湖冷链将追溯嵌入园区。比较货主换承运商后是否仍能拿到完整数据。",
+      "summary": "美国 Tive 用传感器和平台服务跨行业货主，2026年9月21日自报客户逾1400家，设备累计发货480万件。中国玉湖冷链则把追溯放进园区经营，7月13日披露广州园区采用箱级标识，能查看温湿度和轨迹，园区日均出货逾1500吨。数字分别是供应商全业务规模与单园区作业量。分析：两种模式可对照独立随货数据和园区打包数据。选供应商时要测试出库、转运和收货交接中谁能访问哪一段记录。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "分别说明横向设备平台与本地园区方案的客户价值和规模口径。"
+      },
+      "sources": [
+        {
+          "name": "Tive",
+          "url": "https://www.tive.com/press-release/tive-caps-record-setting-first-half-of-2026-with-100-million-arr-milestone-20-million-funding-round",
+          "originalTitle": "Tive Caps Record-Setting First Half of 2026 with $100 Million ARR Milestone, $20 Million Funding Round"
+        },
+        {
+          "name": "玉湖冷链",
+          "url": "https://www.yuhucoldchain.com/news/1969.html",
+          "originalTitle": "科技创新 数智赋能 | 玉湖冷链园区“智”变：重构冷链交易平台运营模式"
+        }
+      ]
+    },
+    {
+      "id": "report-cold-chain-evidence-economics",
+      "title": "商业模式与收入成本：按有效运单计费",
+      "brief": "把设备、联网、校验、回收和客服摊入每单成本，用完整可用的记录作为验收单位。",
+      "summary": "Tive 的食品运输追踪器产品页说明，报价按货运场景、线路量和配置确定，设备可单次使用，也可在可回收路径复用。分析：本地试点可把初次接入费与有效运单费拆开，约定同时能关联运单、展示缺测并导出原始读数才算合格交付。成本要计入设备折旧或耗材、校验、通信、回收及异常支持。以实际成本和争议处理节省对比报价，避免用尚未追回的货损金额来计算可分成收入。当地单票费率仍需询价确认。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "以公开可核实的报价因素为参照，明确本地单票成本和付费口径。"
+      },
+      "sources": [
+        {
+          "name": "Tive",
+          "url": "https://www.tive.com/products/real-time-trackers/solo-lite-tracker",
+          "originalTitle": "Tive Solo Lite: Shipment Tracking Solution"
+        }
+      ]
+    },
+    {
+      "id": "report-cold-chain-evidence-competition",
+      "title": "竞争与进入门槛：承运商看板已是对照",
+      "brief": "先用客户已有的车载温控和温度记录器作对照，再检验跨车与跨承运商的证据完整性。",
+      "summary": "G7易流在公开案例中展示了实时温度报警与历史记录回放，这些功能已有车队管理平台能提供。Sensitech于2026年2月的展会公告也展示了跟货监测与运输制冷设备的组合。分析：独立服务的机会集中在换车或交接后仍能对齐一张运单、传感器记录及签收时间。固定车队已有系统时，先测它能否直接导出客户认可的报告。技术与渠道的门槛是接入不同承运商、故障时补全交接记录，以及让货主质量团队认可交付格式。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "把车载记录、随货监测和服务打包放在同一采购问题里比较。"
+      },
+      "sources": [
+        {
+          "name": "G7易流",
+          "url": "https://cyt.g7.com.cn/lot.html",
+          "originalTitle": "G7易流IoT服务"
+        },
+        {
+          "name": "Sensitech",
+          "url": "https://www.sensitech.com/en/resources/news/news-article/2026-02-03-sensitech-fruit-logistica.html",
+          "originalTitle": "Sensitech and Carrier Transicold to Highlight Next-Generation Cold Chain Innovations at Fruit Logistica"
+        }
+      ]
+    },
+    {
+      "id": "report-cold-chain-evidence-china",
+      "title": "中国落地条件：先绑定电子运单和批次",
+      "brief": "接入前确认运单、食品批次及交接记录能对齐，把承运商审核和监控纳入现有合规流程。",
+      "summary": "全国标准信息公共服务平台显示，冷链运输电子运单推荐性国家标准GB/T 47944-2026于2026年7月2日发布，将于2027年2月1日实施。市场监管总局2026年发布的网络食品销售经营者规定要求，入网销售有特殊温湿度要求食品的经营者保证贮存、运输、配送条件，委托时须审核并监督受托方。分析：先找提供运单接口和设备维护的本地伙伴，按电子运单 ID 对齐批次、时间和交接节点，限定位置数据及人员信息的访问范围。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "对照已生效规章与将实施推荐性标准，说明食品货主在试点中的落地约束。"
+      },
+      "sources": [
+        {
+          "name": "全国标准信息公共服务平台",
+          "url": "https://std.samr.gov.cn/gb/search/gbDetailed?id=55B3892F9596336AE06397BE0A0A4BF9",
+          "originalTitle": "冷链运输电子运单技术要求"
+        },
+        {
+          "name": "国家市场监督管理总局",
+          "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/fgs/art/2026/art_9adba18c25a84f24a6334c4c20b61e2f.html",
+          "originalTitle": "网络食品销售经营者落实食品安全主体责任监督管理规定"
+        }
+      ]
+    },
+    {
+      "id": "report-cold-chain-evidence-risks",
+      "title": "主要风险：数据缺口可能改变责任判断",
+      "brief": "异常报告应显示缺测、设备位置和交接时点，合同提前约定谁处理报警、谁复核质量。",
+      "summary": "国务院食安办2026年9月发布的节日期间食品安全通知要求重点关注有温度控制要求的食品，督促平台和食品经营主体落实责任。Tive在6月分析中用自家客户案例说明，首尾读数难以还原途中异常，连续记录更适合争议复核。分析：风险包括传感器位置偏差、断网、漂移、报警无人处理及设备回收成本。样品中要保留原始记录、缺测原因及交接时间。商家和承运商还须约定上传权限与复核角色，食品处置交由现有质检流程判断。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "区分可用的异常记录、食品质量判断和服务方运营风险。"
+      },
+      "sources": [
+        {
+          "name": "国务院食安办",
+          "url": "https://www.samr.gov.cn/zw/zfxxgk/fdzdgknr/spxds/art/2026/art_274c653c49584ef1a8ea36b1eb07169b.html",
+          "originalTitle": "国务院食安办关于做好2026年中秋、国庆期间食品安全工作的通知"
+        },
+        {
+          "name": "Tive",
+          "url": "https://www.tive.com/blog/why-supply-chain-visibility-projects-fail-the-gap-between-tracking-data-and-operational-action",
+          "originalTitle": "Why Supply Chain Visibility Projects Fail: The Gap Between Tracking Data and Operational Action"
+        }
+      ]
+    },
+    {
+      "id": "report-cold-chain-evidence-scenarios",
+      "title": "情景预测：复购由谁付款来验证",
+      "brief": "同类线路的付费续用才有扩张信号；现有承运服务已能给出同等记录时应重新测需求。",
+      "summary": "机构观点：联合资信2026年11月披露的四方科技跟踪评级报告认为，高价值食品会推动更可靠的温控和可追溯设备需求，同时低附加值领域竞争或加剧。分析：乐观情景是多个承运商接受同一记录格式，货主在第二条线路付费。基准情景是只有争议频发的首条线路签约，继续复核一个结算周期。保守情景是已有服务能提供同等记录，或试点中缺测多、复核耗时无改善，触发信号是客户拒绝将服务列入独立预算。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用续用与第二条线路采购替代主观增长预测，设定停手信号。"
+      },
+      "sources": [
+        {
+          "name": "联合资信评估 · 巨潮资讯",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-11-10/1225663064.PDF#page=8",
+          "originalTitle": "四方科技集团股份有限公司2026年跟踪评级报告"
+        }
+      ]
+    },
+    {
+      "id": "report-cold-chain-evidence-actions",
+      "title": "30天可验证行动：用两家承运方做对照",
+      "brief": "同一货主选两家承运方，比较温度记录完整率和争议复核时间，用小额付费检验意愿。",
+      "summary": "Tive于2026年7月公开的供应链可视化采购检查表，把传感器适配、接口和预警交付列为可现场演示的能力。分析：第一周访谈货主质检、调度及两家承运商，记录最近争议怎么查。第二周用历史运单建立基线。第三周经货主同意给同类测试货物增加随货记录，保留原有监控，逐票记录缺测与查证用时。第四周导出两种报告，交给质检人员看能否找到对应批次、时间和交接证据，再询问是否接受独立付费续测。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "设计一个月内可完成的对照试点，兼顾可复核性、成本和付款方。"
+      },
+      "sources": [
+        {
+          "name": "Tive",
+          "url": "https://www.tive.com/blog/supply-chain-visibility-platform-evaluation-checklist",
+          "originalTitle": "Supply Chain Visibility Platform Evaluation Checklist: 20 Questions for Demos and RFP Scoring"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19T12:22:31+08:00",
+  "coverage": {
+    "start": "2026-12-12T12:22:31+08:00",
+    "end": "2026-12-19T12:22:31+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "uk-agent-incident-oversight",
+      "title": "英国拟要求关键服务留存智能体事故数据",
+      "brief": "英国拟要求关键服务运营者保存智能体事故记录，并向供应商或受影响机构告警。",
+      "summary": "本周监测结论：12 月 12—19 日，Zed 披露并修复一项涉及提示词注入的漏洞；越狱研究未见符合刊发标准的可信新披露。【证据等级：不适用】英国 12 月 15 日在下议院表示，拟通过网络安全韧性法案的授权，减少智能体失控对医院和供水等关键服务的影响，要求运营者留存事故数据并通知供应商或受影响机构。意义在于事后复盘能追溯实际操作，以及谁在何时收到告警。议会进度页尚未列出御准日期。修复状态：不适用。",
+      "category": "政策监管",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "将前沿 AI 监督转化为关键服务运营者可准备的事故数据和通报责任。"
+      },
+      "sources": [
+        {
+          "name": "英国下议院 Hansard",
+          "url": "https://hansard.parliament.uk/Commons/2026-12-15/debates/79F71E52-043F-4319-8B3B-6425D9223660/details",
+          "originalTitle": "Artificial Intelligence"
+        },
+        {
+          "name": "英国议会法案进度",
+          "url": "https://bills.parliament.uk/bills/4035/stages",
+          "originalTitle": "Cyber Security and Resilience (Network and Information Systems) Bill Stages"
+        }
+      ]
+    },
+    {
+      "id": "zed-agent-external-prompt-fix",
+      "title": "Zed 修复编码助手外部提示审核缺口",
+      "brief": "Zed 稳定版 1.33.0 加强了对外部导入提示的审核，使用旧版的团队可升级。",
+      "summary": "【已确认漏洞】Zed 于 12 月 16 日发布稳定版 1.33.0，修复编码助手对外部导入提示的审核缺口。旧版对提示内容的展示和审核不够充分，用户可能在未看清完整内容时提交给助手。新版增加了提交长提示前的查看环节。修复状态：已修复。升级后，企业仍可保留对工具调用和敏感操作的单独审批。",
+      "category": "厂商回应与修复",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "可核验的稳定版修复，涉及所有会从外部内容导入助手任务的用户。"
+      },
+      "sources": [
+        {
+          "name": "Zed 稳定版说明",
+          "url": "https://zed.dev/releases/stable/1.33.0",
+          "originalTitle": "Stable Release 1.33.0"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-opus-pretraining-safeguards",
+      "title": "Anthropic 拟限制下代 Opus 协助预训练",
+      "brief": "Anthropic 拟从下一代 Opus 起限制大语言模型预训练研究请求，命中时会明示。",
+      "summary": "【证据等级：不适用】Anthropic 12 月 18 日称，下一代 Opus 将限制涉及大型语言模型预训练的研究请求。公司称，针对公开模型的部分训练调整已经开始，目的是减缓模型协助大模型研发的能力增长。一般编码及面向其他机器学习模型的工作并非此轮限制对象。公司预计可能误拦部分研究，称触发拦截时会明确告知用户。上述适用边界和进度依据厂商公告。修复状态：不适用。",
+      "category": "厂商框架",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "区分已开始的训练层措施与下一代产品拟启用的可见限制。"
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "originalTitle": "Expanding our safeguards on AI research"
+        }
+      ]
+    },
+    {
+      "id": "measuring-human-oversight-of-agent-research",
+      "title": "技术解析：怎样核验人类监督是否到位",
+      "brief": "OpenAI 回查内部智能体决策，建议把关键决定与证据放入可追溯的审查记录。",
+      "summary": "【证据等级：不适用】OpenAI 12 月 18 日发布内部研究，通过让研究员事后辨认智能体替他们做过的实验决定，测量监督效果。受访研究员对其认为最重要的决定，在尝试作答的题目中答对 51%。这一结果只反映该公司的内部样本与事后测量。代理能自主选择实验细节，影响结果的决定有时也不会出现在最终摘要里。开发者可单列关键决策和证据，机构可在高风险决定前抽查记录，使用者可核对原始日志再批准结果。厂商称还需验证目前监督做法的有效性。修复状态：不适用。",
+      "category": "技术解析",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "把人类监督拆成能否发现关键决定、能否解释以及何时需要审批等可验证事项。"
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/human-oversight-of-ai-research/",
+          "originalTitle": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+        },
+        {
+          "name": "OpenAI 研究说明",
+          "url": "https://openai.com/index/preserving-human-understanding/",
+          "originalTitle": "Preserving human understanding in the age of superintelligence"
+        }
+      ]
+    },
+    {
+      "id": "stanford-credible-ai-audit-workshop",
+      "title": "斯坦福报告提出三项 AI 审计改革",
+      "brief": "斯坦福 HAI 建议明确评估与审计分工、稳定经费并试点评估方资质认证。",
+      "summary": "【证据等级：不适用】斯坦福大学以人为本人工智能研究院（HAI）12 月 16 日发布报告，汇总 11 月召集 35 位来自厂商、学界、审计和公共机构等领域专家的研讨。报告提出三项优先工作：明确评估与审计各自的职责及交接，探索多元资金及与评估结果无关的付费方式，依托现有机构试点资质认证。机构观点：扩大可信评估方的供给，有助于减轻委托和付费关系带来的利益冲突。修复状态：不适用。",
+      "category": "研究者与组织",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "补充独立评估如何成立的问题，重点放在行业资质、利益冲突和经费，而非复述单一厂商提案。"
+      },
+      "sources": [
+        {
+          "name": "Stanford HAI",
+          "url": "https://hai.stanford.edu/policy/building-credible-ai-safety-evaluation-and-auditing-workshop-summary-report",
+          "originalTitle": "Building Credible AI Safety Evaluation and Auditing: Workshop Summary Report"
+        }
+      ]
+    },
+    {
+      "id": "google-gemini-titanium-limited-defense",
+      "title": "谷歌限量试点网络防御模型",
+      "brief": "谷歌披露 Gemini Titanium 仅向经过审查的部分合作机构逐步开放。",
+      "summary": "【证据等级：不适用】谷歌于 12 月 16 日公布网络防御模型 Gemini Titanium，并在 18 日的年度回顾中确认正分批向选定合作方开放。根据公开材料，试点面向经筛选的机构防御团队，用于既有的漏洞验证和修补工作。对采购团队而言，这次公告提供的是特定试点的发布范围，实际效果仍需在各自获授权的安全环境内验证。修复状态：不适用。",
+      "category": "防御与缓解",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "记录模型限权试点和经筛选的机构范围，供读者区分安全团队试用与公开商用。"
+      },
+      "sources": [
+        {
+          "name": "Google 年度研究回顾",
+          "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+          "originalTitle": "Google’s 2026 year in review: Research breakthroughs for the agentic era"
+        }
+      ]
+    }
+  ]
+}

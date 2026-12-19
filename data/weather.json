@@ -1,31 +1,31 @@
 {
   "city": "沈阳",
-  "updatedAt": "2026-12-17T20:51:58+08:00",
+  "updatedAt": "2026-12-19T12:18:04+08:00",
   "source": {
     "name": "中国天气网",
     "url": "https://www.weather.com.cn/weather/101070101.shtml"
   },
   "days": [
     {
-      "date": "2026-12-18",
-      "weather": "晴",
-      "high": -3,
-      "low": -17,
-      "wind": "3–4级转小于3级"
-    },
-    {
       "date": "2026-12-19",
       "weather": "晴",
-      "high": -5,
-      "low": -18,
+      "high": -8,
+      "low": -21,
       "wind": "小于3级"
     },
     {
       "date": "2026-12-20",
       "weather": "晴",
-      "high": -1,
-      "low": -19,
+      "high": -2,
+      "low": -18,
       "wind": "3–4级转小于3级"
+    },
+    {
+      "date": "2026-12-21",
+      "weather": "晴",
+      "high": -1,
+      "low": -12,
+      "wind": "小于3级"
     }
   ]
 }
