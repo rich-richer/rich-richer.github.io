@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-23T17:55:37+08:00",
+  "coverage": {
+    "start": "2026-12-17T20:57:33+08:00",
+    "end": "2026-12-21T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "gpt-live-1-2-moving-object-test",
+      "title": "GPT-Live 1.2 看着说，能跟上变化吗",
+      "brief": "OpenAI 为 GPT-Live 1.2 加入实时视频。切入：移动一件道具，看它能否更新正在说的内容。",
+      "summary": "OpenAI 发布支持实时视频的语音模型 GPT-Live 1.2。用移动道具和插话做对照，观众可以直接判断它有没有跟上。北京时间12月22日19:20补发复核，YouTube 上 OpenAI 发布视频为912517次观看，AI Fabio 德语实测为3421次观看，均是单视频快照。B站长视频可以用两张自制标签，在同一问题下比较静止画面、移动一张标签和用户中途纠正三种情况，记录回答是否引用了旧画面。抖音短视频可截取一次位置对调的实测过程，字幕标出你何时移动、模型何时更新，最后交代使用设备、版本及功能是否已开放。",
+      "category": "海外",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "把视频全双工能力改成普通观众可以看懂的实时纠错测试。"
+      },
+      "sources": [
+        {
+          "name": "本站·双语每日新闻（完整报道）",
+          "url": "https://rich-richer.github.io/p/daily-news/?date=2026-12-21#openai-gpt-live-1-2-video"
+        },
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "originalTitle": "Introducing GPT-Live-1.2 with full-duplex video"
+        },
+        {
+          "name": "YouTube · OpenAI",
+          "url": "https://www.youtube.com/watch?v=gTyzGrtjL8Y",
+          "originalTitle": "GPT-Live 1.2 is here",
+          "publishedAt": "2026-12-18T08:24:05-08:00"
+        },
+        {
+          "name": "YouTube · AI Fabio",
+          "url": "https://www.youtube.com/watch?v=gUV8Ogt76Zs",
+          "originalTitle": "GPT-Live-1.2 ist da!",
+          "publishedAt": "2026-12-20T08:25:42-08:00"
+        }
+      ]
+    },
+    {
+      "id": "gemini-helium-small-batch-cost-test",
+      "title": "Gemini Helium 按合格件算，真省吗",
+      "brief": "Google 推出面向高频任务的 Gemini Helium。切入：用一组短任务比较每个合格结果的成本。",
+      "summary": "Google 发布面向高频任务的 Gemini Helium。北京时间12月19日20:07，What Is The Latest 的 X 帖文日榜存档把 Logan Kilpatrick 的发布帖列第1，记录1M次观看。北京时间12月22日19:20补发复核，YouTube 上 TheAIGRID 和まさおAIじっくり解説ch 两条解说各为30179和14631次观看。B站长视频适合拿一套自制短文本做同题摘要，对齐提示、输出格式和思考档位，记录首个结果耗时、费用及返工率。图文可用一张表并列每次调用成本与每个合格结果的成本，标出官方演示和自测的各自范围。",
+      "category": "海外",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "把厂商的速度和成本主张转成适用于日常重复任务的验收方式。"
+      },
+      "sources": [
+        {
+          "name": "本站·双语每日新闻（完整报道）",
+          "url": "https://rich-richer.github.io/p/daily-news/?date=2026-12-21#google-gemini-helium-release"
+        },
+        {
+          "name": "Google DeepMind",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "originalTitle": "Introducing Gemini Helium"
+        },
+        {
+          "name": "X · Logan Kilpatrick 发布帖",
+          "url": "https://x.com/OfficialLoganK/status/2133964274292982215",
+          "via": {
+            "name": "What Is The Latest · 12月19日帖文日榜存档",
+            "url": "https://whatisthelatest.ai/top-10/2026-12-19/"
+          }
+        },
+        {
+          "name": "YouTube · TheAIGRID",
+          "url": "https://www.youtube.com/watch?v=9U5p2aM5hto",
+          "originalTitle": "Google's Gemini Helium Just BEAT Claude Opus 5 5",
+          "publishedAt": "2026-12-20T10:00:22-08:00"
+        },
+        {
+          "name": "YouTube · まさおAIじっくり解説ch",
+          "url": "https://www.youtube.com/watch?v=rnnB6vs6AL0",
+          "originalTitle": "【徹底解説】『Gemini Helium』が登場！Hydrogen後継で出力トークン4割減、爆速で軽い作業向けの新モデル",
+          "publishedAt": "2026-12-18T15:33:38-08:00"
+        }
+      ]
+    },
+    {
+      "id": "hoyoverse-crossover-trailer-entry-test",
+      "title": "两款游戏一支预告，路人看得懂吗",
+      "brief": "《崩坏：星穹铁道》发布与《绝区零》的联动预告。切入：拆出开场给新观众交代了哪些信息。",
+      "summary": "北京时间12月20日12:00，B站官方账号崩坏星穹铁道发布与《绝区零》的联动预告「戏剧之王」。xHalo的12月20日B站排行榜存档表22记录，这条视频当时排第7、显示233.1万播放。榜位和播放量只对应该次平台记录。B站长视频可以做两组观众的理解对照，让看过原作和没看过原作的人各自说出开场的角色关系与冲突，再拆解标题、开场和字幕给出的提示。面向创作者的图文可用自画分镜说明联动预告怎样给两边观众留入口，并区分传播数据与后续转化。",
+      "category": "国内",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "同日官方发布与历史平台榜单可以复核，适合作面向创作者的叙事拆解。"
+      },
+      "sources": [
+        {
+          "name": "哔哩哔哩 · 崩坏星穹铁道",
+          "url": "https://www.bilibili.com/video/BV1WGUpzVEkW/",
+          "originalTitle": "《崩坏：星穹铁道》×《绝区零》联动PV——「戏剧之王」",
+          "publishedAt": "2026-12-20T12:00:00+08:00"
+        },
+        {
+          "name": "哔哩哔哩 · 排行榜",
+          "url": "https://www.bilibili.com/v/popular/rank/all",
+          "via": {
+            "name": "xHalo · 12月20日榜单存档表22",
+            "url": "https://muse.xhalo.co/pages/datas/2026-12-20-data-digest?lang=zh-CN"
+          }
+        }
+      ]
+    }
+  ]
+}

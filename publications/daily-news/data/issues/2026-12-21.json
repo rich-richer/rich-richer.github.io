@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-23T17:55:37+08:00",
+  "coverage": {
+    "start": "2026-12-17T20:56:35+08:00",
+    "end": "2026-12-21T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "openai-gpt-live-1-2-video",
+      "title": "ChatGPT 新语音模型可边听边看边回答",
+      "brief": "GPT-Live-1.2 在支持的套餐中可实时处理手机画面，视频问答能在同一通话完成。",
+      "summary": "OpenAI 12 月 18 日发布 GPT-Live-1.2。手机端部分付费用户可边通话边共享摄像头或屏幕，让模型根据不断变化的画面回答问题；免费版和 Go 默认使用 Quip，开发者可通过 API 使用新版全双工视频（full-duplex video）。试用前请核对套餐与移动端权限。\nEN: OpenAI released GPT-Live-1.2 with live video and screen sharing for supported paid plans and offered the model through its API.",
+      "category": "AI科技",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "把语音和持续画面放进同一交互，用户可区分可用套餐及设备。"
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+          "originalTitle": "Introducing GPT-Live-1.2 with full-duplex video"
+        },
+        {
+          "name": "OpenAI 帮助中心",
+          "url": "https://help.openai.com/en/articles/20001274-chatgpt-voice",
+          "originalTitle": "ChatGPT Voice"
+        }
+      ]
+    },
+    {
+      "id": "claude-desktop-quick-write",
+      "title": "Claude 桌面端测试跨应用听写",
+      "brief": "Claude 可将口述直接填入当前文本框，减少在应用之间复制粘贴。",
+      "summary": "Anthropic 在北美 12 月 17 日宣布测试快速撰写（Quick Write），桌面客户端启用后能用快捷键在其他应用中听写或改写，终端和密码框不支持。可在 Claude 桌面端设置中开启；按厂商说明，音频不留存，但请求和整理后的听写文本会保存。\nEN: Claude Desktop added Quick Write in beta for cross-app dictation and editing. Audio is not stored, but dictated text can be saved.",
+      "category": "AI科技",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "读者可直接判断自己的应用是否适用，以及音频和转录文字各自如何留存。"
+      },
+      "sources": [
+        {
+          "name": "Claude 产品说明",
+          "url": "https://claude.com/resources/articles/talk-instead-of-type",
+          "originalTitle": "Talk instead of type with Claude in more apps and languages"
+        },
+        {
+          "name": "Claude 帮助中心",
+          "url": "https://support.claude.com/en/articles/18981055-use-quick-write-in-claude-desktop",
+          "originalTitle": "Use quick write in Claude Desktop"
+        }
+      ]
+    },
+    {
+      "id": "fyst-engineering-first-light",
+      "title": "智利 FYST 望远镜通过镜面初光测试",
+      "brief": "FYST 用人工信号验证镜面系统，为安装科学仪器和后续天文观测做准备。",
+      "summary": "北京时间 12 月 21 日晚，康奈尔大学公布智利弗雷德·扬亚毫米望远镜（FYST）达到工程初光。团队用人工信号和多波束全息测量验证了镜面系统，下一步安装高分辨率光谱仪及其他科学仪器；这次进展验证的是工程系统，科学观测仍待启动。\nEN: The Fred Young Submillimeter Telescope in Chile reached engineering first light, checking its mirrors with an artificial source.",
+      "category": "科学",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "清楚区分工程初光和科学观测，说明跨国天文设施进入下一阶段。"
+      },
+      "sources": [
+        {
+          "name": "Cornell Chronicle",
+          "url": "https://news.cornell.edu/stories/2026/12/fyst-telescope-achieves-engineering-milestone",
+          "originalTitle": "FYST telescope achieves engineering milestone",
+          "publishedAt": "2026-12-21T09:48:34-05:00"
+        }
+      ]
+    },
+    {
+      "id": "google-gemini-helium-release",
+      "title": "谷歌发布低延迟模型 Gemini Helium",
+      "brief": "Helium 面向高频多步骤任务，可通过 Gemini 应用或开发者接口体验。",
+      "summary": "谷歌 12 月 18 日推出 Gemini Helium，面向看重响应速度和成本的高吞吐任务，如整理笔记或运行多步工作流。谷歌公布的能力对比来自其测试；用户可在 Gemini 应用试用，开发者可在 Gemini API 或 Google AI Studio 用同一组真实任务对照耗时与返工。\nEN: Google launched Gemini Helium for high-volume, lower-latency tasks in the Gemini app, Gemini API and Google AI Studio.",
+      "category": "AI科技",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "说明该产品的目标场景和测试入口，便于评估性能是否适合自己的任务。"
+      },
+      "sources": [
+        {
+          "name": "Google 产品博客",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "originalTitle": "Introducing Gemini Helium"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-marketing-plugin",
+      "title": "ChatGPT 推出营销工作流插件",
+      "brief": "营销插件接入经授权的品牌资料和合作工具，可从简报做到内容草稿。",
+      "summary": "OpenAI 12 月 18 日发布 ChatGPT for Marketing，通过营销插件调用品牌指南、历史活动和调研资料，协助写简报、生成素材或整理投放结果。合作工具的访问受配置和授权限制；试用时可先连接一份已获授权的品牌材料，核对输出引用的资料。\nEN: OpenAI launched a Marketing plugin that uses authorized brand materials and connected tools to help plan and assess campaigns.",
+      "category": "AI科技",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "以小范围资料为例说明营销工作流能力和授权前提。"
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/market-beyond-your-means/",
+          "originalTitle": "Market beyond your means"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-next-opus-visible-safeguards",
+      "title": "Claude 下代 Opus 拟明示预训练限制",
+      "brief": "Anthropic 称，下一代 Opus 将告知用户预训练研究请求何时触发限制。",
+      "summary": "【证据等级：不适用】Anthropic 12 月 18 日公告，计划从下一代 Opus 起限制涉及大语言模型预训练的研究请求，并在触发限制时告知用户。常规编码和其他机器学习模型相关工作未列入这项限制。厂商公告和适用范围见本站 AI 安全公开动态。修复状态：不适用。\nEN: Anthropic plans to restrict certain pretraining research requests in its next Opus model and notify users when a restriction applies.",
+      "category": "AI安全观察",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "沿用本站安全刊的完整报道，提示工具使用者辨认限制及其范围。"
+      },
+      "sources": [
+        {
+          "name": "本站·AI 安全公开动态（完整报道）",
+          "url": "https://rich-richer.github.io/p/ai-safety/?date=2026-12-19#anthropic-opus-pretraining-safeguards",
+          "originalTitle": "Anthropic 拟限制下代 Opus 协助预训练"
+        }
+      ]
+    },
+    {
+      "id": "china-rail-fixed-investment-november",
+      "title": "前11个月全国铁路投资7550亿元",
+      "brief": "国铁集团向新华社披露全国铁路固定资产投资数据，前 11 个月同比增 0.2%。",
+      "summary": "新华社 12 月 18 日从国铁集团获悉，2026 年 1 至 11 月全国铁路完成固定资产投资 7550 亿元人民币，同比增长 0.2%。近期淮北至宿州至蚌埠等城际铁路已开通，重庆至万州高铁进入联调联试；投资数据的统计口径为全国铁路。\nEN: China State Railway Group said nationwide railway fixed-asset investment reached 755 billion yuan in January-November, up 0.2% year on year.",
+      "category": "市场商业",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "给出运输基础设施实际投资规模，并区分开通线路和仍处在测试阶段的线路。"
+      },
+      "sources": [
+        {
+          "name": "新华社",
+          "url": "https://www.xinhuanet.com/20261218/ab1619011f334f3eb6ddd6bb2f6a8ee0/c.html",
+          "originalTitle": "前11月全国铁路完成固定资产投资7550亿元",
+          "publishedAt": "2026-12-18T14:27:46+08:00"
+        }
+      ]
+    },
+    {
+      "id": "lupin-medquimica-brazil-sale-agreement",
+      "title": "Lupin 拟出售巴西子公司",
+      "brief": "印度药企 Lupin 已签署出售巴西子公司的协议，拟继续通过当地机构供货。",
+      "summary": "印度药企 Lupin 12 月 18 日公告，旗下两家子公司与巴西 Biolab & Co 旗下公司签署确定性协议，拟出售巴西子公司 MedQuímica。Lupin 表示，将通过专门的巴西机构继续服务当地市场，双方也计划合作保持部分药品的供应。公告披露的是签约阶段。\nEN: Lupin agreed to sell Brazilian subsidiary MedQuímica to a Biolab affiliate while retaining a local presence and planning supply cooperation.",
+      "category": "市场商业",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "呈现跨国药企业务退出和保留渠道的区别，按公告区分签约与完成。"
+      },
+      "sources": [
+        {
+          "name": "Lupin 新闻稿",
+          "url": "https://lupin.com/media/press-releases/lupin-enters-into-agreement-with-biolab-and-co-to-divest-brazilian-subsidiary-med-quimica",
+          "originalTitle": "Lupin Enters into Agreement with Biolab & Co to Divest Brazilian Subsidiary MedQuímica"
+        }
+      ]
+    },
+    {
+      "id": "circle-medical-apyron-asset-agreement",
+      "title": "Circle Medical 拟转让资产",
+      "brief": "Circle Medical 宣布签订协议，拟转让几乎全部资产，交割待完成。",
+      "summary": "WELL Health 12 月 18 日公告称，其控股的美国远程医疗公司 Circle Medical 与 Apyron 签署资产收购协议，拟向后者转让几乎全部资产。此项公告确定了双方已签约及拟转让的资产范围，公告时交易尚待交割。\nEN: WELL Health said Circle Medical signed an agreement to transfer substantially all its assets to U.S. healthcare platform Apyron.",
+      "category": "市场商业",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "区分远程医疗平台的资产转让范围与交割状态。"
+      },
+      "sources": [
+        {
+          "name": "WELL Health 新闻中心",
+          "url": "https://news-releases.well.company/news-releases/circle-medical-enters-into-definitive-agreement-to-transfer-assets-to-apyron/",
+          "originalTitle": "Circle Medical Enters into Definitive Agreement to Transfer Assets to Apyron"
+        }
+      ]
+    },
+    {
+      "id": "ordovician-extinction-marine-homogenization",
+      "title": "化石显示大灭绝后各地海洋生物更相似",
+      "brief": "约 4.44 亿年前的大灭绝之后，各海域生物组合趋同，区域差异的恢复较慢。",
+      "summary": "中科院南京地质古生物所 12 月 21 日介绍一项《古生物学》推荐论文。研究分析 26,532 条化石产出记录，发现奥陶纪末大灭绝之后，不同海域的生物组成变得更相似；物种多样性起初回升，而各海域各自的组成差异历时数百万年才逐步恢复。\nEN: Fossil records show that marine faunas became more similar after the end-Ordovician extinction, with regional differences recovering slowly.",
+      "category": "科学",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用大范围化石数据说明物种数量恢复和区域格局恢复的时间差。"
+      },
+      "sources": [
+        {
+          "name": "中科院南京地质古生物研究所",
+          "url": "https://english.nigpas.cas.cn/new/hs/rp/202612/t20261221_1251530.html",
+          "originalTitle": "End-Ordovician Mass Extinction Made Marine Faunas More Similar Worldwide"
+        },
+        {
+          "name": "Paleobiology",
+          "url": "https://www.cambridge.org/core/journals/paleobiology/article/turnover-and-ecological-release-drove-biogeographic-shifts-during-the-ordoviciansilurian-transition/62771C1417620138F108F991E7D91502",
+          "originalTitle": "Turnover and ecological release drove biogeographic shifts during the Ordovician/Silurian transition"
+        }
+      ]
+    },
+    {
+      "id": "mesoproterozoic-volcanism-ocean-oxygen",
+      "title": "华南古沉积揭示火山活动与海洋增氧的联系",
+      "brief": "约 12.6 亿年前的海洋沉积显示，火山活动可能通过磷循环促进部分海域增氧。",
+      "summary": "《自然·通讯》12 月 18 日发表研究，团队分析华南约 12.6 亿年前的海洋沉积，提出反复的火山活动可能促进磷在海水中循环，并在有机碳埋藏等过程作用下推动海洋增氧。这是根据地球化学证据提出的解释，适用范围是该研究所分析的时期和环境。\nEN: South China sediments suggest that volcanic pulses about 1.26 billion years ago may have promoted marine oxygenation through nutrient feedbacks.",
+      "category": "科学",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "清楚标明年代与证据类型，让读者区分研究假说和直接观测。"
+      },
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://www.nature.com/articles/s41467-026-80622-5",
+          "originalTitle": "Volcanic sulphur forcing of marine phosphorus cycling and redox dynamics during Earth’s middle age"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-23T17:55:37+08:00",
+  "coverage": {
+    "start": "2026-12-17T20:54:19+08:00",
+    "end": "2026-12-21T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "ecb-december-rate-increase",
+      "title": "欧洲央行加息25个基点，存款利率升至2.75%",
+      "brief": "欧洲央行将三项关键利率各上调25个基点。存款机制利率自12月23日起升至2.75%。",
+      "summary": "本刊仅供学习，不构成投资建议；投资有风险。本期主线：欧洲央行和日本央行各加息25个基点，读政策先区分宣布日和生效日。北京时间12月17日21:15，欧洲中央银行（ECB）公布三项关键利率上调25个基点。12月23日起，存款机制、主要再融资操作、边际贷款机制利率分别升至2.75%、2.90%和3.15%。欧洲央行认为能源价格上涨持续较久，可能进一步传导到更多价格。工作人员预测2026年和2027年欧元区总体通胀均值各为3.1%，未来利率将逐次会议按数据决定。",
+      "category": "金融要闻",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "接续上期财经日历，核查正式利率结果、生效日期与央行预测口径。"
+      },
+      "sources": [
+        {
+          "name": "欧洲中央银行",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "originalTitle": "Monetary policy decisions",
+          "publishedAt": "2026-12-17T14:15:00+01:00"
+        },
+        {
+          "name": "欧洲中央银行 · 记者会",
+          "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+          "originalTitle": "Monetary policy statement (with Q&A)"
+        }
+      ]
+    },
+    {
+      "id": "boj-december-rate-increase",
+      "title": "日本央行加息25个基点至约1.5%",
+      "brief": "日本央行以7比2上调隔夜拆借利率引导目标，新指引自12月21日起生效。",
+      "summary": "日本央行12月18日公布，政策委员会以7票赞成、2票反对，将无担保隔夜拆借利率的引导目标由约1.25%升至约1.5%，新指引自12月21日起执行。两位反对者主张维持原目标，等待观察前几次政策调整的累积影响。央行在声明和记者会上提到能源、汇率及企业成本变化。该目标针对金融机构的隔夜资金市场，住户存贷款合同如何调整还取决于各自的定价规则和重定价日。",
+      "category": "金融要闻",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "结合决议和记者会区分政策利率、执行日期与零售金融产品定价。"
+      },
+      "sources": [
+        {
+          "name": "日本银行",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+          "originalTitle": "Change in the Guideline for Money Market Operations"
+        },
+        {
+          "name": "日本银行 · 记者会",
+          "url": "https://www.boj.or.jp/about/press/kaiken_2026/kk261221a.pdf",
+          "originalTitle": "総裁定例記者会見（12月18日）"
+        }
+      ]
+    },
+    {
+      "id": "us-etf-dec-18-close",
+      "title": "美股三只ETF同涨，QQQ区间升6.10%",
+      "brief": "美东12月18日，SPY涨1.15%、QQQ涨1.57%、VTI涨1.43%，按未复权收盘价计算。",
+      "summary": "美东12月18日16:00（北京时间12月19日05:00）收盘，SPY报727.39美元，涨1.15%。QQQ报677.90美元，涨1.57%。VTI报359.80美元，涨1.43%。相比上期采用的美东12月16日收盘，三只交易型开放式指数基金（ETF）分别累计上涨4.49%、6.10%和4.65%。据路透社收盘报道，非必需消费品股带动部分涨势，芯片板块动能有所减弱。涨跌统一按未复权收盘价重算，未计现金分配。SPY当日除息，行情页含除息调整的日涨幅为1.48%。美东12月21日收盘在本期截稿之后。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "同一口径给日涨跌及与上期的比较，并解释除息日常见的报价差异。"
+      },
+      "sources": [
+        {
+          "name": "Stock Analysis · SPY",
+          "url": "https://stockanalysis.com/etf/spy/history/",
+          "originalTitle": "SPY Historical Stock Price Data"
+        },
+        {
+          "name": "Stock Analysis · QQQ",
+          "url": "https://stockanalysis.com/etf/qqq/history/",
+          "originalTitle": "QQQ Historical Stock Price Data"
+        },
+        {
+          "name": "Stock Analysis · VTI",
+          "url": "https://stockanalysis.com/etf/vti/history/",
+          "originalTitle": "VTI Historical Stock Price Data"
+        },
+        {
+          "name": "Stock Analysis · SPY分红记录",
+          "url": "https://stockanalysis.com/etf/spy/dividend/",
+          "originalTitle": "SPY Dividend History, Dates & Yield"
+        },
+        {
+          "name": "路透社（经Investing.com发布）",
+          "url": "https://www.investing.com/news/stock-market-news/equities-climb-in-broad-rally-but-micron-weighs-on-chip-rally-5095535",
+          "originalTitle": "Stocks close higher for third day but Micron weighs on chip rally"
+        }
+      ]
+    },
+    {
+      "id": "cn-hk-dec-21-closes",
+      "title": "沪深港同收高，恒生科技涨2.53%",
+      "brief": "12月21日收盘，上证涨0.12%、深成指涨1.03%、恒指涨0.95%。恒指较上期收盘涨1.56%。",
+      "summary": "北京时间12月21日收盘，上证指数报3624.26点，日涨0.12%。深证成指报10833.03点，涨1.03%。恒生指数报22214.80点，涨0.95%。以上期采用的北京时间12月17日收盘为基准，三项指数分别累计上涨0.23%、0.18%和1.56%。据《证券日报》收盘报道，当日申万一级计算机行业表现居前。东方财富Choice数据同时记录恒生科技指数收涨2.53%。几个指数覆盖的成分不同，波幅随之不同。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "并列同日正式收盘与上期基准，不混用即时或盘中行情。"
+      },
+      "sources": [
+        {
+          "name": "证券日报（经东方财富发布）",
+          "url": "https://finance.eastmoney.com/a/202612213960342754.html",
+          "originalTitle": "A股三大指数集体收红 超4700只个股上涨",
+          "publishedAt": "2026-12-21T17:20:00+08:00"
+        },
+        {
+          "name": "东方财富Choice数据",
+          "url": "https://finance.eastmoney.com/a/202612213960232955.html",
+          "originalTitle": "12月21日港股收盘：恒指涨0.95% 恒生科技指数涨2.53%",
+          "publishedAt": "2026-12-21T16:10:00+08:00"
+        },
+        {
+          "name": "本站·金融与加密简报（上期基准）",
+          "url": "https://rich-richer.github.io/p/finance-crypto/?date=2026-12-17#cn-hk-dec-17-closes",
+          "originalTitle": "上证与恒指收跌，深成指微涨"
+        }
+      ]
+    },
+    {
+      "id": "btc-eth-dec-21-fixed-snapshot",
+      "title": "比特币和以太币同刻样本均升",
+      "brief": "北京时间12月21日08:00，比特币约4.64万美元、以太币约1541美元，较上期同刻分别涨5.50%和13.35%。",
+      "summary": "北京时间12月21日08:00，CoinGecko历史快照显示，比特币（BTC）美元汇总价为46,416.44，以太币（ETH）为1,540.71。以上期使用的12月17日08:00价格43,997.73美元和1,359.26美元为基准，分别上涨5.50%和13.35%。两端均取协调世界时（UTC）00:00的数据。数字资产全天交易，该涨跌幅只比较这两个固定钟点的汇总价，盘中价格会随时间和交易平台变化。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "四笔快照取同供应商、同钟点、同币种计价，复算区间变化。"
+      },
+      "sources": [
+        {
+          "name": "CoinGecko · 比特币12月21日样本",
+          "url": "https://api.coingecko.com/api/v3/coins/bitcoin/history?date=21-12-2026&localization=false",
+          "originalTitle": "Coin Historical Data by ID — Bitcoin"
+        },
+        {
+          "name": "CoinGecko · 以太币12月21日样本",
+          "url": "https://api.coingecko.com/api/v3/coins/ethereum/history?date=21-12-2026&localization=false",
+          "originalTitle": "Coin Historical Data by ID — Ethereum"
+        },
+        {
+          "name": "CoinGecko · 比特币12月17日样本",
+          "url": "https://api.coingecko.com/api/v3/coins/bitcoin/history?date=17-12-2026&localization=false",
+          "originalTitle": "Coin Historical Data by ID — Bitcoin"
+        },
+        {
+          "name": "CoinGecko · 以太币12月17日样本",
+          "url": "https://api.coingecko.com/api/v3/coins/ethereum/history?date=17-12-2026&localization=false",
+          "originalTitle": "Coin Historical Data by ID — Ethereum"
+        }
+      ]
+    },
+    {
+      "id": "sec-equiniti-tokenization-no-action",
+      "title": "美证监会工作人员回应股票通证化转换",
+      "brief": "美国证监会工作人员就 Equiniti 方案表示不建议执法，前提包括同一持有人、同一权利和同一证券。",
+      "summary": "美国证券交易委员会（SEC）公司融资部12月18日回复 Equiniti，按来函所述，有资格的证券在传统记账形式和数字通证形式之间转换时，转换前后为同一证券、同一持有人，持有人权利不变。工作人员据此表示，在所述条件下，不会就未履行《证券法》登记要求建议执法。Equiniti 与 Bullish 同日披露相关服务安排。该函只适用于所述事实和条件，读类似公告时应核对持有人权利和监管函的适用边界。",
+      "category": "数字货币与区块链",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "聚焦公司股票持有形式变化，区分监管工作人员答复与普遍规则。"
+      },
+      "sources": [
+        {
+          "name": "美国SEC公司融资部",
+          "url": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-corporation-finance-no-action/equiniti-tokenization-program-121826",
+          "originalTitle": "Equiniti Tokenization Program"
+        },
+        {
+          "name": "Equiniti",
+          "url": "https://equiniti.com/us/insights/news-releases/equiniti-and-bullish-announce-first-ever-facility-for-real-time-conversion-of-traditional-shares-to-digital-shares/",
+          "originalTitle": "Equiniti And Bullish Announce First-Ever Facility For Real-Time Conversion Of Traditional Shares To Digital Shares"
+        }
+      ]
+    },
+    {
+      "id": "lesson-inflation-and-purchasing-power",
+      "title": "一词一课：通胀与购买力",
+      "brief": "同样的钱能买多少东西，取决于价格水平。对照央行预测前，先看它指哪一组价格和哪段时间。",
+      "summary": "通胀（inflation）指一组商品和服务的整体价格水平上升。购买力（purchasing power）则是一定金额能换到多少商品和服务。可以把一篮子常买物品当作尺子。欧洲央行本期强调能源成本可能传导至更多价格，家庭的实际感受仍受各自开支结构影响。常见误区是通胀率从4%降到2%，就以为价格回到原点。小练习：一篮商品从100元涨到105元，手里仍是100元，购买力怎样变？A. 上升。B. 下降。C. 不变。答案B，同样的钱现在买不全同一篮商品。",
+      "category": "一词一课",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "按轮换用日常篮子说明价格高低、涨速和购买力的关系。"
+      },
+      "sources": [
+        {
+          "name": "美国证监会投资者教育网站",
+          "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/purchasing-power",
+          "originalTitle": "Purchasing Power"
+        }
+      ]
+    },
+    {
+      "id": "how-to-read-december-china-lpr",
+      "title": "新闻怎么读：12月LPR持平说明什么",
+      "brief": "12月21日，1年期LPR为3.00%、5年期以上为3.50%。先问合同用哪个定价基准。",
+      "summary": "中国人民银行授权全国银行间同业拆借中心公布，12月21日贷款市场报价利率（LPR）1年期为3.00%，5年期以上为3.50%，均与11月20日相同。这两项是公布的市场报价。对于某笔贷款，读者还需追问三件事：合同采用哪一档或哪一种基准，合同加点如何规定，下一次何时重定价？仅凭本月LPR持平，无法判断个人每月还款额会不会变化。先看公开报价，再对照合同中的期限、加点和重定价条款。",
+      "category": "新闻怎么读",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "以本期国内数据练习辨别市场参考报价与个别合同条款。"
+      },
+      "sources": [
+        {
+          "name": "中国货币网 · 同业拆借中心历史报价",
+          "url": "https://www.chinamoney.com.cn/dqs/rest/cm-u-bk-currency/LprHis?lang=CN&strStartDate=2026-11-20&strEndDate=2026-12-21&pageNum=1&pageSize=20",
+          "originalTitle": "贷款市场报价利率历史数据（2026年11月20日至12月21日）"
+        },
+        {
+          "name": "中国货币网",
+          "url": "https://www.chinamoney.com.cn/chinese/bklpr/",
+          "originalTitle": "贷款市场报价利率（LPR）"
+        }
+      ]
+    },
+    {
+      "id": "calendar-us-gdp-pce-dec-23",
+      "title": "财经日历：美国三季度GDP与11月PCE",
+      "brief": "北京时间12月23日21:30，美国经济分析局计划公布GDP第三次估计及11月个人收入与支出。",
+      "summary": "按美国经济分析局此前两份统计发布所列日程，北京时间12月23日21:30，将公布美国三季度国内生产总值（GDP）第三次估计和11月个人收入与支出数据。GDP第三次估计修订的是已经发布过的三季度数据。个人收入与支出报告含个人消费支出价格指数（PCE价格指数）。阅读两份报告时，先对照统计期与调整口径，再比较修订值和新发布的数据。",
+      "category": "财经日历",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用当期截稿日前的官方原始发布核实日程和统计口径。"
+      },
+      "sources": [
+        {
+          "name": "美国经济分析局 · GDP第二次估计及下次日程",
+          "url": "https://bea.gov/sites/default/files/2026-11/gdp3q26-2nd.pdf#page=3",
+          "originalTitle": "Gross Domestic Product, 3rd Quarter 2026 (Second Estimate) and Corporate Profits (Preliminary Estimate)"
+        },
+        {
+          "name": "美国经济分析局 · 10月个人收入与支出及下次日程",
+          "url": "https://bea.gov/news/2026/personal-income-and-outlays-october-2026",
+          "originalTitle": "Personal Income and Outlays, October 2026"
+        }
+      ]
+    }
+  ]
+}

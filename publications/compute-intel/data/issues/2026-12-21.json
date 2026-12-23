@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-23T17:55:37+08:00",
+  "coverage": {
+    "start": "2026-12-18T00:00:00+08:00",
+    "end": "2026-12-21T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "verify-power-and-carbon-guide",
+      "title": "今日导读：给电力容量与碳排划清口径",
+      "brief": "算力的供电承诺和减碳进展，需要从接入分类、运行数据和建设阶段分别验证。",
+      "summary": "今日主线：电力接入、运行与减碳\n导读：\n①美国议员发布跨党派提案，拟要求AI数据中心分别报告训练、推理与设施运行用电，以及总用水量。\n②IREN披露在得州首批接入程序中获确认的基本负荷总计3.2吉瓦，分属4个项目。\n③国家能源局公开修订后的《电力并网运行管理规定》，将于2027年1月1日起施行。\n④工信部公示首批国家级零碳建设名单，含104家工厂建设单位、8家算力设施建设单位。\n今日一句话：算力能用多少电、以什么方式运行、减了多少碳，各有一套可以查验的证据。",
+      "category": "今日导读",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "串联海外用能披露、接入分类与国内并网和低碳建设安排。"
+      },
+      "sources": [
+        {
+          "name": "本期·美国能水披露法案",
+          "url": "https://rich-richer.github.io/p/compute-intel/?date=2026-12-21#us-ai-energy-water-reporting-bill"
+        },
+        {
+          "name": "本期·新版电力并网运行规定",
+          "url": "https://rich-richer.github.io/p/compute-intel/?date=2026-12-21#nea-grid-operation-rule-2027"
+        },
+        {
+          "name": "本期·首批零碳算力建设公示",
+          "url": "https://rich-richer.github.io/p/compute-intel/?date=2026-12-21#miit-zero-carbon-first-list"
+        }
+      ]
+    },
+    {
+      "id": "nea-grid-operation-rule-2027",
+      "title": "新版并网运行规定明确可调度主体",
+      "brief": "国家能源局新版并网运行规定明年起施行。意义：能否响应调度成为储能与可调负荷的重要分界。",
+      "summary": "国家能源局12月21日公开修订后的《电力并网运行管理规定》。文件落款为12月10日，自2027年1月1日起施行，有效期5年。修订版适用于省级及以上调度机构直接调度的发电侧主体，以及能响应电力调度指令的新型储能。对可中断工商业负荷、电动汽车充电网络及其他符合条件的新型经营主体，按其对电网运行的影响参照执行。技术附件分别列出储能和负荷侧参数，如荷电状态、充放电速率、最大可调节能力和可调时间。部门解读同时明确，并网考评科目或关键参数的调整需要论证，并征求有关各方意见。各地细则由派出机构结合实际进一步完善。\n关键数字：12月21日（对外发布）｜2027年1月1日（施行）｜5年（有效期）。\n意义：储能和可调负荷进入系统运行环节，电网需要掌握的是资源在特定时段能以多快速度响应、能维持多久，以及这些表现能否复测。对辽宁工业园区和机房而言，备用电池、可暂停计算任务和可中断生产负荷拥有不同的运行边界，能够参与何种调度、承担何种责任，仍取决于区域细则和实际协议。",
+      "category": "中国",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "优先级1，发布全国性并网运行新规及其主管部门解读，影响储能与负荷调度管理。"
+      },
+      "sources": [
+        {
+          "name": "国家能源局·规定原文",
+          "url": "https://www.nea.gov.cn/20261221/c8932da61d244c9e81ce4a5cf870e260/c.html"
+        },
+        {
+          "name": "国家能源局·政策解读",
+          "url": "https://www.nea.gov.cn/20261221/63ed17eaa1354508aed36451c86b9bd9/c.html"
+        }
+      ]
+    },
+    {
+      "id": "miit-zero-carbon-first-list",
+      "title": "工信部公示8家零碳算力设施建设单位",
+      "brief": "首批公示涉及8家算力设施建设单位。意义：建设阶段与最终减排绩效需要分别核对。",
+      "summary": "工业和信息化部12月21日公示首批国家级零碳工厂、零碳算力设施建设名单，公示期至12月27日。公示援引工信厅节函〔2026〕334号，说明名单经过企业申报、省级工业和信息化主管部门推荐和专家评审。大河财立方按公示稿统计，名单含104家零碳工厂建设单位和8家零碳算力设施建设单位。本次公示面向拟纳入建设名单的单位，正式名单以主管部门后续公告为准。后续进展可分别查验建设方案和运行数据。公示未公布每家算力设施实际使用的清洁电量、运行电耗或经核验的减排量，因此现阶段不能由入列推导出运行结果。\n关键数字：104家（工厂建设单位）｜8家（算力设施建设单位）｜7天（公示期）。\n意义：算力设施降碳既要管理电力来源，也要把机柜运行、冷却和备用系统的耗能算进一致的边界。辽宁具备制造、能源和园区配套，工厂与算力设施共用部分基础条件时，更需要区分各自的用能归属及减排贡献。可持续核对的电量、排放与运行数据，将决定建设承诺最终有多少获得验收支持。",
+      "category": "中国",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "优先级1，采用工信部新公开的建设名单及同期媒体对名单的统计。"
+      },
+      "sources": [
+        {
+          "name": "工业和信息化部·公示原文",
+          "url": "https://www.miit.gov.cn/zwgk/wjgs/art/2026/art_69195759a60344949c5d60b3375daa72.html",
+          "publishedAt": "2026-12-21T08:15:00+08:00"
+        },
+        {
+          "name": "大河财立方·名单统计",
+          "url": "https://finance.eastmoney.com/a/202612213960169613.html",
+          "publishedAt": "2026-12-21T14:46:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "us-ai-energy-water-reporting-bill",
+      "title": "美国议员提议年报AI机房用电与用水",
+      "brief": "美国提案拟要求AI机房报送分环节用电和总用水。意义：能源与用水需要可比较的披露口径。",
+      "summary": "美国众议员尼克·兰沃西与参议员鲁本·加列戈发布跨党派《2026年人工智能数据中心能源和用水透明度法案》说明，两方办公室分别于当地12月18日、19日对外发布。提案拟要求设施所有者及运营者向美国能源信息署（EIA）填报训练、推理和整体设施运行的用电，以及总用水量。提案提出，若成为法律，能源信息署须在180天内给出执行指引，首份报告一年内提交，以后每年报告。符合条件的学术、公益或示范设施可适用简化要求，公开数据拟采取汇总或匿名方式。议员办公室说明的目标之一是“规定用电和用水的年度报告要求”；截至期号仍为提案。\n关键数字：180天（拟议指引期限）｜1年（首份报告拟议期限）｜每年1次（后续报告周期）。\n意义：同一座机房的训练、推理与冷却设备可以有不同的负荷曲线，分项计量有助于电网和地方主管部门理解具体需求。对辽宁及其他工业基地，公开可比的能源和水资源口径有助于分清机房效率、现有公用设施压力和调峰能力；执行范围和商业数据保护仍要按各地制度核实。用水对比还要注明取水、耗水等报告口径。\nEN: Require annual reporting of electricity and water use.",
+      "category": "海外",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "优先级1，采用提案双方正式说明，关注分项计量与公开披露制度。"
+      },
+      "sources": [
+        {
+          "name": "美国参议员加列戈办公室",
+          "url": "https://www.gallego.senate.gov/news/press-releases/gallego-langworthy-introduce-bill-to-bring-transparency-to-ai-data-center-energy-and-water-usage/",
+          "originalTitle": "Gallego, Langworthy Introduce Bill to Bring Transparency to AI Data Center Energy and Water Usage"
+        },
+        {
+          "name": "美国众议员兰沃西办公室",
+          "url": "https://langworthy.house.gov/media/press-releases/congressman-langworthy-senator-gallego-introduce-bipartisan-legislation-bring",
+          "originalTitle": "Congressman Langworthy & Senator Gallego Introduce Bipartisan Legislation to Bring Transparency to AI Datacenter Energy & Water Use"
+        }
+      ]
+    },
+    {
+      "id": "iren-ercot-base-load-project-update",
+      "title": "IREN披露得州四项目3.2吉瓦接入分类",
+      "brief": "IREN称四个项目列入得州基本负荷，合计3.2吉瓦。意义：分类、供电与实际运营进度需分别确认。",
+      "summary": "美东时间12月18日，IREN通过新闻稿称，公用事业合作方已确认该企业多项工程在得州电力可靠性委员会（ERCOT）首批大负荷接入流程（Batch Zero）中的分类。公司公告披露，“另有大型开发项目被确认纳入待研究负荷类别。”归入基本负荷类别的已披露项目共4个：Sweetwater一期1.4吉瓦、二期0.6吉瓦，运营中的Childress园区0.6吉瓦，及新项目Roscoe 0.6吉瓦。公司仍尝试让Childress另有的0.15吉瓦进入分类。项目库含已运营与拟建容量，待补录额度尚未计入3.2吉瓦。此前本站已报道全市场资格审核，本次报道企业新披露的四项目明细。\n关键数字：3.2吉瓦（公司披露基本负荷）｜4个（本次披露项目）｜0.15吉瓦（寻求补录的容量）。\n意义：同一开发商名下的不同机房可能相隔数年投运，电网采用同一分类也不会消除施工、设备及负荷按期就绪的差异。对承接算力的工业园区，容量公告只有与对应变电设施、合同义务及项目时序对照，才能推算可交付负荷，避免把已有供电和未来计划都当同期新增能力。\nEN: Additional large-scale projects within IREN’s development portfolio were also confirmed in Batch Zero as Studied Load.",
+      "category": "海外",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "优先级3，区分得州已报道的总体核查与本期公布的企业项目级明细。"
+      },
+      "sources": [
+        {
+          "name": "IREN·企业公告",
+          "url": "https://www.globenewswire.com/news-release/2026/12/18/3424290/0/en/iren-confirms-3-2gw-of-texas-projects-included-in-ercot-batch-zero-base-load.html",
+          "originalTitle": "IREN Confirms 3.2GW of Texas Projects Included in ERCOT Batch Zero Base Load",
+          "publishedAt": "2026-12-18T07:01:00-05:00"
+        },
+        {
+          "name": "本站·得州首批负荷审核背景",
+          "url": "https://rich-richer.github.io/p/compute-intel/?date=2026-12-14#ercot-batch-zero-audit-results"
+        }
+      ]
+    },
+    {
+      "id": "digi-power-modular-inference-16mw",
+      "title": "Digi Power X披露1.6兆瓦推理部署",
+      "brief": "Digi Power X拟在现有电力场址部署1.6兆瓦IT负荷。意义：改造进度需单独核对。",
+      "summary": "Digi Power X于美国当地12月18日宣布签订一份五年AI推理合同，公布总合同额1.716亿美元。公司称将利用现有电力场址部署1.6兆瓦信息技术设备负荷，采用模块化系统，服务目标为2027年6月启动。公告没有公开客户名称，披露预期收到4500万美元客户预付款以支持采购，并明确设备交付、验收、合同履行均可能影响营收开始的时点。公司提醒，“实际确认收入的时间取决于服务启动及合同履行情况”。1.6兆瓦是IT设备功率口径，整座设施还存在冷却、供配电等用电，实际容量需以运行配置为准；公告所列总额也对应完整合同周期。\n关键数字：1.6兆瓦（拟部署IT负荷）｜5年（合同期）｜2027年6月（服务目标启动月）。\n意义：存量电力场址给分期部署提供了物理基础，但推理项目的交付仍取决于供配电与冷却的适配、设备到货和客户验收。对于有存量工业电力设施的地区，原有场址能节省哪些建设环节，需要按现有供电档位、改造能力及不同阶段的上线计划分别核查。验收时，可将IT用电和机房其他用电分项计量。\nEN: Actual revenue timing will depend on commencement of services and performance under the agreement.",
+      "category": "海外",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "优先级2，公开合同提供在既有场址计划分期交付算力的项目案例。"
+      },
+      "sources": [
+        {
+          "name": "Digi Power X·企业公告",
+          "url": "https://www.digipowerx.com/press-releases/digi-power-x-announces-1716-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform-idakc787hjwbm6zdxg549ypj",
+          "originalTitle": "Digi Power X Announces $171.6 Million, Five-Year AI Compute Contract With a Leading AI Compute Platform"
+        },
+        {
+          "name": "TradingView·ACCESS Newswire公告",
+          "url": "https://www.tradingview.com/news/acceswire%3A2d1636b56094b%3A0-digi-power-x-announces-171-6-million-five-year-ai-compute-contract-with-a-leading-ai-compute-platform/",
+          "originalTitle": "Digi Power X Announces $171.6 Million, Five-Year AI Compute Contract With a Leading AI Compute Platform"
+        }
+      ]
+    },
+    {
+      "id": "nea-november-renewables-registration",
+      "title": "11月新能源新增建档2125个项目",
+      "brief": "11月全国新增建档2125个新能源项目，辽宁27个。意义：分布式项目多，配网和交易条件各不相同。",
+      "summary": "国家能源局12月18日发布2026年11月新能源发电项目新增建档立卡公告，全国合计2125个，不含户用光伏。公告列出风电19个、集中式光伏31个、工商业分布式光伏2073个、生物质发电2个；辽宁当月列入2个风电和25个工商业分布式光伏项目。公告另附部分电源项目清单，工商业分布式光伏明细通过国家可再生能源发电项目信息管理平台提供。本次统计单位为项目个数，不能据此比较各地新增装机规模、商运进度或区域用电量。单个集中式项目的容量也可能显著高于分布式项目，数量比例体现的是建档结构。\n关键数字：2125个（全国新增建档）｜2073个（工商业分布式光伏）｜27个（辽宁新增建档）。\n意义：项目数量能帮助判断分布式能源的铺开程度，电力是否能服务本地机房或工厂，还取决于各站点的实际容量、分时出力及计量结算方式。辽宁当月建档的工商业分布式项目，可作为跟踪本地潜在绿电来源的线索。能汇集多少可交易电量、覆盖哪些时段，还要等配网和用户数据核实。",
+      "category": "中国",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "优先级3，使用全国公开的新能源建档结构及其中的辽宁明细。"
+      },
+      "sources": [
+        {
+          "name": "国家能源局·11月建档立卡公告",
+          "url": "https://www.nea.gov.cn/20261218/070027510f344c9da1f777bd359e444a/c.html"
+        }
+      ]
+    },
+    {
+      "id": "liaoning-industrial-power-clean-share",
+      "title": "辽宁前11月清洁发电占规上发电44.8%",
+      "brief": "辽宁规上工业前11月清洁发电量1001.8亿度。意义：年内发电结构不能直接换算园区可购绿电。",
+      "summary": "辽宁省统计局12月18日发布2026年1至11月规模以上工业能源生产数据。前11个月全省规模以上工业发电量为2236.9亿千瓦时，同比增长3.9%；水电、核电、风电和太阳能发电量合计1001.8亿千瓦时，占本口径发电量44.8%。统计局同时公布了原煤、原油和天然气等生产数据，均属于相应统计期和规上工业口径。44.8%按电源类型计算，包含核电，也没有扣除外送或区分购售合同。由此可以观察省内电源结构，无法确定目标园区的小时级可供电量、绿电交易电量或绿证归属。\n关键数字：2236.9亿千瓦时（规上工业发电）｜1001.8亿千瓦时（水核风光发电）｜44.8%（占规上发电量）。\n意义：清洁电源的组合可以改善地区的全年发电结构，具体到用户，能用多少电仍受年度需求曲线、跨省交换和区域网络运行限制。评估辽宁连续运行的算力及工业负荷时，省内生产统计可作为总量背景，供电和降碳结论还要分别对照合同电量、用电时段及绿证等凭据。跨区域送入量还需结合实际交易记录。",
+      "category": "辽宁",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "优先级4，引用辽宁省统计局新增发布的全省能源生产数据。"
+      },
+      "sources": [
+        {
+          "name": "辽宁省统计局·规上工业能源数据",
+          "url": "https://tjj.ln.gov.cn/tjj/tjsj/sjfb/sqzx/2026121609032677533/index.shtml"
+        }
+      ]
+    },
+    {
+      "id": "kangping-shajin-wind-environment-decision",
+      "title": "沈阳康平150兆瓦风电项目公布环评批复",
+      "brief": "康平县公开沙金风电项目环评批复。意义：项目容量与供电交付仍有不同工程节点。",
+      "summary": "沈阳市康平生态环境分局12月14日公告，公开国能康平沙金150兆瓦风电项目的批复和实质性审查意见，公示期至12月20日。公告列明环评报告表批复落款11月30日、文号沈环康平审字〔2026〕7号，实质性审查意见落款12月14日。批复披露项目拟配20台单机容量7.5兆瓦的风电机组，建设1座220千伏升压站，配套储能采用租赁形式。相关资料反映项目环评阶段，升压站和送出环节进度仍需查看后续文件，周边用户的签约容量和实际可用电量，需要通过合同及电力交易数据另行确认。\n关键数字：150兆瓦（拟装机）｜20台（拟配风机）｜220千伏（配套升压站电压等级）。\n意义：县域电源项目的机组、升压站和送出条件必须同时具备，才能让新增发电能力转化为地区可调度资源。辽宁县域已有工业与用电场景，新增风电能否对接长期负荷取决于风电出力时段、线路进度、配套储能和电力交易安排，送出线路还要关注各自的建设进度，项目最终并网要查验相应试验及调度安排。",
+      "category": "辽宁",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "优先级4，本地重要风电项目的环评批复提供明确的容量和配套建设数据。"
+      },
+      "sources": [
+        {
+          "name": "沈阳市康平生态环境分局·审批公告",
+          "url": "https://sthjj.shenyang.gov.cn/zwgk/fdzdgknr/hjyxpjgs/jsxmhpjljbspgs/202612/t20261214_5132654.html"
+        },
+        {
+          "name": "沈阳市康平生态环境分局·环评批复",
+          "url": "https://sthjj.shenyang.gov.cn/zwgk/fdzdgknr/hjyxpjgs/jsxmhpjljbspgs/202612/P020261214391856098562.pdf#page=1"
+        }
+      ]
+    },
+    {
+      "id": "liaoning-winter-orderly-load-plan",
+      "title": "辽宁修订冬季有序用电方案",
+      "brief": "辽宁修订有序用电安排，预计冬季最大负荷4600万千瓦。意义：预案与实际缺口需分开看。",
+      "summary": "辽宁省工业和信息化厅的《2026年辽宁省有序用电方案》修订通知落款11月23日，官网也标示该日为发文时间。按迎峰度冬预测，全社会最大负荷4600万千瓦，计入省内发电能力和省间联络线受入计划，最大供电能力4760万千瓦；文件认为预留事故备用后供需呈紧平衡。通知将有序用电的最大缺口设置由1100万千瓦调整为1200万千瓦，这一值用于设定应急预案规模，计算基于历史最大供电负荷的30%，不表示冬季实际已发生如此规模的缺电。总体安排优先采用需求响应，必要时按错峰、避峰到限电的顺序实施。\n关键数字：4600万千瓦（冬季预测最大负荷）｜4760万千瓦（预测最大供电能力）｜1200万千瓦（修订后的预案缺口规模）。\n意义：可用电力需要在高峰时点同时满足负荷和事故备用，最大供电与最大需求的表面差额不足以代表园区可新增的容量。对辽宁的连续生产设施和机房，明确关键负荷、可错峰任务、备用能力和响应边界，比按全年用电量推算冬季可靠性更接近运行实际。具体安排仍以调度与相关协议为准。",
+      "category": "辽宁",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "优先级4，补充近30天未刊的省级迎峰度冬方案，解释预案值和实际数据。"
+      },
+      "sources": [
+        {
+          "name": "辽宁省工业和信息化厅·修订通知",
+          "url": "https://gxt.ln.gov.cn/gxt/tztg/2026120210254318020/index.shtml",
+          "publishedAt": "2026-11-23T10:23:18+08:00"
+        }
+      ]
+    }
+  ]
+}

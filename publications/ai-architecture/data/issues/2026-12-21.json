@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-23T17:55:37+08:00",
+  "coverage": {
+    "start": "2026-12-14T23:59:59+08:00",
+    "end": "2026-12-21T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "google-model-specializer-prototype",
+      "title": "谷歌原型让领域专家自行验证模型适配",
+      "brief": "原型把数据检查、调参与评测串在一起，值得看的是能否保留可复核的基线。",
+      "summary": "这周从训练到应用的研究都在回答同一个问题：能否用更少的试验判断什么值得扩大。对领域团队，最直接的变化是保留适配前后的可比基线。12 月 18 日，Google Research 公布 Model Specializer 研究原型，由用户和系统共同定义任务，检查数据，再选择监督微调或提示优化。谷歌在 13 套数据的模拟环境中评估流程。在其中五项核心任务的试验里，76% 的运行取得提升，调整后未改善的运行保留基线。这是研究原型的受控结果，尚不足以说明真实团队的交付周期或部署效果。",
+      "category": "后训练与对齐",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "即使是自动化调参，也能通过留出评测和基线比较让专家判断该不该采用。"
+      },
+      "sources": [
+        {
+          "name": "Google Research",
+          "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/",
+          "originalTitle": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer"
+        }
+      ]
+    },
+    {
+      "id": "weir-elastic-test-time-search",
+      "title": "Weir 按服务负载调节推理搜索",
+      "brief": "Weir 根据实时负载调节搜索预算，用限时答对率衡量额外算力是否值得。",
+      "summary": "12 月 17 日，韩国科学技术院（KAIST）与佐治亚理工学院团队发布 Weir 预印本。它把服务达标定义为答案正确且按时交付。系统在负载上升时缩减每个请求的候选搜索，沿用原搜索程序的排序，无需先为每类流量预设搜索次数。作者在四种搜索程序和六种模型组合中试验。请求到达率变化时，较事后挑出的最佳固定预算高 1.7 个百分点，置信区间包含零；单请求工作量变化时高 2.2 个百分点。结果来自论文测试负载，部署时仍须按业务的时限和正确率复测。",
+      "category": "推理与部署",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "同时报告准确与时限，比只比延迟更接近上线后需要衡量的结果。"
+      },
+      "sources": [
+        {
+          "name": "arXiv 论文原文",
+          "url": "https://arxiv.org/abs/2612.28028",
+          "originalTitle": "Weir: Elastic Serving of Test-Time Search under Quality-Aware SLOs",
+          "publishedAt": "2026-12-17T06:43:35Z"
+        }
+      ]
+    },
+    {
+      "id": "meta-batched-transformers-easy-scaling",
+      "title": "Meta 用小分支预测大模型训练",
+      "brief": "研究用保留分支结构的小模型预测扩大规模后的训练表现，现有证据来自论文所测架构。",
+      "summary": "12 月 18 日（UTC），Meta AI 的Yuhang Zhou等发表《用批量 Transformer 简化规模扩展》（Easy Scaling with Batched Transformers）预印本。多个独立参数的小分支并行计算，每个子层之后交换表示。研究者用保留同样分支形状的两个分支训练小样本模型，结合标定结果预测 16 分支模型的训练损失。设计的意义是把一次昂贵训练拆成能提前复测的假设。论文验证的是所选模型结构、数据与标定范围，能否适用于其他模型族及更大训练规模仍待检验。",
+      "category": "本周重要论文",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "预训练团队可用它审视小试验与目标模型的对应关系，避免简单比较不同架构的参数量。"
+      },
+      "sources": [
+        {
+          "name": "arXiv 论文原文",
+          "url": "https://arxiv.org/abs/2612.31170",
+          "originalTitle": "Easy Scaling with Batched Transformers",
+          "publishedAt": "2026-12-18T17:12:45Z"
+        }
+      ]
+    },
+    {
+      "id": "mit-fast-weight-external-memory",
+      "title": "MIT 用外部快权重保存跨窗口信息",
+      "brief": "外部记忆帮助固定上下文窗口的模型回忆已移出窗口的信息，能否可靠用于生产仍待验证。",
+      "summary": "12 月 16 日（UTC），麻省理工学院团队发布《快权重外部记忆》（Fast Weight External Memory）预印本。论文把部署中的临时记忆写入额外的小型神经模块，保留用于生成回答的基础模型。长上下文测试中，模型可找回部分已滑出窗口的信息，推理时写入无需再算训练梯度，外部模块内存不随已经处理的文本长度增长。这个结果衡量的是所用长上下文基准，并未覆盖跨用户隔离、资料更正、删除与长期累积等企业场景。",
+      "category": "本周重要论文",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "提供了一种不只依赖加长窗口的研究方向，同时区分基准回忆与现实中的资料管理。"
+      },
+      "sources": [
+        {
+          "name": "arXiv 论文原文",
+          "url": "https://arxiv.org/abs/2612.27029",
+          "originalTitle": "Fast Weight External Memory",
+          "publishedAt": "2026-12-16T17:37:31Z"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-cosmos-latent-robot-policy",
+      "title": "机器人从视频隐状态学动作",
+      "brief": "研究复用视频模型的隐状态预测动作，论文仅在选定仿真和实机任务中验证。",
+      "summary": "12 月 15 日（UTC），南洋理工大学、英伟达等团队发布 Cosmos-Latent-Policy 预印本。它把视频世界模型用来生成未来画面的中间信息交给动作预测器，机器人推理时不用先生成完整视频。和文中基准相比，在 SimplerEnv 匹配成功率的设置里，它所需后训练计算量约为基准的 1/2.7。在五项实机任务上论文报告平均成功率 81.0%。这些数字适用于所选动作任务、设备与比较基准，尚需在新任务和持续运行中复测。",
+      "category": "智能体与应用",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "机器人团队可以区分生成视频的质量、动作控制时延和真实任务成功率。"
+      },
+      "sources": [
+        {
+          "name": "arXiv 论文原文",
+          "url": "https://arxiv.org/abs/2612.23913",
+          "originalTitle": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space"
+        },
+        {
+          "name": "作者项目页",
+          "url": "https://zyshan0929.github.io/Cosmos-Latent-Policy/",
+          "originalTitle": "Cosmos-Latent-Policy"
+        }
+      ]
+    },
+    {
+      "id": "classic-paper-sutskever-sequence-to-sequence",
+      "title": "经典论文回顾｜序列怎样翻译成序列",
+      "brief": "两组 LSTM 把输入序列编码，再逐词生成输出。后来的注意力缓解了单向量信息瓶颈。",
+      "summary": "Google 的 Ilya Sutskever、Oriol Vinyals 与 Quoc V. Le 在 2014 年 9 月公开《用神经网络进行序列到序列学习》（Sequence to Sequence Learning with Neural Networks），同年正式发表于 NeurIPS。模型用一组长短期记忆网络（LSTM）把输入编码为固定向量，再用另一组逐步生成译文，解决输入和输出长度不同也能端到端学习的问题。它让编码器与解码器成为神经机器翻译的基本结构。长句的关键信息仍要压进一个向量，罕见词也会失分，后续注意力机制给解码器提供了逐步定位输入的途径。",
+      "category": "经典论文回顾",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "补齐从循环网络到注意力模型的发展关系，和前面已刊的 LSTM、Transformer 回顾衔接。"
+      },
+      "sources": [
+        {
+          "name": "NeurIPS 2014 论文集",
+          "url": "https://papers.nips.cc/paper_files/paper/2014/hash/5a18e133cbf9f257297f410bb7eca942-Abstract.html",
+          "originalTitle": "Sequence to Sequence Learning with Neural Networks"
+        },
+        {
+          "name": "本刊论文目录",
+          "url": "https://github.com/rich-richer/rich-richer.github.io/blob/main/editorial/paper-catalog.md"
+        }
+      ]
+    }
+  ]
+}
