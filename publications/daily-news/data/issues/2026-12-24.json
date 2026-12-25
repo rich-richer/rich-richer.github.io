@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-25T13:02:39+08:00",
+  "coverage": {
+    "start": "2026-12-21T23:59:59+08:00",
+    "end": "2026-12-24T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "claude-opus-sonnet-56-release",
+      "title": "Claude 推出 Opus 和 Sonnet 5.6",
+      "brief": "Claude 更新两档模型，免费版默认用 Sonnet 5.6，普通用户也能直接比较新旧版本。",
+      "summary": "Anthropic 在美国当地 12 月 21 日发布 Opus 5.6 和 Sonnet 5.6，免费版默认改用 Sonnet 5.6。厂商称 Opus 改进了图表阅读和空间推理，两款 API 的每个词元（token）单价与各自前版相同。试用时可拿同一张带细标注的图表做对照，核对漏读和误读。\nEN: Anthropic released Opus and Sonnet 5.6, made Sonnet the free-tier default, and kept each API model’s token pricing unchanged.",
+      "category": "AI科技",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "免费用户可立即用自己的图表或代码任务检验版本差异。"
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "originalTitle": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6"
+        },
+        {
+          "name": "Anthropic 模型页",
+          "url": "https://www.anthropic.com/claude/opus",
+          "originalTitle": "Claude Opus"
+        }
+      ]
+    },
+    {
+      "id": "us-china-trade-truce-extension-dec24",
+      "title": "中美将相关经贸安排延至明年7月",
+      "brief": "商务部确认现有安排延长半年，为按相关条款做出货和采购计划的企业提供了新时间表。",
+      "summary": "商务部 12 月 24 日表示，双方同意把中美吉隆坡经贸磋商联合安排的相关安排从 2027 年 1 月 10 日延至 7 月 10 日。企业核算跨境成本时，应把延期与具体货品的关税、许可要求分别核对。\nEN: China’s commerce ministry said related arrangements under the bilateral Kuala Lumpur trade understanding will extend to July 10, 2027.",
+      "category": "市场商业",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "半年延期有明确起止，可纳入跨境经营计划。"
+      },
+      "sources": [
+        {
+          "name": "商务部",
+          "url": "https://www.mofcom.gov.cn/syxwfb/art/2026/art_8d531b1eee53428a96bc0f47f3cb428d.html",
+          "publishedAt": "2026-12-24T13:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "antigravity-mobile-app",
+      "title": "谷歌 Antigravity 可在手机上审阅任务",
+      "brief": "谷歌推出 iOS 和安卓客户端，用户可在手机查看代码改动、批准操作并继续给任务补充要求。",
+      "summary": "谷歌在 12 月 21 日的美国官网公告中称，Antigravity 手机端可查看进度、改动和测试结果。云端任务在谷歌托管环境运行，本机任务需要配对并保持主机可用。试用时先确认任务所在环境和账号可用权限。\nEN: Google’s Antigravity mobile apps let users steer tasks, inspect code changes and approve actions across paired machines and cloud environments.",
+      "category": "AI科技",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "手机审批可缩短任务等待时间，主机状态仍取决于任务运行位置。"
+      },
+      "sources": [
+        {
+          "name": "Google Antigravity",
+          "url": "https://antigravity.google/blog/antigravity-mobile/",
+          "originalTitle": "Introducing Google Antigravity on Android and iOS"
+        },
+        {
+          "name": "Google Antigravity 文档",
+          "url": "https://antigravity.google/docs/mobile/getting-started/",
+          "originalTitle": "Get started with Antigravity Mobile"
+        }
+      ]
+    },
+    {
+      "id": "chatgpt-codex-sound-generation",
+      "title": "ChatGPT 和 Codex 开始推出声音生成",
+      "brief": "付费网页和桌面用户陆续获得音效、环境声、配乐和语音生成功能，可用于项目初稿。",
+      "summary": "OpenAI 12 月 23 日公告称，ChatGPT 的 Work 模式和 Codex 开始支持用文字生成音效、环境声、纯音乐及语音，并可把声音放入项目。功能向付费网页和桌面用户陆续开放，API 暂未开放。试用时先确认当前入口可用，再试听混音效果。\nEN: OpenAI began rolling out prompt-based sound generation in Codex and Work in ChatGPT for paid web and desktop users.",
+      "category": "AI科技",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "做视频或交互原型时可以在项目内先补齐声音初稿。"
+      },
+      "sources": [
+        {
+          "name": "OpenAI 更新记录",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "originalTitle": "ChatGPT release notes"
+        },
+        {
+          "name": "OpenAI 帮助中心",
+          "url": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+          "originalTitle": "Generating sound in ChatGPT and Codex"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-oss-scanner-patch-results",
+      "title": "Anthropic 公布开源扫描器早期修补数据",
+      "brief": "厂商称已有 594 个项目加入，维护者修补了两万余项报告问题。不同项目仍需自行复核。",
+      "summary": "Anthropic 12 月 22 日公布自愿加入的开源扫描项目进展。按厂商统计，594 个项目参加，维护者修补了 21,337 个扫描器报告的问题。证据属于厂商早期运行统计，报告覆盖多类问题，未验证实际利用。该修补数限于已参加项目的处理记录。\nEN: Anthropic reported that 594 projects opted into OSS Scanner and maintainers patched 21,337 scanner-reported issues.",
+      "category": "AI安全观察",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "读扫描报告时，分开看问题报告量、修补量和是否发生实际利用。"
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+          "originalTitle": "OSS Scanner: Early results and updates"
+        }
+      ]
+    },
+    {
+      "id": "minimax-eda-chip-design-partnerships",
+      "title": "MiniMax 与四家EDA企业开展芯片设计合作",
+      "brief": "MiniMax 联合国产电子设计自动化企业探索芯片设计智能体，已披露加速器原型验证。",
+      "summary": "MiniMax 12 月 22 日公布与华大九天、概伦电子、鸿芯微纳、芯和半导体及 EDA 国创中心的合作，覆盖模拟、数字设计和封装。公司称团队用 M4 配合国产电子设计自动化（EDA）工具完成数字加速器设计，并在两种可编程逻辑器件（FPGA）上验证原型。\nEN: MiniMax announced partnerships in chip-design automation and said a prototype accelerator passed validation on two FPGA platforms.",
+      "category": "市场商业",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "合作落在具体设计工具和硬件验证阶段，有明确的试点观察点。"
+      },
+      "sources": [
+        {
+          "name": "MiniMax",
+          "url": "https://www.minimax.io/blog/eda-chip-design",
+          "originalTitle": "MiniMax Forms Strategic Partnerships with Four Leading EDA Companies"
+        },
+        {
+          "name": "中国新闻网",
+          "url": "https://www.chinanews.com/cj/2026/12-22/10752919.shtml",
+          "publishedAt": "2026-12-22T16:04:46+08:00"
+        }
+      ]
+    },
+    {
+      "id": "china-fuel-adjustment-dec24",
+      "title": "国内汽柴油零售限价下调",
+      "brief": "发改委公告自 12 月 24 日 24 时起，标准品汽油和柴油每吨分别降 275 元和 270 元。",
+      "summary": "国家发展改革委 12 月 24 日公布调价。自 24 日 24 时起，国内标准品汽油、柴油价格每吨分别下调 275 元和 270 元。公告列出各省区市及中心城市最高零售价格，消费者可按地区、油品和标号查表。\nEN: China announced cuts of 275 yuan per tonne for standard gasoline and 270 for diesel, effective at midnight after December 24.",
+      "category": "市场商业",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "公告同时给出执行时间和各地上限，可核查本地区实际调整。"
+      },
+      "sources": [
+        {
+          "name": "国家发展改革委",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+        }
+      ]
+    },
+    {
+      "id": "curiosity-mars-surface-mission-record",
+      "title": "好奇号刷新火星表面任务运行纪录",
+      "brief": "NASA 说好奇号在第 5,112 个火星日超过机遇号，创下火星表面任务运行时长纪录。",
+      "summary": "美国喷气推进实验室 12 月 23 日称，好奇号执行至第 5,112 个火星日（sol），比机遇号多运行一个火星日。它自 2012 年着陆后持续考察盖尔陨石坑，研究火星古代环境。这里的纪录按任务在火星表面的运行时间计。\nEN: NASA’s Curiosity reached 5,112 Martian days of operations, passing Opportunity’s surface-mission record by one sol.",
+      "category": "科学",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "同一任务长期记录火星地质，适合用来解释时间跨度和观测价值。"
+      },
+      "sources": [
+        {
+          "name": "NASA 喷气推进实验室",
+          "url": "https://www.jpl.nasa.gov/news/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
+          "originalTitle": "Curiosity Mars Rover Becomes Longest-Operating Surface Mission"
+        }
+      ]
+    },
+    {
+      "id": "black-phosphorus-hyperspectral-sensor",
+      "title": "黑磷传感器在器件内处理高光谱图样",
+      "brief": "研究团队在同一黑磷器件内实现中红外光谱重建和图样计算，展示了缩小系统体积的路径。",
+      "summary": "《自然·通讯》12 月 22 日在线发表的论文展示了一款黑磷高光谱传感器。原型在同一器件上重建中红外光谱，并对测试图样做片内分类。研究覆盖受控实验条件，实际应用仍需验证器件长期稳定性及不同场景的识别效果。\nEN: Researchers demonstrated a black-phosphorus device that reconstructs infrared spectra and classifies hyperspectral patterns on the sensor.",
+      "category": "科学",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "把采集与初步计算放在同一器件，有望减少光谱数据搬运。"
+      },
+      "sources": [
+        {
+          "name": "Nature Communications",
+          "url": "https://www.nature.com/articles/s41467-026-79883-x.pdf",
+          "originalTitle": "An intelligent vision sensor for hyperspectral imaging and computing"
+        }
+      ]
+    },
+    {
+      "id": "moonfall-flight-software-field-tests",
+      "title": "NASA 公布月球飞行器地面测试进展",
+      "brief": "MoonFall 团队已用商用无人机测试飞行软件，为未来月表自主起降和地形测绘做准备。",
+      "summary": "NASA 12 月 23 日披露，MoonFall 团队已用商用无人机在地球测试飞行软件，并展示了等比例模型。按当前计划，三架飞行器将于 2028 年赴月球勘察，使用相机绘制地形并记录着陆对月壤的影响。\nEN: NASA reported terrestrial flight-software tests for MoonFall, whose three lunar vehicles are planned to scout the surface in 2028.",
+      "category": "科学",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "地面测试为自主导航提供证据，月面勘察仍处在任务计划阶段。"
+      },
+      "sources": [
+        {
+          "name": "NASA",
+          "url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
+          "originalTitle": "NASA’s MoonFall Lunar Drones Taking Shape at JPL"
+        }
+      ]
+    }
+  ]
+}

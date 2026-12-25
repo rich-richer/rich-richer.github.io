@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-25T13:03:37+08:00",
+  "coverage": {
+    "start": "2026-12-17T23:59:59+08:00",
+    "end": "2026-12-24T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "altman-details-federal-ai-oversight",
+      "title": "奥尔特曼：为联邦 AI 监管提案列出五项原则",
+      "brief": "奥尔特曼建议由美国联邦机构为最强的 AI 系统设定能力上限，并要求开发者在超出上限前提交安全论证。",
+      "summary": "北京时间 12 月 24 日，OpenAI 首席执行官萨姆·奥尔特曼在 X 上列出设立联邦 AI 监管机构的五项原则。上期报道了公司向国会推介这一构想，本次新信息是他公开说明监管范围和核查方式。他建议机构聚焦可能造成灾难性损害的系统，为最强模型设定共同的能力上限，要求开发者在越过上限前提交安全论证（safety case），并允许机构检查研发情况。他也提出兼顾公众获取技术的机会。这五项原则属于行业提案，监管权限仍需由立法明确。",
+      "category": "AI 产业",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "本人首次在这轮呼吁中具体列出主管机构的监管对象、能力门槛和安全论证要求。"
+      },
+      "sources": [
+        {
+          "name": "萨姆·奥尔特曼（X）",
+          "url": "https://x.com/sama/status/2135841878721589325",
+          "publishedAt": "2026-12-23T20:56:00Z"
+        },
+        {
+          "name": "The Next Web",
+          "url": "https://thenextweb.com/news/sam-altman-federal-ai-agency-limit-how-smart",
+          "originalTitle": "Sam Altman wants a US agency to limit how smart AI can be",
+          "publishedAt": "2026-12-24T13:17:00Z"
+        }
+      ]
+    },
+    {
+      "id": "jensen-huang-interim-operating-team",
+      "title": "黄仁勋：披露英伟达临时经营团队安排",
+      "brief": "黄仁勋说，他与董事会设立临时经营团队，用于首席执行官突然无法履职时维持业务。",
+      "summary": "北京时间 12 月 22 日，黄仁勋在《No Priors》访谈中说，他与英伟达董事会制定了临时经营团队（Interim Chief Operating Team）安排。团队在首席执行官突发缺位时负责维持公司日常经营。他还说自己已向管理层和董事会分享书面的接班计划，并解释了为何更愿意培养多名有经验的内部管理者。访谈所讲的安排解决的是交接期间如何运转的问题，当期访谈没有公布下一任首席执行官人选。",
+      "category": "AI 产业",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "本人就管理层接班披露新的应急运行安排，与此前的芯片出口交付措施是不同进展。"
+      },
+      "sources": [
+        {
+          "name": "No Priors 播客",
+          "url": "https://podcasts.apple.com/ca/podcast/a-conversation-with-jensen-huang-rebuilding/id1668002688?i=1000808847691",
+          "originalTitle": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+          "publishedAt": "2026-12-22T11:00:00Z"
+        },
+        {
+          "name": "美联社（The Korea Times 刊载）",
+          "url": "https://www.koreatimes.co.kr/world/20261223/jensen-huang-promises-changes-at-nvidia-will-help-it-keep-better-track-of-where-its-chips-go",
+          "originalTitle": "Jensen Huang promises changes at Nvidia will help it keep better track of where its chips go",
+          "publishedAt": "2026-12-23T02:50:00+09:00"
+        }
+      ]
+    },
+    {
+      "id": "amodei-research-waiting-period-pilot",
+      "title": "阿莫迪：14 天研发等待期有了首轮结果",
+      "brief": "阿莫迪介绍的试行规则允许新模型先参与安全工作。Anthropic 公布了首轮内部用量对比。",
+      "summary": "达里奥·阿莫迪在北京时间 12 月 18 日公开的访谈中介绍，Anthropic 给新前沿模型设置 14 天等待期，暂缓用它增强后续模型的能力，同时保留安全研究用途。Anthropic 12 月 21 日发布首轮试行反馈称，新模型直接用于拟暂停的能力研究约占用量的 0.3%，上一款前沿模型头 14 天的对应比例约为 12%。这组内部统计衡量的是模型用到哪些任务上，不能据此量化总体风险的变化。公司计划继续调整做法。",
+      "category": "AI 产业",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "已有公司内部措施的首轮结果，可以具体比较等待期内的任务用量。"
+      },
+      "sources": [
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "originalTitle": "Piloting a speed limit on AI self-improvement"
+        },
+        {
+          "name": "Engatica（访谈实录摘录）",
+          "url": "https://engatica.com/video/dario-amodei-cleo-abram-interview/",
+          "originalTitle": "Dario Amodei with Cleo Abram: Claude Conjectures, Key Points and Timestamps"
+        }
+      ]
+    },
+    {
+      "id": "elon-musk-spacex-shares-paired-gift",
+      "title": "马斯克：为 920 万个儿童账户配捐股票",
+      "brief": "SpaceX 公布首批股票已入账，约 920 万个已认领儿童账户各获公司和马斯克个人捐赠的股票各一股。",
+      "summary": "美国当地时间 12 月 21 日，SpaceX 公布对儿童投资账户（Trump Accounts）的首批股票捐赠已入账。按公司公告，截至 12 月 17 日已被认领的约 920 万个账户，每个先收到一股 SpaceX A 类普通股，马斯克个人再为每个账户配捐一股。美国政府的项目网站也确认资金账户已收到这批股票。公告把本批次限定为已认领的账户，后续批次按新增认领另行处理。",
+      "category": "AI 产业",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "公司与政府项目分别确认首批已入账，可区分马斯克个人配捐与公司捐赠。"
+      },
+      "sources": [
+        {
+          "name": "SpaceX 投资者公告",
+          "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9.2-Million-American-Children-2026-uB7Rhg_vGQ/default.aspx",
+          "originalTitle": "SpaceX Shares Now in the Hands of 9.2 Million American Children"
+        },
+        {
+          "name": "美国儿童投资账户项目官网",
+          "url": "https://trumpaccounts.gov/news/trump-accounts-receive-spacex-shares-from-elon-musk/",
+          "originalTitle": "Trump Accounts Receive SpaceX Shares Donated by Elon Musk and SpaceX"
+        }
+      ]
+    },
+    {
+      "id": "andrew-ng-trace-act-open-weights",
+      "title": "吴恩达：公开反对 TRACE 法案草案",
+      "brief": "吴恩达担心，要求上传或下载部分模型前登记，会给研究者和开发者增加获取成本。",
+      "summary": "12 月 18 日，吴恩达在个人网站列出的《The Batch》通讯中反对美国众议院的 TRACE Act 草案。他认为，草案会阻碍开放权重（open weights）模型的正当使用，未必有助于提高安全性。美国政府出版局的草案原文显示，拟议登记义务涉及法案定义的受覆盖模型、智能体和工具，并包括由主管部门设定的参数门槛等条件。12 月 9 日提交的文本仍是提案。了解它可能影响哪些模型，需要同时核对草案中的适用定义和后续状态。",
+      "category": "AI 产业",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "将本人对开放模型的政策主张，与国会草案实际规定的适用范围一并呈现。"
+      },
+      "sources": [
+        {
+          "name": "吴恩达个人网站",
+          "url": "https://www.andrewng.org/writing",
+          "originalTitle": "Open Weights Are Under Threat: The proposed TRACE Act would restrict access to open weight models without making AI safer"
+        },
+        {
+          "name": "美国政府出版局（GovInfo）",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11301ih/xhtml/BILLS-119hr11301ih.html",
+          "originalTitle": "H.R. 11301 (Introduced in House)"
+        }
+      ]
+    },
+    {
+      "id": "fei-fei-li-shares-ai-forecast-for-educators",
+      "title": "李飞飞：建议教育工作者读一篇 AI 预测",
+      "brief": "李飞飞公开推荐教育工作者阅读 Elad Gil 的文章。关于 2027 年的预测由原作者提出。",
+      "summary": "北京时间 12 月 19 日，李飞飞回复投资人埃拉德·吉尔（Elad Gil）的 X 长文，建议教育工作者阅读。吉尔认为不同团队接触和使用前沿工具的程度相差很大，并在文中预测 2027 年 AI 工具与相关业务会加速变化。李飞飞在这条回复里仅明确了她推荐阅读的对象，没有提出自己的增长估算。适合教育工作者继续追问的是，学校采用 AI 的速度能否与课程设计及教学评估同步。",
+      "category": "AI 产业",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "本人回复明确面向教育工作者，可区分她的推荐与投资人文章中的预测。"
+      },
+      "sources": [
+        {
+          "name": "李飞飞（X）",
+          "url": "https://x.com/drfeifei/status/2133958135274766414",
+          "publishedAt": "2026-12-18T16:10:00Z"
+        },
+        {
+          "name": "埃拉德·吉尔个人博客",
+          "url": "https://blog.eladgil.com/p/ai-10x-in-2027",
+          "originalTitle": "AI 10X in 2027"
+        }
+      ]
+    },
+    {
+      "id": "buffett-estate-berkshire-dec21-ownership-filing",
+      "title": "巴菲特：遗产代表申报伯克希尔持股",
+      "brief": "巴菲特遗产代表披露，所管理的伯克希尔股份对应公司约 29.6% 的合计投票权。",
+      "summary": "北京时间 12 月 22 日，美国证券交易委员会（SEC）接收了巴菲特遗产代表提交的持股申报修正案。文件列明，相关代表管理 182,140 股伯克希尔 A 类股和 1,162 股 B 类股，合计约占公司全部投票权的 29.6%，占经济权益的 12.9%。代表在遗产管理期间以受托身份行使相应权利。投票权和经济权益采用不同分母，读者可以对照这两个比例理解公司的股权安排。",
+      "category": "金融与加密",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "申报明确披露巴菲特遗产管理中的股份类别、投票权和经济权益。"
+      },
+      "sources": [
+        {
+          "name": "美国证券交易委员会（SEC）",
+          "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526505717/xslSCHEDULE_13D_X02/primary_doc.xml",
+          "originalTitle": "Schedule 13D/A — Berkshire Hathaway Inc.",
+          "publishedAt": "2026-12-21T17:25:56-05:00"
+        },
+        {
+          "name": "SEC EDGAR 申报索引",
+          "url": "https://www.sec.gov/Archives/edgar/data/1067983/000119312526505717/0001193125-26-505717-index.htm",
+          "originalTitle": "EDGAR Filing Documents for 0001193125-26-505717",
+          "publishedAt": "2026-12-21T17:25:56-05:00"
+        }
+      ]
+    },
+    {
+      "id": "justin-sun-world-liberty-state-court",
+      "title": "孙宇晨：称与 WLFI 的诉讼将在州法院继续",
+      "brief": "孙宇晨称已向加州州法院提交新案。联邦案双方此前共同请求在保留另行起诉权的情况下撤案。",
+      "summary": "12 月 20 日，孙宇晨公开表示，与 World Liberty Financial 的争议将在加州州法院继续。他说已于当地时间 12 月 9 日向旧金山高等法院提出新诉讼。美国联邦法院公开文件显示，双方 12 月 17 日提交共同文件，请求在保留再诉权的情况下撤回联邦案，并约定在拟议命令生效后支付部分程序费用。两项进展涉及诉讼程序；提交记录和当事人陈述无法证明任何一方的实体主张成立。",
+      "category": "金融与加密",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "以联邦联合文件和本人公开表态厘清两个程序的关系。"
+      },
+      "sources": [
+        {
+          "name": "Crypto.news（引述孙宇晨公开声明）",
+          "url": "https://crypto.news/justin-sun-wlfi-lawsuit-california-state-court/",
+          "originalTitle": "Justin Sun refiles WLFI lawsuit in California after $36K legal fee agreement"
+        },
+        {
+          "name": "美国加州北区联邦地区法院案卷（RECAP）",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.cand.468319/gov.uscourts.cand.468319.80.0.pdf",
+          "originalTitle": "Stipulation and [Proposed] Order — 3:26-cv-03360-JD, Doc 80"
+        }
+      ]
+    }
+  ]
+}

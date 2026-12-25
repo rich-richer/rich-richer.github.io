@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-25T13:04:48+08:00",
+  "coverage": {
+    "start": "2026-12-21T00:00:00+08:00",
+    "end": "2026-12-24T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "dec24-firm-power-and-flexible-load",
+      "title": "今日导读：算力用电转向可核验的容量与负荷",
+      "brief": "容量拍卖、灵活负荷与小时绿电交易分别回答可获得多少电、何时能用电、用的是什么电。",
+      "summary": "今日主线：用容量、负荷与时段衡量电力。\n导读：\n① 美国PJM的2029/2030交付年度拍卖后仍缺1.6313万兆瓦可靠容量，出清价触及监管上限。\n② 得州发布临时程序，纳入备用发电可覆盖至少50%负荷的特定大用户，公告发布时尚未识别出适用客户。\n③ 国家发展改革委、国家数据局公开发改数据〔2026〕1801号文件，提出统筹算力绿电需求和新能源消纳。\n④ 辽宁首笔小时级绿电双边交易成交730万千瓦时，合同按小时匹配供用电。\n今日一句话：区域电力竞争力既取决于高峰能兑现多少容量，也取决于绿电消费能否按时段核证。",
+      "category": "今日导读",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "汇总海外容量、中国算电政策与辽宁绿电市场的三条核心线索。"
+      },
+      "sources": [
+        {
+          "name": "PJM容量竞拍正文",
+          "url": "https://rich-richer.github.io/p/compute-intel/?date=2026-12-24#pjm-capacity-2029-2030-shortfall"
+        },
+        {
+          "name": "两部门服务业通知正文",
+          "url": "https://rich-richer.github.io/p/compute-intel/?date=2026-12-24#ndrc-nda-green-computing-service"
+        },
+        {
+          "name": "辽宁小时级绿电交易正文",
+          "url": "https://rich-richer.github.io/p/compute-intel/?date=2026-12-24#liaoning-hourly-green-power-first-trade"
+        }
+      ]
+    },
+    {
+      "id": "pjm-capacity-2029-2030-shortfall",
+      "title": "PJM拍卖后可靠容量仍缺1.63万兆瓦",
+      "brief": "PJM公布2029/2030容量拍卖结果，可靠容量仍缺约1.63万兆瓦。意义：约束出现在高峰可用容量。",
+      "summary": "美国区域电网运营商PJM于美东时间12月22日公布2029/2030交付年度基础剩余拍卖（Base Residual Auction）结果。拍卖获得131,466兆瓦以可靠性折算口径计量的容量，含需求响应；计入拍卖外已承诺容量后，距离系统可靠性要求仍差16,313兆瓦。区域容量价格触及联邦监管核准的上限。PJM将缺口归因于多项因素，包括数据中心推高部分用电预测、投标资源减少、容量折算变化以及限价下的供给约束。PJM称「这意味着该区域取得的容量不足以维持原定的电力短缺防护水平」。正常条件下仍预计能满足需求，实际备用水平要到交付附近才能确认。\n关键数字：16,313兆瓦（可靠性要求缺口）｜337.83美元/兆瓦·日（出清价格）｜8.0%（全区实际备用率，目标20.4%）。\n意义：容量拍卖提前暴露的是系统在紧张时段的保障能力，全年发多少电不足以回答这个问题。辽宁等拥有风光资源和工业电网基础的区域，可供算力负荷比较的是接入节点在高峰时段的可靠容量、备用来源与可调节负荷的兑现程度。用同一时段口径衡量这些量，才能看清新增负荷对区域电网的实际影响。\nEN: This means the region has secured less capacity than is needed to maintain its established level of protection against electricity supply shortages.",
+      "category": "海外",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "选题优先级3，电网官方拍卖首次给出本交付年度短缺规模及容量价格。"
+      },
+      "sources": [
+        {
+          "name": "PJM Inside Lines",
+          "url": "https://insidelines.pjm.com/pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply/",
+          "originalTitle": "PJM Capacity Auction Underscores Urgent Need for New Electricity Supply",
+          "publishedAt": "2026-12-22T16:05:59-05:00"
+        },
+        {
+          "name": "PJM拍卖报告",
+          "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf",
+          "originalTitle": "2029/2030 Base Residual Auction Report"
+        }
+      ]
+    },
+    {
+      "id": "ndrc-nda-green-computing-service",
+      "title": "两部门提出统筹算力绿电需求和新能源消纳",
+      "brief": "两部门公开服务业数据行动通知，提出攻关柔性负荷调度和绿电直连。意义：用电与消纳须共同规划。",
+      "summary": "国家发展改革委、国家数据局于12月23日公开《关于开展数据赋能服务业扩能提质行动的通知》（发改数据〔2026〕1801号），文件落款12月9日。第5项提出统筹算力设施的绿电需求与新能源消纳，推进柔性负荷调度、绿电直连相关技术与标准，并完善绿电、绿证交易机制。该项也部署建设排放和产品碳足迹因子数据库。第15项另提出推进数据基础设施建设运营，加强全国一体化算力监测调度，并支持服务业建设可信数据空间。这份文件列出行动方向，单个项目可采用的接入条件、调度规则和交易结算仍以配套制度和批复为准。\n关键数字：1801号（文号）｜第5项（节能环保与算电协同）｜第15项（数据流通和算力监测）。\n意义：算力设施的电力采购正进入更细的时空范围，绿证和物理用电也有各自的核验口径。辽宁同时有工业负荷、风光电源与已开始探索的小时级绿电交易，能否形成可复制的做法，取决于机房负荷可转移程度、发用电量的时段匹配和接入节点限制。把几种口径分清，能更准确衡量绿色算力对区域消纳的贡献。",
+      "category": "中国",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "选题优先级1，中央部门公开正式文件，明确算力绿电协调及相关技术标准。"
+      },
+      "sources": [
+        {
+          "name": "国家发展改革委",
+          "url": "https://www.ndrc.gov.cn/xwdt/tzgg/202612/t20261223_1410784.html",
+          "publishedAt": "2026-12-23T08:47:53+08:00"
+        },
+        {
+          "name": "国家数据局政策解读",
+          "url": "https://www.nda.gov.cn/sjj/zwgk/ytdd/1223/20261223214750466389649_pc.html"
+        }
+      ]
+    },
+    {
+      "id": "amazon-vistra-beaver-valley",
+      "title": "亚马逊签宾州核电长协并支持新堆论证",
+      "brief": "亚马逊签20年协议采购宾州现有核电，并资助新堆论证。意义：现有容量和新增产能的时间表不同。",
+      "summary": "亚马逊、Vistra和X-energy于当地12月21日公布美国宾夕法尼亚州比弗谷（Beaver Valley）核电站两组协议。亚马逊已签20年购电协议，对应两台现有反应堆合计1,872兆瓦的容量。Vistra与X-energy启动联合开发，提出在原址建设12台Xe-100小型模块化反应堆（SMR），目标新增960兆瓦。亚马逊提供项目开发资金，可行性确定后将签署新设施的长期购电协议。三方公告说，「两处设施所发电力将流入PJM电网，服务所有用户」。新堆目前处于论证阶段，投资决定、许可和建设仍待推进，现有机组购电协议属于另一份合同。\n关键数字：20年（现有机组购电协议）｜1,872兆瓦（现有容量）｜960兆瓦（新项目目标）。\n意义：大型负荷的长期需求可以支撑存量电源持续运营，也能为新电源开发提供确定性更高的购电方。这两种安排的交付条件各不相同。对有存量工业电网和新能源建设空间的地区，已运营电源、拟建设容量和电网可接入容量应分别核算。只有交付时点和电网接入均可核实，电源资源才能进入算力供电安排。\nEN: “the electricity generated from both facilities will flow into the PJM grid for all users.”",
+      "category": "海外",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "选题优先级2，头部云服务商在同一站址将存量购电与新增电源开发分开签署。"
+      },
+      "sources": [
+        {
+          "name": "Vistra公告",
+          "url": "https://investor.vistracorp.com/sec-filings/all-sec-filings/content/0001140361-26-048913/ef20088225_ex99-1.htm",
+          "originalTitle": "Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM"
+        },
+        {
+          "name": "Amazon公告",
+          "url": "https://www.aboutamazon.com/news/sustainability/amazon-renewable-energy-updates?p=amazon-backs-new-and-existing-nuclear-plants-for-more-carbon-free-power-in-western-pennsylvania",
+          "originalTitle": "Amazon backs new and existing nuclear plants for more carbon-free power in western Pennsylvania"
+        }
+      ]
+    },
+    {
+      "id": "ercot-interim-backup-supported-curtailment",
+      "title": "得州公布有备用电源大负荷临时削减程序",
+      "brief": "得州提出电网紧张时对特定后备电源大用户限电的临时程序。意义：备用能力可能影响负荷调度。",
+      "summary": "得州电力可靠性委员会（ERCOT）在当地12月22日发布市场通告M-A122226-01，说明在部分大型客户具备足够备用发电能力时，可在电网进入特定紧急状态且相关市场服务已调用后，按临时机制安排其从电网降负荷。适用标准之一是备用发电能支撑至少一半负荷，公告发布时尚未识别出符合标准的客户。通知给出的完全削减时限从调度指令发给输电运营商时起算。通告将该过程定位为正式协议修订前的安排，并说「ERCOT尚未识别出符合第37.0561(e)条备用电源标准的大负荷客户」。后续的正式协议仍需走征询和修订。\n关键数字：50%（备用发电覆盖门槛）｜30分钟（完全削减时限）｜2027年1月13日（研讨会日期）。\n意义：备用电源为机房提供持续运营保障，也可能成为区域电网配置应急调节资源时的判断条件。不同节点的负荷响应能力，取决于设备可用性、能维持多久及切换后的运行约束。对工业负荷和算力负荷并存的区域，明确哪一部分用电可在何时调整，有助于区分装机容量、合同可调容量和调度实际能够调用的容量。\nEN: “ERCOT has not yet identified any Large Load customers that meet the backup generation criteria for curtailment under section 37.0561(e)”",
+      "category": "海外",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "选题优先级1，得州电网运营商公开临时执行通知，明确适用范围及过渡安排。"
+      },
+      "sources": [
+        {
+          "name": "ERCOT市场通告",
+          "url": "https://www.ercot.com/services/comm/mkt_notices/M-A122226-01",
+          "originalTitle": "Interim Backup-Supported Curtailable Loads (BSCL) Curtailment Plan",
+          "publishedAt": "2026-12-22T12:32:00-06:00"
+        }
+      ]
+    },
+    {
+      "id": "sgcc-grid-compute-22-measures",
+      "title": "国家电网印发22项算电协同举措",
+      "brief": "国家电网提出7方面22项举措，涵盖规划、接电和绿电需求。意义：算力发展需衔接电网服务流程。",
+      "summary": "据人民财讯12月23日转述国家电网消息，国家电网近日印发服务算电协同发展工作举措，从7方面提出22项安排。公开报道提到统筹新型电网与算力网的规划建设和调度运行，优化算力用户接电服务，保障算力中心涉网安全，推动算电协同市场机制建设，并服务算力设施的高比例绿电需求。报道没有披露22项措施的完整文本、各地配套时间表或具体电价。各地接电与交易办理仍要按实际规则，公开原文未逐项核到的措施不单列。此次动作由电网企业发布，报道聚焦其规划、接网及服务职责。绿电消纳比例与机房所在节点及交易安排相关。\n关键数字：7方面（举措范围）｜22项（措施数量）。\n意义：算力项目从规划进入运营，需要同时对齐机房建设、变电及线路投运、接网安全审查和购电合同。辽宁的产业园区与存量工业变电设施可为多种用电安排提供基础，区域能力仍需以可承诺容量和配套工期衡量。跨环节协同的价值，在于让项目更早识别配套工程与电力市场规则对实际投运日期的约束。",
+      "category": "中国",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "选题优先级2，电网运营企业明确算力服务安排，报道给出范围和总数。"
+      },
+      "sources": [
+        {
+          "name": "人民财讯（转述国家电网）",
+          "url": "https://stcn.com/article/detail/4393721.html",
+          "publishedAt": "2026-12-23T22:37:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "xinjiang-dashixia-hydro-complete",
+      "title": "新疆大石峡水电工程全面投产",
+      "brief": "大石峡最后一台机组通过验收，75万千瓦水电工程全面投产。意义：电源价值包括可调出力。",
+      "summary": "12月22日，新疆大石峡水利枢纽最后一台机组通过验收，工程全面建成，正式并网投入运营。中国水利网站12月24日披露，工程位于阿克苏地区的库玛拉克河峡谷，安装3台单机25万千瓦的混流式水轮发电机组，总装机75万千瓦，承担南疆四地州的电力调峰任务。工程还兼顾供水、防洪和流域生态输水，预计年均发电18.93亿千瓦时。工程年均发电量属于运行预期，短期可调出力还受可用水量、综合调度安排和电网条件影响。自治区水利厅9月曾公布首批机组发电，此次公开的是全站机组投入运营。\n关键数字：75万千瓦（总装机）｜3台（机组数）｜18.93亿千瓦时（预计年均发电量）。\n意义：评估水电等灵活资源时，同时核算平均发电量与紧张时段可用功率，才能看清它能服务多少高可靠性负荷。辽宁的抽蓄与新型储能也有类似的容量、时长和补能边界。不同资源的调节方式各异，但以可调用容量、持续时间和电网可达性衡量价值，能让区域电力方案在相同的保供标准下比较。",
+      "category": "中国",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "选题优先级2，规模明确的调峰电源新增投运，工程节点可核验。"
+      },
+      "sources": [
+        {
+          "name": "中国水利网站",
+          "url": "https://www.chinawater.com.cn/gc/202612/t20261224_1075723.html"
+        },
+        {
+          "name": "新疆维吾尔自治区水利厅（首批机组）",
+          "url": "https://slt.xinjiang.gov.cn/xjslt/c114425/202609/4ff959fe4527451887f1a88d7ea6fc3c.shtml"
+        }
+      ]
+    },
+    {
+      "id": "liaoning-hourly-green-power-first-trade",
+      "title": "辽宁首笔小时级绿电交易成交730万度",
+      "brief": "辽宁首笔小时级绿电直接双边交易成交730万千瓦时。意义：绿电消费证据开始细化到小时。",
+      "summary": "据《中国电力报》12月17日报道，辽宁于12月10日完成首笔小时级绿电交易，成交绿电量730万千瓦时。《辽宁日报》12月19日独立报道该笔交易属于直接双边交易，由企业用电与电厂发电按小时匹配。国网辽宁电力为交易品种起草实施细则，涉及交易组织、合同匹配、环境价值结算及溯源。辽宁电力交易中心受访负责人表示，计划常态化开展该品种。首笔成交规模是合同交易电量，个别用户在任一小时能够核证的消费量仍需结合对应合同、发电曲线、用电记录和结算资料核算；不同出口市场的认可要求也需分别核查。\n关键数字：730万千瓦时（首笔成交量）｜1小时（匹配粒度）｜12月10日（交易完成）。\n意义：绿电采购的核验证据从按较长周期汇总，拓展到明确哪一个小时发电和用电。对辽宁的出口制造企业和具备调度弹性的算力负荷，用电峰谷时段与本地新能源出力能否重合，影响可核证的绿电比例。交易制度、可核查的计量数据和企业可调整的用电时段结合起来，才能把可再生电源转化为可证明的消费价值。",
+      "category": "辽宁",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "选题优先级4，辽宁新增交易品种，具有成交量和清晰的时段匹配机制。"
+      },
+      "sources": [
+        {
+          "name": "中国电力报（中国能源新闻网）",
+          "url": "https://www.cpnn.com.cn/news/dfny/202612/t20261217_1933680.html",
+          "publishedAt": "2026-12-17T10:28:00+08:00"
+        },
+        {
+          "name": "辽宁日报（北国网）",
+          "url": "https://news.lnd.com.cn/system/2026/12/19/030588831.shtml",
+          "publishedAt": "2026-12-19T08:48:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "yingkou-units-proposed-emergency-reserve",
+      "title": "营口电厂两台机组拟转为应急备用",
+      "brief": "辽宁公示拟将营口电厂1、2号机组转为应急备用。意义：常规出力与紧急保供容量需分别核算。",
+      "summary": "12月22日，辽宁省发展改革委公开方案，拟将华能国际电力股份有限公司营口电厂1、2号机组转为应急备用电源，公示到12月28日，共5个工作日。华能国际公开的电厂资料显示，1、2号机组属于一期工程，单台320兆瓦，合计640兆瓦。厂址在营口市鲅鱼圈区。公示所涉对象是这两台存量机组，其他机组不在这次公开拟调整的范围。公示未公布两台机组的启用条件、可用容量、调度规则、燃料保障或切换日期，后续执行仍要以正式安排和调度要求为准。设备铭牌合计规模只描述其装机。\n关键数字：2台（拟调整机组）｜640兆瓦（合计装机）｜5个工作日（公示期）。\n意义：应急备用制度赋予部分存量机组不同的运行角色。区域电力资源盘点因此需要把经常可用的市场出力和只有特定条件下可调用的备用容量分开。辽宁工业负荷与新增电气化需求并存，既要关注持续用电的供给来源，也要以实际启机时间、可用燃料和调用条件衡量保供弹性，避免用总装机推算全年可用电量。",
+      "category": "辽宁",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "选题优先级4，辽宁公开新增储备容量安排，两个存量机组及公示边界可核验。"
+      },
+      "sources": [
+        {
+          "name": "辽宁省发展改革委",
+          "url": "https://fgw.ln.gov.cn/fgw/index/wsgs/2026122217042916887/index.shtml"
+        },
+        {
+          "name": "华能国际营口电厂资料",
+          "url": "https://www.hpi.com.cn/Pages/Subsidiarydetail.aspx?SubID=ad3cb0c6-8cbf-4359-81e9-62b9a442e873"
+        }
+      ]
+    },
+    {
+      "id": "liaoning-clean-capacity-storage-dec24",
+      "title": "辽宁前11月末清洁能源装机占57.7%",
+      "brief": "《人民日报》披露辽宁清洁能源装机占比57.7%，并报道大连液流储能。意义：装机与消纳需分开看。",
+      "summary": "《人民日报》12月24日报道，辽宁清洁能源装机截至11月底占全省装机57.7%。这是发电设备的容量结构指标。作为参照，本刊12月21日采用省统计局另一口径，显示前11月规上工业清洁能源发电占比44.8%，两项统计一个看设备容量，一个看实际发电量，覆盖口径也不同。该报同时介绍大连融科储能的钒液流电池生产及电解液回收，报道给出的循环寿命超过2.5万次，未公布该数字对应的统一测试工况。该数值可作为技术路线线索，具体项目设备的性能和质保还需查验交付文件。\n关键数字：57.7%（清洁能源装机占比）｜超过2.5万次（报道所引电池循环寿命）。\n意义：清洁装机比例提高，使得区域电网更需要可持续地匹配负荷和新能源出力。液流等长时储能路线可对照充放电时长、往返效率、可用功率和运行成本评估，在不同节点的价值可能不同。辽宁同时具备相关设备制造与电力应用场景，能否把制造优势转化为系统调节能力，仍要看示范项目的实际运行数据和交易收入。",
+      "category": "辽宁",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "选题优先级4，省内年度装机结构披露并结合本地储能供应链案例。"
+      },
+      "sources": [
+        {
+          "name": "人民日报",
+          "url": "https://paper.people.com.cn/rmrb/pc/content/202612/24/content_30199299.html"
+        },
+        {
+          "name": "辽宁省统计局（国内发电量口径）",
+          "url": "https://tjj.ln.gov.cn/tjj/tjsj/sjfb/sqzx/2026121609032677533/index.shtml"
+        }
+      ]
+    }
+  ]
+}

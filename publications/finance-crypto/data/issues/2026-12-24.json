@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-25T13:01:35+08:00",
+  "coverage": {
+    "start": "2026-12-21T23:59:59+08:00",
+    "end": "2026-12-24T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "us-november-2026-pce-inflation",
+      "title": "美国11月PCE物价同比上涨3.8%",
+      "brief": "美国11月总体物价同比涨3.8%，核心物价涨3.4%。看通胀变化时要区分同比和环比。",
+      "summary": "本刊仅供学习，不构成投资建议；投资有风险。本期主线：美国11月通胀仍高于3%，美股在节前最后一个完整交易日反弹。北京时间12月23日21:30，美国经济分析局（BEA）公布，11月个人消费支出价格指数（PCE价格指数）同比上涨3.8%、环比上涨0.1%。剔除食品和能源后，核心指数同比上涨3.4%、环比上涨0.2%。同比看过去12个月的变化，环比看相邻两个月。两组数据可以同时成立，也不能单独用来判断下一次利率决议。",
+      "category": "金融要闻",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "用同一份原始报告拆开总体、核心、同比和环比四个读数。"
+      },
+      "sources": [
+        {
+          "name": "美国经济分析局",
+          "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+          "originalTitle": "Personal Income and Outlays, November 2026",
+          "publishedAt": "2026-12-23T08:30:00-05:00"
+        },
+        {
+          "name": "美联社",
+          "url": "https://apnews.com/article/e391baec6e3ee0bff2bbeaaaa1f896dd",
+          "originalTitle": "How major US stock indexes fared Wednesday 12/23/2026"
+        }
+      ]
+    },
+    {
+      "id": "us-etfs-dec-23-closes",
+      "title": "美股ETF单日回升，QQQ区间仍小跌",
+      "brief": "截至截稿最近的美股收盘，SPY、QQQ、VTI同涨。与上一期采用的收盘价比较，三者表现分化。",
+      "summary": "美东12月23日16:00（北京时间12月24日05:00）收盘，三只交易型开放式指数基金（ETF）SPY、QQQ、VTI分别报734.44、677.26、362.11美元，日涨0.79%、1.21%、0.83%。与上一期采用的美东12月18日收盘相比，三只分别涨0.97%、跌0.09%、涨0.64%。当天美股回升，芯片股反弹。涨跌按未复权收盘价计算，未计现金分配。美东24日半日市在北京时间25日02:00收盘，超出截稿线。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "把单日反弹和跨期表现分开，并注明跨时区的收盘界线。"
+      },
+      "sources": [
+        {
+          "name": "Stock Analysis·SPY",
+          "url": "https://stockanalysis.com/etf/spy/history/",
+          "originalTitle": "SPY Historical Stock Price Data"
+        },
+        {
+          "name": "Stock Analysis·QQQ",
+          "url": "https://stockanalysis.com/etf/qqq/history/",
+          "originalTitle": "QQQ Historical Stock Price Data"
+        },
+        {
+          "name": "Stock Analysis·VTI",
+          "url": "https://stockanalysis.com/etf/vti/history/",
+          "originalTitle": "VTI Historical Stock Price Data"
+        },
+        {
+          "name": "Kiplinger",
+          "url": "https://www.kiplinger.com/investing/stocks/stocks-post-healthy-gains-as-risk-appetite-returns-stock-market-today",
+          "originalTitle": "Stocks Post Healthy Gains as Risk Appetite Returns: Stock Market Today",
+          "publishedAt": "2026-12-23T21:07:02Z"
+        }
+      ]
+    },
+    {
+      "id": "cn-hk-dec-24-closes",
+      "title": "沪深小幅收高，恒指半日涨0.46%",
+      "brief": "12月24日沪指、深成指和恒指均收高。与上期收盘相比，沪深两指仍下跌，恒指上涨。",
+      "summary": "北京时间12月24日收盘，上证指数报3,583.72点，涨0.14%。深证成指报10,478.06点，涨0.39%。香港证券市场平安夜只交易上午半天，恒生指数收报22,697.41点，涨0.46%。较上期采用的12月21日收盘，沪指跌1.12%，深成指跌3.28%，恒指涨2.17%。港股半日市的成交额只覆盖上午，和全日市比较时需先对齐交易时段。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "给出统一基准的跨期涨跌，提醒半日交易对成交额比较的影响。"
+      },
+      "sources": [
+        {
+          "name": "东方财富",
+          "url": "https://fund.eastmoney.com/a/202612243963362535.html"
+        },
+        {
+          "name": "每日经济新闻",
+          "url": "https://www.nbd.com.cn/articles/2026-12-24/4686289.html",
+          "publishedAt": "2026-12-24T13:12:03+08:00"
+        },
+        {
+          "name": "光大期货·12月21日收盘数据",
+          "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/851341242040/index.phtml"
+        },
+        {
+          "name": "智通财经·12月21日港股收盘",
+          "url": "https://cn.investing.com/news/stock-market-news/article-3722570"
+        }
+      ]
+    },
+    {
+      "id": "digital-assets-dec-24-utc-snapshot",
+      "title": "比特币同刻样本涨，以太币跌",
+      "brief": "12月24日08:00，比特币约4.70万美元，以太币约1,524美元。与21日同刻相比一涨一跌。",
+      "summary": "北京时间12月24日08:00，CoinGecko历史快照显示，比特币（BTC）美元汇总价约47,005.33美元，以太币（ETH）约1,524.40美元。以上一期采用的北京时间12月21日08:00为基准，分别涨1.27%和跌1.06%。两端都使用协调世界时（UTC）00:00的汇总数据。盘中存在其他高位和低位，跨期涨跌只比较这两个时点，汇总价也可能与单个交易场所报价不同。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "沿用上一期固定钟点与同一数据源，保留跨期可比性。"
+      },
+      "sources": [
+        {
+          "name": "CoinGecko·24日比特币历史快照",
+          "url": "https://api.coingecko.com/api/v3/coins/bitcoin/history?date=24-12-2026&localization=false"
+        },
+        {
+          "name": "CoinGecko·24日以太币历史快照",
+          "url": "https://api.coingecko.com/api/v3/coins/ethereum/history?date=24-12-2026&localization=false"
+        },
+        {
+          "name": "CoinGecko·21日比特币历史快照",
+          "url": "https://api.coingecko.com/api/v3/coins/bitcoin/history?date=21-12-2026&localization=false"
+        },
+        {
+          "name": "CoinGecko·21日以太币历史快照",
+          "url": "https://api.coingecko.com/api/v3/coins/ethereum/history?date=21-12-2026&localization=false"
+        }
+      ]
+    },
+    {
+      "id": "payward-first-xpo-virgo-abra",
+      "title": "Payward公布首批未上市股权代币项目",
+      "brief": "Payward公布Virgo与Abra为xPO首批项目。平台说明，代币持有者不直接拥有股票或投票权。",
+      "summary": "12月22日，Kraken母公司Payward公布Virgo和Abra为xPO首批拟参与企业。该安排拟以有股份支持的代币向符合资格的投资者融资，两项发行预计于2027年1月启动。Kraken说明，代币持有人不直接拥有股份，也没有投票权。未来能否交易仍受具体地区的监管要求和可用流动性影响。看到「股份支持」时，先看谁持有股份、代币提供什么权利，再判断产品和直接持股有何差别。",
+      "category": "数字货币与区块链",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "用首批项目的发行安排区分代币持有人权利与股东权利。"
+      },
+      "sources": [
+        {
+          "name": "Payward",
+          "url": "https://www.payward.com/press-release/payward-virgo-abra-xpo",
+          "originalTitle": "Payward Unveils Virgo and Abra As Inaugural Companies to Raise Capital Through xPO"
+        },
+        {
+          "name": "Kraken",
+          "url": "https://blog.kraken.com/product/xstocks/first-xpos-coming-soon-virgo-and-abra",
+          "originalTitle": "First xPOs coming soon: Virgo and Abra"
+        }
+      ]
+    },
+    {
+      "id": "money-lesson-rates-bonds-central-bank",
+      "title": "一词一课：利率怎样影响旧债券",
+      "brief": "市场利率上升时，旧债券的固定票息相对吸引力减弱。央行利率和每只债券的收益率需要分开看。",
+      "summary": "固定利率债券（fixed-rate bond）按约定付息。想象甲乙两张欠条期限与信用条件相同，甲每年付3元，新发的乙每年付4元。甲的持有人若想转售，往往需要降价。央行政策利率可影响融资条件；本期美国公布的通胀数据，是市场调整利率预期时会看的信息之一。常见误区是把债券市价下跌当成票息改变。小练习：其他条件不变，市场利率上升时，旧固定利率债券市价一般怎样变？A. 上升。B. 下降。C. 不变。答案B，新旧债券的付息差异会反映在价格上。",
+      "category": "一词一课",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "按课程接续利率与债券，用生活情景拆开票息、价格和政策利率。"
+      },
+      "sources": [
+        {
+          "name": "美国证监会投资者教育网站",
+          "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-86",
+          "originalTitle": "Investor Bulletin: Fixed Income Investments — When Interest Rates Go Up, Prices of Fixed-Rate Bonds Fall"
+        }
+      ]
+    },
+    {
+      "id": "news-reading-us-q3-gdp-third-estimate",
+      "title": "新闻怎么读：GDP增速未变，什么变了",
+      "brief": "美国三季度实际GDP第三次估计维持年化增长4.3%。读者可以追问增速口径、估计版本和分项变化。",
+      "summary": "美国经济分析局12月23日发布的第三次估计显示，三季度实际国内生产总值（GDP）年化增长4.3%，和第二次估计相同。投资、出口上修，消费支出下修，进口也被下修。阅读时追问三件事：标题写的是环比年化还是同比？这次是首发还是修订？总数下的分项往哪个方向变？结论是，总增速没有变动，细项仍可能修订。比较数据时应先对齐统计口径和版本。",
+      "category": "新闻怎么读",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用真实修订示范如何对齐数据口径并阅读分项。"
+      },
+      "sources": [
+        {
+          "name": "美国经济分析局",
+          "url": "https://www.bea.gov/sites/default/files/2026-12/gdp3q26-3rd.pdf#page=1",
+          "originalTitle": "GDP (Third Estimate), Industries, Corporate Profits, State GDP, and State Personal Income, 3rd Quarter 2026",
+          "publishedAt": "2026-12-23T08:30:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "christmas-2026-hk-nyse-market-holidays",
+      "title": "财经日历：12月25日纽约与香港股市休市",
+      "brief": "12月25日纽约证券交易所与香港证券市场休市。查看前一日的行情时留意两地半日市。",
+      "summary": "12月25日为圣诞节，香港证券市场按香港交易所日历休市，纽约证券交易所按美东当地日历休市。港股平安夜无下午交易，美股平安夜提前至美东13:00收盘，对应北京时间12月25日02:00。北京时间25日凌晨仍可看到美东24日那场交易结束，当晚原本对应美东25日的常规交易则不举行。查行情先看市场时区和标注的交易日。",
+      "category": "财经日历",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "帮助读者按当地交易日期识别休市和跨午夜行情。"
+      },
+      "sources": [
+        {
+          "name": "纽约证券交易所",
+          "url": "https://www.nyse.com/trade/hours-calendars",
+          "originalTitle": "Holidays & Trading Hours"
+        },
+        {
+          "name": "香港交易所·假期表",
+          "url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2025/ce_SEHK_CT_075_2025.pdf",
+          "originalTitle": "Hong Kong Securities Market Holiday Schedule for Year 2026"
+        }
+      ]
+    }
+  ]
+}

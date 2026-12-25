@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-25T13:02:39+08:00",
+  "coverage": {
+    "start": "2026-12-21T23:59:59+08:00",
+    "end": "2026-12-24T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "claude-56-one-chart-comparison",
+      "title": "Claude 5.6 值得用一张图表实测吗",
+      "brief": "Claude 更新两档模型。切入：让免费版和付费版读同一张图，看谁漏掉关键信息。",
+      "summary": "Claude 5.6 上线，免费版默认采用 Sonnet 5.6。12 月 25 日约 13:00（北京时间）核对 Hacker News，发布讨论有 1292 points、1396 comments，为补发时读数。切入一（B站长视频）：用同一图表盲测两档模型的漏读。切入二（小红书图文）：把核对坐标轴、单位、来源做成三步清单。",
+      "category": "海外",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "免费观众也能复现，视频可以靠具体误读做出对比。"
+      },
+      "sources": [
+        {
+          "name": "本站·双语每日新闻（完整报道）",
+          "url": "https://rich-richer.github.io/p/daily-news/?date=2026-12-24#claude-opus-sonnet-56-release"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50995718",
+          "originalTitle": "Opus 5.6 and Sonnet 5.6",
+          "publishedAt": "2026-12-22T03:36:02+08:00"
+        },
+        {
+          "name": "Anthropic",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "originalTitle": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6"
+        }
+      ]
+    },
+    {
+      "id": "antigravity-phone-code-review-test",
+      "title": "在地铁上能审完一次代码修改吗",
+      "brief": "谷歌把任务审核带到手机。切入：用一个测试项目实拍从通知到批准要花多久。",
+      "summary": "Antigravity 手机端支持检查任务进度和改动。12 月 25 日约 13:00（北京时间）核对 Hacker News，相关讨论有 548 points、180 comments，为补发时读数。切入一（抖音短视频）：录屏演示只看通知能否定位待审核改动。切入二（B站长视频）：一台电脑做配对，一次云端运行，分别测断开电脑后的状态。",
+      "category": "海外",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "能用相同任务对比两种运行方式，解决手机派活的具体疑问。"
+      },
+      "sources": [
+        {
+          "name": "本站·双语每日新闻（完整报道）",
+          "url": "https://rich-richer.github.io/p/daily-news/?date=2026-12-24#antigravity-mobile-app"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=50994007",
+          "originalTitle": "Google Antigravity on Android and iOS",
+          "publishedAt": "2026-12-22T01:48:14+08:00"
+        },
+        {
+          "name": "Google Antigravity",
+          "url": "https://antigravity.google/blog/antigravity-mobile/",
+          "originalTitle": "Introducing Google Antigravity on Android and iOS"
+        }
+      ]
+    },
+    {
+      "id": "fuel-price-tonne-versus-litre",
+      "title": "油价每吨下调怎样换算到一箱油",
+      "brief": "12 月 24 日晚成品油调价。切入：同看两城公告，算一箱油少花多少。",
+      "summary": "国内标准品汽、柴油价格下调。12 月 24 日 23:38（北京时间）的公开存档显示，抖音话题「今晚24时油价将下调」列第 1，热度 1200.6 万。切入一（抖音短视频）：用本地公告的每升差价乘实际加油升数。切入二（小红书图文）：并列两座城同标号油品的限价，说明价格上限与实付价的区别。",
+      "category": "国内",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "热度有快照，油费可以用读者手边的价格和小票复算。"
+      },
+      "sources": [
+        {
+          "name": "本站·双语每日新闻（完整报道）",
+          "url": "https://rich-richer.github.io/p/daily-news/?date=2026-12-24#china-fuel-adjustment-dec24"
+        },
+        {
+          "name": "抖音",
+          "url": "https://www.douyin.com/search/%E4%BB%8A%E6%99%9A24%E6%97%B6%E6%B2%B9%E4%BB%B7%E5%B0%86%E4%B8%8B%E8%B0%83"
+        },
+        {
+          "name": "24 日公开热榜存档",
+          "url": "https://www.a1680.cn/hot/archive.php?date=2026-12-24"
+        },
+        {
+          "name": "国家发展改革委",
+          "url": "https://www.ndrc.gov.cn/xwdt/xwfb/202612/t20261224_1410806.html"
+        }
+      ]
+    }
+  ]
+}
