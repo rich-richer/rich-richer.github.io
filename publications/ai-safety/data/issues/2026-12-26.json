@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T13:55:21+08:00",
+  "coverage": {
+    "start": "2026-12-19T13:51:00+08:00",
+    "end": "2026-12-26T13:51:00+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "aws-serverless-mcp-december-fix",
+      "title": "AWS 修复智能体部署组件漏洞",
+      "brief": "AWS 修复部署组件漏洞，低于 0.2.5 的版本可能导致未授权云资源变更。升级后还要检查已部署资源。",
+      "summary": "本周监测结论：AWS 公布部署组件漏洞并给出修复版本，谷歌披露提示词注入防御试验。本期监测中，越狱研究无可核实的新披露。意义：云端智能体的发布权限值得单独审查。【已确认漏洞】AWS 12 月 21 日（美西时间）公告，受影响的是低于 0.2.5 的 AWS Serverless 模型上下文协议（MCP）服务器，可能发生未授权的云资源创建或变更。修复状态：0.2.5 已修复。项目维护者应升级并检查既有部署中是否出现非预期资源，升级本身不会改动已部署资源。",
+      "category": "漏洞与提示词注入",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "厂商公告给出了明确的修复版本和升级后需要核查的范围。"
+      },
+      "sources": [
+        {
+          "name": "AWS 安全公告",
+          "url": "https://aws.amazon.com/security/security-bulletins/2026-237-aws/",
+          "originalTitle": "CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server",
+          "publishedAt": "2026-12-21T11:30:00-08:00"
+        },
+        {
+          "name": "PyPI 上的 AWS 软件包",
+          "url": "https://pypi.org/project/awslabs.aws-serverless-mcp-server/0.2.5/",
+          "originalTitle": "awslabs.aws-serverless-mcp-server 0.2.5"
+        }
+      ]
+    },
+    {
+      "id": "openai-approval-before-research-inference",
+      "title": "OpenAI 将研究安全审批接入运行系统",
+      "brief": "OpenAI 的推理研究任务开跑前须有已批准的安全论证，中央系统负责执行这一要求。",
+      "summary": "【证据等级：不适用】OpenAI 12 月 22 日称，公司内部涉及模型推理（inference）的研究任务须先纳入已批准的安全论证（safety case），由中央运行系统执行。安全论证须给出模型行为、环境隔离与运行监测三方面的依据，超出原论证范围的任务需要另行审批。公司同时公开一份删节版论证供外界了解审查框架。意义：批准条件与实际任务可以逐项对照，持续监测仍需配套。修复状态：不适用。",
+      "category": "厂商框架",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "以工作负载为单位实施审批，让内部承诺与运行记录有可对照的对象。"
+      },
+      "sources": [
+        {
+          "name": "OpenAI",
+          "url": "https://openai.com/index/openai-safety-cases-update/",
+          "originalTitle": "An update on OpenAI’s approach to safety cases"
+        },
+        {
+          "name": "OpenAI 九月方案",
+          "url": "https://openai.com/index/towards-safety-cases-for-frontier-ai-training/",
+          "originalTitle": "Towards safety cases for frontier AI training"
+        }
+      ]
+    },
+    {
+      "id": "new-york-training-data-and-content-provenance",
+      "title": "纽约州签署两项 AI 透明度法",
+      "brief": "纽约州两项法律分别涉及训练数据摘要和合成内容来源信息，企业须把两类披露分开核对。",
+      "summary": "【证据等级：不适用】纽约州议会记录显示，12 月 19 日（当地时间），州长签署两项生成式 AI 透明度法。A6578B 要求适用开发者在 2027 年 1 月 1 日前公开训练数据摘要，之后在符合条件的公开发布或重大修改前更新。S6954B 对适用的合成内容系统设置来源信息（provenance data）要求，自成法后第 180 天生效。两项法规的适用对象与时间表各有定义。修复状态：不适用。",
+      "category": "政策监管",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "两部州法的适用范围和生效节点分别可在议会定稿中核对。"
+      },
+      "sources": [
+        {
+          "name": "纽约州议会 A6578B",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/A6578/amendment/B",
+          "originalTitle": "NY State Assembly Bill 2025-A6578B"
+        },
+        {
+          "name": "纽约州议会 S6954B",
+          "url": "https://www.nysenate.gov/legislation/bills/2025/S6954/amendment/B",
+          "originalTitle": "NY State Senate Bill 2025-S6954B"
+        }
+      ]
+    },
+    {
+      "id": "google-deepmind-check-agent-actions-before-execution",
+      "title": "技术解析：智能体的动作前审核",
+      "brief": "谷歌混合监督试验把检查点放到操作之前。遇到高影响动作，系统可暂停交由人工决定。",
+      "summary": "【研究演示】谷歌 DeepMind 12 月 21 日介绍动作前审核（pre-action oversight）。智能体读入外部文档后可能误把内容当成授权，因此在动作执行前，由独立规则和监督器检查权限及任务目的。它适用于能使用工具的智能体。厂商称一项针对 Gemini 3.8 Flash 的第三方试验中，叠加该层后成功注入次数约为原来的三分之一，该结果限于测试场景。开发者可为工具设置最少权限，企业可记录并抽查高影响操作，使用者可在发布、共享或删除前复核对象和范围。修复状态：不适用。谷歌已在部分场景试投放。",
+      "category": "技术解析",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用研发测试观察执行前控制如何补上仅检查聊天文本的盲点。"
+      },
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+          "originalTitle": "Bringing real-time security oversight to AI agents"
+        }
+      ]
+    },
+    {
+      "id": "white-house-ai-existing-authorities-memo",
+      "title": "白宫要求用现有联邦法律应对 AI 风险",
+      "brief": "白宫备忘录强调用现有消费者保护与其他联邦法律处理 AI 相关违法行为，并加强机构协调。",
+      "summary": "【证据等级：不适用】白宫人工智能工作组 12 月 22 日发布用于协调联邦机构的备忘录，列出现有刑事、民事和行政权力可覆盖的风险，包括欺诈、误导消费者及未成年人保护。备忘录提出在现有职权内开展执法，并评估有必要更新的监管规则。文件列出了责任判断所依赖的具体行为及情节。修复状态：不适用。",
+      "category": "政策监管",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "梳理联邦机构近期会用哪些已有权力处理 AI 风险。"
+      },
+      "sources": [
+        {
+          "name": "白宫工作组备忘录",
+          "url": "https://www.whitehouse.gov/wp-content/uploads/2026/12/SI_Force_Protecting_America.pdf",
+          "originalTitle": "Coordinating the Enforcement of Federal Law to Protect America and the American People"
+        },
+        {
+          "name": "Nextgov/FCW",
+          "url": "https://www.nextgov.com/artificial-intelligence/2026/12/white-house-tells-agencies-enforce-existing-laws-ai/417961/",
+          "originalTitle": "White House tells agencies to enforce existing laws on AI"
+        }
+      ]
+    }
+  ]
+}

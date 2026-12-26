@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26T13:56:02+08:00",
+  "coverage": {
+    "start": "2026-12-19T13:51:00+08:00",
+    "end": "2026-12-26T13:51:00+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "export-margin-summary",
+      "title": "执行摘要：中国外贸工厂会为订单毛利预演付费吗？",
+      "brief": "先用一类美元订单做收费复算，验收口径能与实际结算对上再扩张。置信度中。",
+      "summary": "本期问题：中国中小型外贸制造企业会为出口订单毛利情景测算付费吗？结论：先向反复改价、需要财务复核的工厂出售按次收费的订单复算，用已结算订单验证后再谈月费。依据：SAP与法国规划软件商Pigment于12月22日披露独家收购谈判，双方列举了价格变化后的区域毛利测算，并说明交易仍须履行咨询与审批条件。置信度：中，中国中小厂的实际预算和续费尚未验证。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "国际厂商把情景分析接入财务流程，适合检验中国外贸工厂是否会为其中一个环节付费。"
+      },
+      "sources": [
+        {
+          "name": "SAP 新闻中心",
+          "url": "https://news.sap.com/2026/12/sap-to-acquire-pigment-deliver-autonomous-enterprise-planning/",
+          "originalTitle": "Entering into Exclusive Negotiations with Pigment Shareholders: SAP to Acquire Pigment"
+        },
+        {
+          "name": "Pigment",
+          "url": "https://www.pigment.com/blog/pigment-joining-forces-with-sap-to-power-autonomous-planning",
+          "originalTitle": "Pigment Joining Forces with SAP to Power Autonomous Planning"
+        }
+      ]
+    },
+    {
+      "id": "mujin-series-d-extension",
+      "title": "Mujin追加1.68亿美元机器人融资",
+      "brief": "Mujin为工厂和仓库协调多设备，追加1.68亿美元融资。启示：集成项目要分别算设备、交付和维护。",
+      "summary": "做什么：在日本起步的Mujin以MujinOS把工厂、仓库的机器人、搬运和存储系统接到同一数字孪生（digital twin）。怎样赚钱：公司称已有机器人销售，软件、集成和维护的收费拆分未披露。增长证据：公司12月22日公告D轮追加融资1.68亿美元，其中股权7000万美元、债务9800万美元。⚠️ 待核实：未找到经审计或权威披露的营收数据。中国落地条件：先选可开放设备接口的一条产线，并由本地集成商承担上线。风险：停线赔付和安全验收，依赖设备接口，现场故障会伤及口碑，长交付周期及债务服务增加现金压力。",
+      "category": "机会新闻",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "新融资明确区分股权和债务，有助于理解现场交付的资本压力。"
+      },
+      "sources": [
+        {
+          "name": "Mujin",
+          "url": "https://mujin-corp.com/resources/news/mujin-secures-168-million-in-series-d-extension-to-accelerate-physical-ai-and-global-industrial-automation",
+          "originalTitle": "Mujin Secures $168 Million in Series D Extension to Accelerate Industrial Automation"
+        },
+        {
+          "name": "Mujin 日本",
+          "url": "https://mujin.co.jp/news/11736/"
+        }
+      ]
+    },
+    {
+      "id": "earendil-pi-roam-seed",
+      "title": "Earendil披露2500万美元种子融资",
+      "brief": "维也纳团队开源测试Pi Roam并披露2500万美元种子轮。启示：开源获客后可验证付费托管。",
+      "summary": "做什么：奥地利维也纳的Earendil于12月21日发布Pi Roam公开早期测试版，供团队共同运行人工智能助手。怎样赚钱：Pi可免费使用，TechCrunch报道公司提供付费推理服务Radius，费率未核实。增长证据：领投方披露种子融资2500万美元。⚠️ 待核实：未找到经审计或权威披露的营收数据。中国落地条件：验证国产模型接入、客户授权和本地托管，先争取已有人工复核流程的企业。风险：模型接口条款与价格变化，业务资料处理不当会影响声誉，托管成本及企业续费关系持续经营。",
+      "category": "机会新闻",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "开源软件与付费推理已经分别出现，可以验证二者之间的转化。"
+      },
+      "sources": [
+        {
+          "name": "Balderton Capital",
+          "url": "https://www.balderton.com/news/earendil-raises-25m-in-seed-funding-to-give-people-more-agency-over-ai/",
+          "originalTitle": "Earendil raises $25M in seed funding to give people more agency over AI"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+          "originalTitle": "Earendil releases Pi Roam, an open source agentic operating system",
+          "publishedAt": "2026-12-21T09:00:00-08:00"
+        }
+      ]
+    },
+    {
+      "id": "dalpha-social-world-models-series-a",
+      "title": "韩国DALPHA为商业模拟获3500万美元",
+      "brief": "DALPHA用模型预演消费者反应，公司宣布A轮3500万美元。启示：模拟结果要拿真实反馈校准。",
+      "summary": "做什么：韩国首尔的DALPHA开发面向企业的群体行为模拟，用于产品、定价和营销方案初筛。怎样赚钱：公司定位企业服务，公开公告未披露计费方式，按试点收费只是分析假设。增长证据：公司12月21日公告A轮融资3500万美元。⚠️ 待核实：未找到经审计或权威披露的营收数据。中国落地条件：优先用匿名汇总和获授权的小样本真实访谈，拿问卷和既有用户研究工具做对照。风险：样本和数据授权、平台接口规则、模型偏差造成声誉损失，以及付费复购尚未验证。",
+      "category": "机会新闻",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "能区分早期筛选的模拟价值与真实人群研究的验证价值。"
+      },
+      "sources": [
+        {
+          "name": "DALPHA 经 PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/dalpha-raises-35-million-in-series-a-funding-to-develop-ai-that-predicts-human-behavior-302972581.html",
+          "originalTitle": "DALPHA Raises $35 Million in Series A Funding to Develop AI That Predicts Human Behavior",
+          "publishedAt": "2026-12-21T08:00:00-05:00"
+        },
+        {
+          "name": "DALPHA 官网",
+          "url": "https://dalpha.so/",
+          "originalTitle": "Dalpha · Social World Model"
+        }
+      ]
+    },
+    {
+      "id": "export-margin-demand",
+      "title": "需求与市场：先找高频改价订单",
+      "brief": "全国外贸规模只能作背景，客户每月改价次数和复核成本才能界定待验证的需求。",
+      "summary": "商务部数据页转引海关总署12月8日数据，2026年前11个月货物进出口合计49.8万亿元，同比增20.8%。三部门通知在3月4日公开转载，指出汇率变化影响外贸企业议价和成本。分析：优先找美元报价、人民币用工采购、运费会重报的轻工零部件出口厂。用真实表样询问每月改价单数、复核耗时和谁有采购权限。贸易总额不能折算成软件市场规模，符合条件的工厂家数和付费率均待调查。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "把宏观数据和能用访谈验证的本地客户条件分开。"
+      },
+      "sources": [
+        {
+          "name": "商务部商务数据中心",
+          "url": "https://data.mofcom.gov.cn/article/zxtj/202612/65677.html"
+        },
+        {
+          "name": "国家外汇管理局云南省分局",
+          "url": "https://www.safe.gov.cn/yunnan/2026/0304/1520.html"
+        }
+      ]
+    },
+    {
+      "id": "export-margin-comparables",
+      "title": "对标公司：从Pigment到用友",
+      "brief": "海外厂商把情景计算嵌入经营规划，国内厂商已有全面预算客户，两边披露口径不同。",
+      "summary": "Pigment用统一经营模型支撑财务与供应链计划，10月21日公司披露E轮融资2.5亿美元、估值23亿美元，这是融资与估值口径。中国对标为用友，三季度经营回顾举出中圣集团启动全面预算项目。用友三季报披露云服务年度经常性收入（ARR）30.9亿元，包含多项云服务。分析：两家公司证明有企业采用结构化计划工具，仍缺少中小外贸厂对单订单测算的付费证据。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "按企业融资和厂商云业务分别说明规模，避免横比成同一产品的销售额。"
+      },
+      "sources": [
+        {
+          "name": "Pigment E轮公告",
+          "url": "https://www.pigment.com/blog/pigment-announces-250m-series-e-funding",
+          "originalTitle": "Fuel for the frontier: Pigment announces $250M Series E funding round"
+        },
+        {
+          "name": "用友三季度经营回顾",
+          "url": "https://www.yonyou.com/news/7029"
+        },
+        {
+          "name": "上海证券交易所·用友三季报",
+          "url": "https://big5.sse.com.cn/site/cht/www.sse.com.cn/disclosure/listedinfo/announcement/c/new/2026-10-31/600588_20261031_ASVH.pdf#page=6"
+        }
+      ]
+    },
+    {
+      "id": "export-margin-model",
+      "title": "商业模式与收入成本：先按次收校准费",
+      "brief": "把首批数据清洗计入交付成本，按次测得可重复的净收益后，再试月费。",
+      "summary": "分析：首单按一类商品的已结算订单收取校准费，复购后再按工厂和账套报价；每月收入与月度财务复核节奏对齐。单厂每月贡献＝收费－云资源－数据清洗及客服工时－销售佣金；首单还要单列字段映射。阿里云的关系型数据库文档按计算资源列示计费规则，适用于做基础设施询价，软件毛利需用试点工时反推。首批把预测差异逐笔归到币种、折让、实际物流费用或交付口径，再评估模板能否复用。没有成交单价和交付成本实测，暂不报单位经济（unit economics）结果。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "先按同一笔订单记录人工与计算开销，才能估算月费是否覆盖交付。"
+      },
+      "sources": [
+        {
+          "name": "阿里云数据库文档",
+          "url": "https://help.aliyun.com/en/rds/product-overview/compute-plans",
+          "originalTitle": "RDS compute package billing rules"
+        }
+      ]
+    },
+    {
+      "id": "export-margin-competition",
+      "title": "竞争与进入门槛：要比表格少一次核对",
+      "brief": "已有预算和表格工具覆盖计算，切入点应是把报价、运费和结算差异拉回同一单号。",
+      "summary": "Anaplan于9月29日披露其消费品联合经营计划和年度运营计划获得行业机构评价，说明组织已有成熟规划选项。用友三季度披露多家大企业签约或上线BIP项目，也是通用系统供应的信号。分析：第一层竞争是厂内电子表格与财务服务商，第二层是已有预算模块和本地实施商。值得单独卖的价值应是同一订单的汇率日期、贸易术语和成本变化能回溯，财务可以复核。门槛主要是字段映射和交付工时，其次是客户的既有采购和验收流程。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "明确替代选择、验收人和可演示的竞争门槛。"
+      },
+      "sources": [
+        {
+          "name": "Anaplan",
+          "url": "https://www.anaplan.com/news/anaplan-recognized-poi-2026-consumer-goods-retail-execution-enterprise-planning-vendor-panorama/",
+          "originalTitle": "Anaplan Recognized in POI 2026 Enterprise Planning Vendor Panorama"
+        },
+        {
+          "name": "用友签约和上线项目",
+          "url": "https://yonyou.com/news/7035"
+        }
+      ]
+    },
+    {
+      "id": "export-margin-china",
+      "title": "中国落地条件：先做境内订单数据闭环",
+      "brief": "试点用境内订单字段和人民币合同收款，涉及境外访问或个人信息时交给法务核查。",
+      "summary": "国家网信办9月11日的问答说明了个人信息出境认证及达到相应门槛时的要求。分析：试点先在境内处理订单编号、币种、运费和成本，用企业代码替换联系人等个人识别字段，并记录访问权限。以境内软件服务合同和企业账户收款，经园区服务商或财务软件集成商触达。实施需要了解制造成本和贸易条款的财务人员与数据工程支持。若接入境外系统、涉及个人信息或重要数据，先让法务按实际业务确认适用路径，交易、支付与套保执行交由持牌机构。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "境内最小数据集及渠道安排可以先做，跨境场景按具体合规要求评估。"
+      },
+      "sources": [
+        {
+          "name": "国家网信办",
+          "url": "https://www.cac.gov.cn/2026-09/11/c_1790876549989064.htm"
+        }
+      ]
+    },
+    {
+      "id": "export-margin-risks",
+      "title": "主要风险：毛利误差如何找回原账",
+      "brief": "缺少费用口径、汇率时间或合同例外时，系统应标出异常并交由财务复核。",
+      "summary": "国家网信办3月23日回顾报道提醒数据出境制度涵盖评估、标准合同和认证等路径。分析：法律风险是订单与供应商条款被过度收集和转交；平台风险是接口限额、字段或计费变化。声誉风险是把估算数当可兑现利润，报价版应带币种、日期、费用口径和待核字段，保留人工审核与错误更正记录。持续经营风险是大量定制吞掉月费；宏观风险是订单下行导致客户砍预算。每月复核单厂服务工时及坏账，不能回溯原单的结果暂不提供给销售对外报价。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "把关键风险对应到产品中的原账追溯和人工验收。"
+      },
+      "sources": [
+        {
+          "name": "国家网信办·数据出境制度回顾",
+          "url": "https://www.cac.gov.cn/2026-03/23/c_1775999628849905.htm"
+        }
+      ]
+    },
+    {
+      "id": "export-margin-scenarios",
+      "title": "情景预测：用付费与复核误差切换",
+      "brief": "按可复用、可对账的程度决定从表样试点走向月费，分三种情景记录触发信号。",
+      "summary": "国家统计局11月30日发布的制造业采购经理指数（PMI）为49.4%，新订单指数为49.4%，这些是宏观扩散指标。分析：乐观情景假设成本字段齐全，至少3家付费，且多数抽样单可在约定误差内匹配实结，才试月费。基准情景是一两家付费但需人工补字段，留在按次复算并限定订单类型。保守情景是访谈后无人付费，或同一费用口径无法在两家复用，停止开发，保留人工清单检验需求。切换情景看实结对账与用户付款记录。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用三种可观测的试点结果决定扩张范围。"
+      },
+      "sources": [
+        {
+          "name": "国家统计局",
+          "url": "https://www.stats.gov.cn/zwfwck/sjfb/202611/t20261130_1965955.html",
+          "publishedAt": "2026-11-30T09:30:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "export-margin-30-day",
+      "title": "30 天可验证行动：用真实订单跑四步",
+      "brief": "访谈10家、复算30单、比较耗时，再请目标客户为下一批复核付费。",
+      "summary": "分析：一，第1周访谈10家出口制造厂的报价和财务负责人，记录修改次数、风险最大的费用项及审批人。二，第2周征得许可后取3厂各10笔已结算订单，优先使用境内原始表，凭财务确认结果建立对照。Microsoft Learn的文本和CSV连接器文档可用来校验导入格式。三，第3周在同口径下计时对比现有表格，记录首批映射工时、单笔复核误差和未匹配原因。四，第4周向试点方提供限定范围的真实付费复核报价，记录到账或书面拒绝理由，再按实际复用度决定是否转月费。",
+      "category": "战略报告",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "通过时间、误差、采购反馈和实收检验真实需求。"
+      },
+      "sources": [
+        {
+          "name": "Microsoft Learn",
+          "url": "https://learn.microsoft.com/en-us/power-query/connectors/text-csv",
+          "originalTitle": "Power Query Text/CSV connector"
+        }
+      ]
+    }
+  ]
+}
