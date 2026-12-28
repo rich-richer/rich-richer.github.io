@@ -37,6 +37,26 @@
     ],
     "leadPrefix": "今日主线："
   },
+  "data-insight": {
+    "categories": [
+      "今日导读",
+      "集团动向",
+      "公开征集",
+      "地方样本",
+      "辽宁实践"
+    ],
+    "required": {
+      "今日导读": 1
+    },
+    "lead": [
+      "今日导读"
+    ],
+    "leadPrefix": "今日主线：",
+    "total": [
+      6,
+      10
+    ]
+  },
   "topic-radar": {
     "categories": [
       "国内",

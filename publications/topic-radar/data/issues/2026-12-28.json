@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T09:17:05+08:00",
+  "coverage": {
+    "start": "2026-12-24T23:59:59+08:00",
+    "end": "2026-12-28T09:15:00+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "gemini-crypto-research-boundary",
+      "title": "AI 能帮助防御，为什么限制密码分析",
+      "brief": "Gemini 加强密码分析安全措施。切入：用图示讲清密码技术研究和实际应用的边界。",
+      "summary": "DeepMind 已开始推出密码分析安全限制，详见本站双语每日新闻。12月28日约09:14（北京时间）核对 Hacker News 对应讨论，166 points、193 comments，核心争论是如何防范滥用又让合法防御继续。切入一（B站长视频）：画出软件加密、防御审计和后量子迁移的关系。切入二（小红书图文）：以官方政策梳理支持与受限的任务类型，不演示攻击。",
+      "category": "海外",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "有明确公开讨论，适合把密码安全的抽象争论转化为大众能理解的防御知识。"
+      },
+      "sources": [
+        {
+          "name": "本站·双语每日新闻（完整报道）",
+          "url": "https://rich-richer.github.io/p/daily-news/?date=2026-12-28#gemini-cryptanalysis-guardrails"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51074534",
+          "originalTitle": "Dedicated Cryptanalysis Safeguards for Gemini"
+        },
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "originalTitle": "Dedicated cryptanalysis safeguards for Gemini"
+        }
+      ]
+    },
+    {
+      "id": "ling-33-long-context-test",
+      "title": "百万词元上下文到底有多大用处",
+      "brief": "蚂蚁百灵发布 Ling-3.3-flash。切入：用同一组文档测试记忆、查证和长任务执行。",
+      "summary": "蚂蚁百灵上线新一代开放权重模型 Ling-3.3-flash，详见本站双语每日新闻。12月28日约09:14（北京时间），Hugging Face 模型卡显示 Like 448，反映该模型在开发者社区的关注度，不代表全网热搜。切入一（B站长视频）：同一组长文档做版本盲测，记录遗漏和出处准确率。切入二（微信图文）：解释为什么上下文长度不能代替可靠性与成本测试。",
+      "category": "国内",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "国产模型发布具有时效性，可用真实任务复现，避免只重复基准分数。"
+      },
+      "sources": [
+        {
+          "name": "本站·双语每日新闻（完整报道）",
+          "url": "https://rich-richer.github.io/p/daily-news/?date=2026-12-28#ant-ling-33-flash-api"
+        },
+        {
+          "name": "inclusionAI · Hugging Face",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "originalTitle": "inclusionAI/Ling-3.3-flash"
+        },
+        {
+          "name": "蚂蚁百灵开发者平台",
+          "url": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/"
+        }
+      ]
+    },
+    {
+      "id": "gpu-json-explainer",
+      "title": "显卡为什么也能解析 JSON",
+      "brief": "开发者展示GPU并行解析JSON思路。切入：用逗号和引号讲清并行计算的难点。",
+      "summary": "开发者12月27日发表GPU解析JSON的算法教程，12月28日约09:14（北京时间）核对 Hacker News：449 points、86 comments；作者明确表示性能对比测试尚待发布。切入一（B站短视频）：用含逗号的字符串解释为什么简单分工可能读错数据。切入二（B站长视频）：展示CPU与GPU分工概念，列出正确性、吞吐量、能耗三项评价指标，不预设GPU一定更快。",
+      "category": "海外",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "有原作者教程以及明确社区讨论；示例适合把技术概念变成可视化演示。"
+      },
+      "sources": [
+        {
+          "name": "作者技术博客",
+          "url": "https://chunkofcoal.com/posts/gpu-json/",
+          "originalTitle": "JSON Huang: an algorithm for parsing JSON on GPUs Part 1: maps, monoids, and prefix scans"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51075712",
+          "originalTitle": "JSON Huang: an algorithm for parsing JSON on GPUs"
+        }
+      ]
+    }
+  ]
+}

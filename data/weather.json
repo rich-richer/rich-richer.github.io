@@ -1,31 +1,13 @@
 {
   "city": "沈阳",
-  "updatedAt": "2026-12-26T13:52:01+08:00",
+  "updatedAt": "2026-12-28T09:15:00+08:00",
   "source": {
-    "name": "中国天气网",
-    "url": "https://www.weather.com.cn/weather/101070101.shtml"
+    "name": "中央气象台",
+    "url": "https://www.nmc.cn/publish/forecast/ALN/shenyang.html"
   },
   "days": [
-    {
-      "date": "2026-12-26",
-      "weather": "晴",
-      "high": -11,
-      "low": -22,
-      "wind": "小于3级"
-    },
-    {
-      "date": "2026-12-27",
-      "weather": "多云转晴",
-      "high": -4,
-      "low": -17,
-      "wind": "3–4级转小于3级"
-    },
-    {
-      "date": "2026-12-28",
-      "weather": "晴",
-      "high": -3,
-      "low": -17,
-      "wind": "小于3级"
-    }
+    {"date":"2026-12-28","weather":"晴","high":-4,"low":-16,"wind":"南风微风"},
+    {"date":"2026-12-29","weather":"晴","high":-3,"low":-11,"wind":"南风微风转3–4级"},
+    {"date":"2026-12-30","weather":"多云转阵雪","high":4,"low":-9,"wind":"南风4–5级转西北风3–4级"}
   ]
 }

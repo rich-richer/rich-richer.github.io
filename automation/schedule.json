@@ -24,6 +24,16 @@
       "enabled": false
     },
     {
+      "id": "data-insight",
+      "name": "数据要素观察",
+      "days": [
+        "mon",
+        "thu"
+      ],
+      "time": null,
+      "enabled": false
+    },
+    {
       "id": "topic-radar",
       "name": "自媒体选题简报",
       "days": [

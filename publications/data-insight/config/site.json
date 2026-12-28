@@ -1,0 +1,9 @@
+{
+  "name": "数据要素观察",
+  "accentColor": "#C8261C",
+  "priorityLimits": {
+    "lead": 1,
+    "important": 2,
+    "normal": null
+  }
+}
