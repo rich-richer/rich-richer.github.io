@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T09:15:44+08:00",
+  "coverage": {
+    "start": "2026-12-21T09:15:00+08:00",
+    "end": "2026-12-28T09:15:00+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "microsoft-nesterov-policy-optimization",
+      "title": "微软用动态锚点减少后训练能力退化",
+      "brief": "新算法尝试兼顾专项任务正确率与原有语言能力，为异步强化学习提供新的比较基准。",
+      "summary": "本周研发的共同问题是，如何在训练、推理和智能体协作中增加有效计算，减少无效等待与能力损失。12 月 24 日（UTC），微软研究院发布 Nesterov 策略优化（NPO）预印本，使用缓慢更新且带提前预测的策略锚点约束强化学习（RL），缓解异步采样与当前模型之间的偏差。在 FP4 异步训练的 Countdown 数字推理任务中，Qwen3.6-35B-A3B 的单次答对率达到 83.98%，同时一般文本困惑度接近基础模型。但论文各配置只报告一次训练，并从同一评测集选择峰值；困惑度也不能替代全面的能力评估。",
+      "category": "后训练与对齐",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "专项能力提升和原有能力保留需要同步衡量，这项工作提供可复核的方法与边界。"
+      },
+      "sources": [
+        {
+          "name": "arXiv 论文原文",
+          "url": "https://arxiv.org/abs/2612.41057",
+          "originalTitle": "Nesterov Policy Optimization",
+          "publishedAt": "2026-12-24T14:32:00Z"
+        },
+        {
+          "name": "作者代码仓库",
+          "url": "https://github.com/callsys/NPO",
+          "originalTitle": "Nesterov Policy Optimization"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-async-rl-node-balance",
+      "title": "英伟达研究先平衡异步强化学习节点",
+      "brief": "分配训练与采样节点时先测量实际吞吐，再决定容许数据滞后的上限。",
+      "summary": "12 月 23 日（UTC），英伟达发布异步强化学习（Async RL）的研究预印本。它分析训练更新和生成训练轨迹的 GPU 节点各自的供需关系。团队在 Qwen3-4B、Qwen3-30B-A3B 的 59 次推理强化学习试验中发现，平衡节点配比后，相比训练侧成为瓶颈的分配方式，稳态更新吞吐达到 1.80–2.15 倍，达到目标 AIME 准确率的速度达到 1.47–2.24 倍。对多轮智能体训练，长短不一的轨迹仍可能抬高数据滞后；具体节点配比需要随硬件、模型和任务复测。",
+      "category": "推理与部署",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "把算力分配与学习稳定性放在同一套测量框架中，直接服务训练集群调优。"
+      },
+      "sources": [
+        {
+          "name": "arXiv 论文原文",
+          "url": "https://arxiv.org/abs/2612.39594",
+          "originalTitle": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+          "publishedAt": "2026-12-23T17:41:03Z"
+        }
+      ]
+    },
+    {
+      "id": "msra-self-managing-agent-teams",
+      "title": "多智能体自行调整团队与共享上下文",
+      "brief": "SMAT 让成员共同管理协作，研究在程序重建任务中比较了通过率与计算成本。",
+      "summary": "12 月 21 日（UTC），华中科技大学、微软亚洲研究院与复旦大学团队发布《自管理智能体团队实现集体智能》（Self-Managing Agent Teams Achieve Collective Intelligence）预印本。智能体成员可共同决定其他成员的加入、暂停、恢复与离开，还可维护共享任务上下文。在 ProgramBench 程序重建评测中，相比固定 32 个智能体的团队，论文报告通过率高 8.9 个百分点、成本低 43%。结果依赖所用基础模型、任务和运行框架；团队组织决策的训练方法以及专门评价开放式集体工作的基准仍待完善。",
+      "category": "本周重要论文",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "在固定团队与可动态组织的团队之间建立可核对的成本和质量比较。"
+      },
+      "sources": [
+        {
+          "name": "arXiv 论文原文",
+          "url": "https://arxiv.org/abs/2612.34628",
+          "originalTitle": "Self-Managing Agent Teams Achieve Collective Intelligence",
+          "publishedAt": "2026-12-21T12:11:29Z"
+        }
+      ]
+    },
+    {
+      "id": "jit-speculative-decoding",
+      "title": "投机解码尝试边生成边学习",
+      "brief": "草稿模型可在生成过程中在线学习，不需要为每个目标模型单独进行离线训练。",
+      "summary": "12 月 21 日（UTC），巴黎萨克雷大学、法国国家科学研究中心（CNRS）等机构的 Ayoub Hammal、Pierre Zweigenbaum 与 Caio Corro 发布《即时投机解码》（Just-in-Time Speculative Decoding）预印本。方法利用目标语言模型的隐状态做核回归，以每轮验证产生的样本在线更新草稿模型，不必提前训练专用草稿模型。研究报告在七个 0.6B 至 70B 参数的模型上，生成速度达到自回归解码的 2.0–2.7 倍。主要实验使用 H100 和单请求批量设置；高并发生产服务的吞吐、显存成本仍需复测。",
+      "category": "本周重要论文",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "降低投机解码所需的离线适配成本，同时保留目标模型逐轮验证草稿的机制。"
+      },
+      "sources": [
+        {
+          "name": "arXiv 论文原文",
+          "url": "https://arxiv.org/abs/2612.35758",
+          "originalTitle": "Just-in-Time Speculative Decoding",
+          "publishedAt": "2026-12-21T19:58:37Z"
+        }
+      ]
+    },
+    {
+      "id": "villanova2-open-european-languages",
+      "title": "Villanova2 开放五语模型权重",
+      "brief": "两个规模的模型使用共同词元表与训练配方，并以 Apache 2.0 许可开放权重。",
+      "summary": "12 月 21 日（UTC），Villanova.ai 团队公开 Villanova2 技术报告预印本。两个从头训练的模型分别为 24 亿参数的密集 Transformer，以及 155 亿总参数、每词元激活约 39 亿参数的混合专家（MoE）模型，训练语料为 4.7 万亿词元，训练上下文扩展至 128K。基础、指令及文档视觉语言版本均以 Apache 2.0 许可发布权重。报告的优势主要来自英、法、德、意、西五种目标语言的指定评测，中文和其他语言不在其核心验证范围；本地部署仍需测试实际文档与工具任务。",
+      "category": "开放权重模型",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "为小规模自部署与多语言文档处理提供可直接比较的开放模型样本。"
+      },
+      "sources": [
+        {
+          "name": "arXiv 论文原文",
+          "url": "https://arxiv.org/abs/2612.35911",
+          "originalTitle": "Villanova2: Building Competitive Open LLMs for Five European Languages",
+          "publishedAt": "2026-12-21T21:57:47Z"
+        },
+        {
+          "name": "Hugging Face 官方模型合集",
+          "url": "https://huggingface.co/collections/VillanovaAI/villanova2",
+          "originalTitle": "Villanova2"
+        }
+      ]
+    },
+    {
+      "id": "openai-gpt-ada-editable-animation",
+      "title": "GPT-Ada 展示可逐项编辑的动画",
+      "brief": "模型生成的是可以继续修改的三维场景和动画元素，区别于一次性输出成片。",
+      "summary": "12 月 23 日，OpenAI 公布 GPT-Ada 可编辑动画研究预览。模型通过编写代码和调用专业三维工具构建角色、场景及镜头运动，让创作者分别修改光照、表情、动作等元素，而不必只依靠重新生成成片。此前 12 月 21 日的游戏制作实验也展示了结合 Unreal Engine 构建可交互环境的流程。其技术意义在于生成结果可进入传统制作链继续迭代。目前 GPT-Ada 仅面向 Voyager 项目的特定合作方预览，演示并非独立基准，也不能代表商业制作的实际质量和单位成本。",
+      "category": "智能体与应用",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "把生成质量与生成结果是否可编辑、能否适配专业工具链区分开。"
+      },
+      "sources": [
+        {
+          "name": "OpenAI 研究预览",
+          "url": "https://openai.com/index/animating-worlds/",
+          "originalTitle": "Animating worlds"
+        },
+        {
+          "name": "OpenAI 游戏研发案例",
+          "url": "https://openai.com/index/next-generation-game-development/",
+          "originalTitle": "The next generation of game development"
+        }
+      ]
+    },
+    {
+      "id": "classic-paper-bahdanau-neural-machine-translation-attention",
+      "title": "经典论文回顾｜翻译时怎样定位原文",
+      "brief": "软对齐机制使解码器逐词选择相关输入信息，缓解序列到序列模型的固定向量瓶颈。",
+      "summary": "2014 年 9 月 1 日，德国不来梅雅各布大学的 Dzmitry Bahdanau 和蒙特利尔大学的 Kyunghyun Cho、Yoshua Bengio 首发《联合学习对齐与翻译的神经机器翻译》（Neural Machine Translation by Jointly Learning to Align and Translate），正式发表于 ICLR 2015。不同于先把整个句子压缩成单个固定向量，论文用软对齐机制将输入的多个位置按相关性加权，让解码器逐词选取所需信息。英法翻译试验中长句效果改善，但仍受限于所选任务、词表和递归网络的依次计算。它推动注意力机制成为序列建模的重要组件，并为后来的 Transformer 提供关键思路。",
+      "category": "经典论文回顾",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "承接上期序列到序列学习，说明注意力如何突破固定向量的信息瓶颈。"
+      },
+      "sources": [
+        {
+          "name": "arXiv 论文原文",
+          "url": "https://arxiv.org/abs/1409.0473",
+          "originalTitle": "Neural Machine Translation by Jointly Learning to Align and Translate"
+        },
+        {
+          "name": "本刊论文目录",
+          "url": "https://github.com/rich-richer/rich-richer.github.io/blob/main/editorial/paper-catalog.md"
+        }
+      ]
+    }
+  ]
+}

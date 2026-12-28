@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T09:16:50+08:00",
+  "coverage": {
+    "start": "2026-12-24T23:59:59+08:00",
+    "end": "2026-12-28T09:15:00+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "csrc-rating-filing-draft",
+      "title": "证监会拟加强证券评级机构备案管理",
+      "brief": "证监会发布证券评级机构备案征求意见稿，拟完善退出、备案核验和日常监管机制。",
+      "summary": "本刊仅供学习，不构成投资建议；投资有风险。本期主线：国内证券评级监管征求意见，节前美股小幅上行，A股回落。12月25日，中国证监会公布证券评级业务备案管理规定征求意见稿，共17条、4个附件，拟建立注销备案及重新备案机制，强化持续满足备案要求的核验，完善重大事项和年度备案，并衔接现场与非现场检查。信用评级是对信用风险的意见，并非偿债保证。此稿仍处于征求意见环节，不代表已经施行。",
+      "category": "金融要闻",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "从正式征求意见稿区分信用评价、监管备案和生效阶段。"
+      },
+      "sources": [
+        {
+          "name": "中国证监会",
+          "url": "https://www.csrc.gov.cn/csrc/c100028/c7680149/content.shtml"
+        }
+      ]
+    },
+    {
+      "id": "us-etfs-dec-24-closes",
+      "title": "美股圣诞前半日市三只ETF收涨",
+      "brief": "12月24日美股提前收盘，SPY、QQQ、VTI均上涨。12月25日圣诞休市。",
+      "summary": "美东12月24日13:00（北京时间12月25日02:00）收盘，SPY、QQQ、VTI分别报740.23、680.84、364.72美元。较上一期采用的12月23日收盘（734.44、677.26、362.11美元），分别涨0.79%、0.53%、0.72%，也是当日涨幅。按未复权收盘价，不计现金分配。路透社将大盘上涨与大型科技股走强和中美贸易休战延续联系起来。圣诞前半日市成交较淡，25日休市，周末无新价格。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "同一收盘口径并明确节假日和时差。"
+      },
+      "sources": [
+        {
+          "name": "Stock Analysis·SPY",
+          "url": "https://stockanalysis.com/etf/spy/history/",
+          "originalTitle": "SPY Historical Stock Price Data"
+        },
+        {
+          "name": "Stock Analysis·QQQ",
+          "url": "https://stockanalysis.com/etf/qqq/history/",
+          "originalTitle": "QQQ Historical Stock Price Data"
+        },
+        {
+          "name": "Stock Analysis·VTI",
+          "url": "https://stockanalysis.com/etf/vti/history/",
+          "originalTitle": "VTI Historical Stock Price Data"
+        },
+        {
+          "name": "路透社",
+          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-edge-higher-as-uschina-trade-truce-lifts-sentiment-5103746",
+          "originalTitle": "Wall Street ends higher on Christmas Eve on trade optimism, megacap gains"
+        }
+      ]
+    },
+    {
+      "id": "cn-hk-dec-25-closes",
+      "title": "沪深指数回调，香港圣诞休市",
+      "brief": "12月25日沪指跌0.72%、深成指跌1.60%；港股最近收盘仍为24日半日市。",
+      "summary": "北京时间12月25日收盘，上证指数报3,557.74点，深证成指报10,310.05点，较上一期12月24日收盘的3,583.72点、10,478.06点分别跌0.72%、1.60%。稀土永磁板块逆势走强，机器人等板块回落。香港证券市场25日休市，最近24日半日市恒生指数收报22,697.41点，较上期观察值不变（没有新交易，不是当日涨跌为零）。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "对齐最近交易日与上期观察值，避免把休市写成零涨跌。"
+      },
+      "sources": [
+        {
+          "name": "东方财富·A股12月25日收盘",
+          "url": "https://fund.eastmoney.com/a/202612253964307781.html"
+        },
+        {
+          "name": "每日经济新闻·港股12月24日收盘",
+          "url": "https://www.nbd.com.cn/articles/2026-12-24/4686289.html"
+        },
+        {
+          "name": "香港交易所·2026年假期表",
+          "url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2025/ce_SEHK_CT_075_2025.pdf",
+          "originalTitle": "Hong Kong Securities Market Holiday Schedule for Year 2026"
+        }
+      ]
+    },
+    {
+      "id": "digital-assets-dec-28-utc-close",
+      "title": "比特币与以太币较上期同刻走高",
+      "brief": "12月28日08:00对应的UTC日收盘样本显示，比特币和以太币较上期均上涨。",
+      "summary": "CoinGecko历史表以协调世界时（UTC）记录日收盘。12月27日UTC日末（北京时间28日08:00），比特币（BTC）约49,238美元、以太币（ETH）约1,577.57美元。按同表12月23日UTC日末（北京时间24日08:00）的47,005美元与1,524.40美元比较，分别涨4.75%和3.49%。上一期使用API同刻快照，本次用可核查的历史表收盘，基准一致至表中展示精度。数字资产全天交易，这只是区间端点，非日内最高价或交易场所实时报价。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "保持UTC日界线可比并说明历史表精度差异。"
+      },
+      "sources": [
+        {
+          "name": "CoinGecko·比特币历史价格",
+          "url": "https://www.coingecko.com/en/coins/bitcoin/historical_data",
+          "originalTitle": "Bitcoin Price History: Download BTC Historical Data"
+        },
+        {
+          "name": "CoinGecko·以太币历史价格",
+          "url": "https://www.coingecko.com/en/coins/ethereum/historical_data",
+          "originalTitle": "Ethereum Price History: Download ETH Historical Data"
+        }
+      ]
+    },
+    {
+      "id": "money-lesson-stock-ownership",
+      "title": "一词一课：买股票究竟买了什么",
+      "brief": "股票代表公司的所有权权益，不是存款。股东可能获得分红，但公司没有义务保证股价上涨。",
+      "summary": "股票（stock）代表对企业的所有权权益。想象一家店有100份普通股份，你持有1份，就持有1%的股份，但并不意味着随时可以取走店里的1%现金。股东可能获得分红，普通股通常具有一定的投票权；公司经营、股价和分红均可能变化。本期评级新闻反映债券投资关注信用风险，股票则更直接承担经营风险。常见误区是把股东变成收固定利息的债权人。小练习：公司盈利后，股东是否必然获得固定分红？A. 是。B. 否。答案B，分红取决于公司决策等条件。",
+      "category": "一词一课",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "按课程顺序解释所有权与债权的区别。"
+      },
+      "sources": [
+        {
+          "name": "美国证监会投资者教育网站",
+          "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks",
+          "originalTitle": "Stocks - FAQs"
+        }
+      ]
+    },
+    {
+      "id": "news-reading-rating-draft",
+      "title": "新闻怎么读：评级备案新规是否已生效",
+      "brief": "看到征求意见稿时，先看政策阶段，再看核验、退出要求针对谁。",
+      "summary": "证监会12月25日公开征求证券评级机构备案管理规定的意见。事实是监管部门发布草案和反馈渠道，拟完善退出和日常监管。尚未确定的是最终条款及实施时间。读者可以追问：这是征求意见还是正式发布？要求适用于谁？评级意见能否直接等同于发行人还款能力的保证？结论：草案反映监管方向，不能当成现行规则，更不能把评级视为无风险证明。",
+      "category": "新闻怎么读",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "示范阅读监管文件时区分提案和正式制度。"
+      },
+      "sources": [
+        {
+          "name": "中国证监会·征求意见通知",
+          "url": "https://www.csrc.gov.cn/csrc/c101981/c7680152/content.shtml"
+        }
+      ]
+    },
+    {
+      "id": "fomc-december-minutes-calendar",
+      "title": "财经日历：12月31日凌晨美联储会议纪要",
+      "brief": "美联储日历显示，12月会议纪要将于北京时间12月31日03:00发布。",
+      "summary": "美联储公布的12月日历显示，12月8日至9日联邦公开市场委员会（FOMC）会议纪要预计美东12月30日14:00（北京时间12月31日03:00）发布。纪要回顾会议上的讨论，和已经发布的政策决定不同，也不是一次新的利率决议。阅读时区分决策发生日与纪要发布日期，关注官员如何讨论通胀、就业和经济风险。",
+      "category": "财经日历",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "在下一次出刊前提供确切日程及其阅读意义。"
+      },
+      "sources": [
+        {
+          "name": "美联储·12月官方日历",
+          "url": "https://www.federalreserve.gov/newsevents/2026-december.htm",
+          "originalTitle": "Calendar: December 2026"
+        }
+      ]
+    }
+  ]
+}

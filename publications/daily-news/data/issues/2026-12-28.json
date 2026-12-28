@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28T09:17:05+08:00",
+  "coverage": {
+    "start": "2026-12-24T23:59:59+08:00",
+    "end": "2026-12-28T09:15:00+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "sk-hynix-hbm4e-production",
+      "title": "SK 海力士启动 HBM4E 量产",
+      "brief": "SK 海力士提前量产新一代 AI 高带宽内存。意义：算力芯片供应链进入新一轮产品验证期。",
+      "summary": "12月27日，SK 海力士宣布量产八层32GB高带宽内存（HBM4E）。意义：下一代 AI 加速器有望采用更高速的内存。厂商称单引脚速率超过16Gbps，较HBM4能效提高逾20%；本次主要提供量产品给客户认证，尚未公布大批出货时间。\nEN: SK hynix began making 32GB eight-layer HBM4E, claiming over 20% better power efficiency; volume shipments are not yet scheduled.",
+      "category": "AI科技",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "量产与客户认证是下一代AI芯片供应链的重要节点，需区分样品验证和大规模出货。"
+      },
+      "sources": [
+        {
+          "name": "SK 海力士",
+          "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+          "originalTitle": "SK hynix Completes Development and Begins Mass Production of ‘HBM4E’"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/asia-pacific/sk-hynix-starts-hbm4e-chip-production-samsung-rivalry-intensifies-2026-12-27/",
+          "originalTitle": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies"
+        }
+      ]
+    },
+    {
+      "id": "gemini-cryptanalysis-guardrails",
+      "title": "Gemini 增设密码分析安全措施",
+      "brief": "DeepMind 开始加强密码分析防护。意义：应用开发者要留意安全研究与日常防御任务的边界。",
+      "summary": "12月27日，Google DeepMind 宣布正在 Gemini Carbon、Neon 上推出专门针对密码分析的安全措施，并将明确禁止削弱广泛使用的密码方案。证据：厂商已确认开始部署，非已证实遭到攻击的案例；防御性审计、后量子迁移和教学仍受支持，厂商称将继续减少误拒。\nEN: Google is rolling out cryptanalysis safeguards on Gemini Carbon and Neon while retaining support for defensive security and post-quantum migration.",
+      "category": "AI安全观察",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "政策和模型行为的边界会同时影响合法安全研究与防御人员。"
+      },
+      "sources": [
+        {
+          "name": "Google DeepMind",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+          "originalTitle": "Dedicated cryptanalysis safeguards for Gemini"
+        }
+      ]
+    },
+    {
+      "id": "china-industrial-profits-nov-2026",
+      "title": "前11月规上工业利润增长14.8%",
+      "brief": "工业利润同比增长14.8%，电子行业同比翻番。意义：AI相关产业链贡献显著，但各行业表现分化。",
+      "summary": "国家统计局12月27日公布，前11月规上工业企业利润同比增长14.8%，11月单月增长4.9%。电子行业利润同比增长1.0倍，拉动整体增长10个百分点；采矿业增长38.3%，制造业增长16.4%，电力、热力、燃气及水生产和供应业下降17.6%。\nEN: China’s industrial profits rose 14.8% in Jan–Nov; electronics profits doubled and contributed 10 percentage points to overall growth.",
+      "category": "市场商业",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "工业利润结构显示AI驱动需求集中在电子等行业，不能用总体增速代替各行业景气度。"
+      },
+      "sources": [
+        {
+          "name": "国家统计局",
+          "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261227_1966159.html",
+          "publishedAt": "2026-12-27T09:30:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "ant-ling-33-flash-api",
+      "title": "蚂蚁百灵上线 Ling-3.3-flash",
+      "brief": "百灵开放新一代模型权重和API，支持百万词元上下文。可用相同长文档比较新旧版实际输出。",
+      "summary": "12月26日，蚂蚁百灵开源并上线 Ling-3.3-flash；混合专家（MoE）模型总参数5600亿、每词元激活250亿，支持100万词元（token）上下文。模型卡称第三方智能指数v5.1.1由30升至41；试用时可固定长文档、预算和问题，看是否减少返工。\nEN: Ant launched Ling-3.3-flash, an open-weight 560B-parameter model with 25B active parameters and a one-million-token context window.",
+      "category": "AI科技",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "产品和API已正式上线，适合长文档与智能体实际对比。"
+      },
+      "sources": [
+        {
+          "name": "蚂蚁百灵开发者平台",
+          "url": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/"
+        },
+        {
+          "name": "inclusionAI · Hugging Face",
+          "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+          "originalTitle": "inclusionAI/Ling-3.3-flash"
+        },
+        {
+          "name": "新京报贝壳财经",
+          "url": "https://www.bjnews.com.cn/detail/1798260168129048.html",
+          "publishedAt": "2026-12-26T13:07:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "alibaba-happyshrimp-20",
+      "title": "阿里云百炼上线 HappyShrimp 2.0",
+      "brief": "音乐生成接口可产出10秒至10分钟的音频，按首收费；创作应以原创或经授权素材为限。",
+      "summary": "12月25日，阿里云百炼北京地域上线 HappyShrimp 2.0，支持音乐生成和编辑，输出44.1kHz的MP3、WAV；原价按首计费，无参考音频0.2元、有参考音频0.4元。不以他人的未授权作品或声音为参考，先用原创素材验收音质和版权合规。\nEN: Alibaba Cloud added HappyShrimp 2.0, priced per track in its Beijing region: CNY 0.2 without reference audio and CNY 0.4 with reference audio.",
+      "category": "AI科技",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "可为原创内容生产评估音乐接口，但需要明确素材授权边界。"
+      },
+      "sources": [
+        {
+          "name": "阿里云百炼模型上架记录",
+          "url": "https://help.aliyun.com/zh/model-studio/newly-released-models"
+        },
+        {
+          "name": "Alibaba Cloud 模型详情",
+          "url": "https://help.aliyun.com/en/model-studio/happyshrimp-2-0",
+          "originalTitle": "happyshrimp-2.0 model information"
+        }
+      ]
+    },
+    {
+      "id": "china-us-trade-barrier-probes",
+      "title": "商务部完成两起对美贸易壁垒调查",
+      "brief": "两项调查已形成最终结论，尚未公布；企业不可把调查完成视为新贸易措施已经生效。",
+      "summary": "商务部12月27日表示，今年3月27日启动的两起对美贸易壁垒调查已完成，范围为全球产业供应链与绿色产品贸易相关做法，调查结论将择时公布。目前尚无公布的具体处置措施。\nEN: China completed two trade-barrier investigations involving U.S. supply-chain and green-product trade practices but has not released the conclusions.",
+      "category": "市场商业",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "结论和后续措施尚待官方公布，外贸企业应区分调查进展和生效规则。"
+      },
+      "sources": [
+        {
+          "name": "商务部",
+          "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_71915829fd744129b16e8ee9f9dd8a51.html",
+          "publishedAt": "2026-12-27T16:59:00+08:00"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/world/china/china-completes-us-trade-barrier-probes-holds-back-findings-2026-12-27/",
+          "originalTitle": "China completes US trade barrier probes, holds back findings"
+        }
+      ]
+    },
+    {
+      "id": "china-2027-fiscal-work",
+      "title": "全国财政工作会议部署2027年财政任务",
+      "brief": "会议明确扩大支出规模、加强财政金融协同，具体预算和地方债额度仍待后续安排。",
+      "summary": "12月24日至25日，全国财政工作会议在北京举行。财政部提出扩大2027年财政支出规模，合理分配新增地方政府债务限额，加大对地方转移支付力度，并向民生保障、安全及发展后劲等领域优化支出结构；会议未公布具体年度预算数字。\nEN: China’s fiscal work conference called for larger 2027 expenditures and higher transfers to local governments without specifying a budget total.",
+      "category": "市场商业",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "年度财政方向会影响地方投资和民生安排，但尚不是具体资金拨付。"
+      },
+      "sources": [
+        {
+          "name": "财政部新闻办公室",
+          "url": "https://zcpgzx.mof.gov.cn/szyw/202612/t20261225_4007371.htm"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/markets/asia/china-plans-boost-spending-next-year-prop-up-economy-2026-12-25/",
+          "originalTitle": "China plans to boost spending next year to prop up economy"
+        }
+      ]
+    },
+    {
+      "id": "cas-causal-multimodal-generalization",
+      "title": "中科院提出多模态泛化新方法",
+      "brief": "中科院软件所公布多模态表征学习方法，研究显示能提高噪声和模态缺失场景中的稳健性。",
+      "summary": "12月25日，中科院软件所披露一项多模态表征研究。团队以因果推理区分有效信息与伪相关，设计可嵌入现有架构的正则化模块；在多个真实数据集上改善预测与泛化表现，论文已获IEEE TPAMI录用。实际业务效果仍需独立测试。\nEN: CAS researchers reported a causal regularizer improving multimodal generalization on benchmarks; the paper was accepted by IEEE TPAMI.",
+      "category": "科学",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "多模态系统在真实环境中经常遇到数据缺失与噪声，稳定性值得关注。"
+      },
+      "sources": [
+        {
+          "name": "中国科学院软件研究所",
+          "url": "https://www.cas.cn/syky/202612/t20261225_5127397.shtml"
+        }
+      ]
+    },
+    {
+      "id": "cas-dielectric-film-capacitors",
+      "title": "电介质薄膜兼顾储能密度与效率",
+      "brief": "中科院合肥物质科学研究院披露电介质薄膜进展，实验中可恢复储能密度181.3焦耳每立方厘米。",
+      "summary": "12月25日，中科院合肥物质科学研究院介绍发表于《自然·能源》的研究：层状薄膜的电极化与电击穿强度实现有效解耦，实验测得储能密度181.3J/cm³、效率91.2%，在1000万次充放电后仍表现稳定。结果针对实验薄膜，不能直接等同量产电容器性能。\nEN: A dielectric film reported by CAS achieved 181.3 J/cm³ recoverable energy density and 91.2% efficiency in experiments.",
+      "category": "科学",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "薄膜实验提供高效电介质材料设计方向；须区分实验室与器件商业化。"
+      },
+      "sources": [
+        {
+          "name": "中国科学院合肥物质科学研究院",
+          "url": "https://www.cas.cn/syky/202612/t20261224_5127264.shtml"
+        }
+      ]
+    },
+    {
+      "id": "cas-grasshopper-risk-models",
+      "title": "机器学习用于草原蝗虫灾害预警",
+      "brief": "中科院公布两套融入生物发育机制的蝗虫预警模型，有助把实地巡查集中到高风险区域。",
+      "summary": "12月25日，中科院深圳先进技术研究院披露两套蝗虫风险预警模型。2023年独立野外验证中，AutoGHRW 划出的中高风险区域占草地面积31.06%，覆盖83.13%的观测发生点；另一模型GrasshopperML覆盖85.19%。这是特定研究地区的验证指标。\nEN: CAS reported grasshopper-risk models; one mapped 83.13% of observed sites within 31.06% of grassland during 2023 validation.",
+      "category": "科学",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "生态机理进入模型，能为风险地图及实地监测资源配置提供研究参考。"
+      },
+      "sources": [
+        {
+          "name": "Chinese Academy of Sciences",
+          "url": "https://english.cas.cn/newsroom/research-news/202612/t20261225_1252868.shtml",
+          "originalTitle": "AI Models Boost Early Warning of Grasshopper Plagues"
+        }
+      ]
+    }
+  ]
+}
