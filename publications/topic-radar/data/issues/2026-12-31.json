@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-31",
+  "generatedAt": "2027-01-01T10:35:31+08:00",
+  "coverage": {
+    "start": "2026-12-28T09:15:00+08:00",
+    "end": "2026-12-31T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "claude-device-check-app-permission-audit",
+      "title": "Claude 停用设备检查，权限怎么讲清",
+      "brief": "Anthropic 停用设备检查。切入：用公告给观众演示怎样区分收集范围、停用和删除。",
+      "summary": "事件见双语主刊。补发时 1 月 1 日约 10:30（北京时间）核对 Hacker News，相关讨论有 665 points、265 comments。切入一（B站长视频）：并读厂商问答和报道，逐项标注涉及套餐、收集范围与删除例外。切入二（小红书图文）：做一张核对应用更新、设备权限与隐私说明的清单。",
+      "category": "海外",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "原始资料可并读，用户能把核对步骤用到别的应用。"
+      },
+      "sources": [
+        {
+          "name": "本站·双语每日新闻（完整报道）",
+          "url": "https://rich-richer.github.io/p/daily-news/?date=2026-12-31#anthropic-claude-device-test-removed"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51101985",
+          "originalTitle": "Anthropic removes Claude feature that silently scanned your devices",
+          "publishedAt": "2026-12-29T19:12:53+08:00"
+        },
+        {
+          "name": "Anthropic 帮助中心",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "originalTitle": "Removing a fraud prevention test from Claude"
+        }
+      ]
+    },
+    {
+      "id": "gemini-api-cost-demo",
+      "title": "Flash 单价翻倍，整套任务贵了多少",
+      "brief": "两款 Gemini Flash 的标准付费价调整。切入：用三类任务复算每百次调用成本。",
+      "summary": "事件见双语主刊。补发时 1 月 1 日约 10:30（北京时间）核对 Hacker News，调价讨论有 69 points、26 comments。切入一（B站长视频）：同一批样本分别跑短输入、长输出和复用上下文，展示计费差异。切入二（抖音短视频）：用输入和输出两行小账单解释为何实际项目的总成本变化因用量而异。",
+      "category": "海外",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "从热帖转向可复算的用量和单价，适合正在测试 API 的小团队。"
+      },
+      "sources": [
+        {
+          "name": "本站·双语每日新闻（完整报道）",
+          "url": "https://rich-richer.github.io/p/daily-news/?date=2026-12-31#gemini-flash-api-january-pricing"
+        },
+        {
+          "name": "Hacker News",
+          "url": "https://news.ycombinator.com/item?id=51130664",
+          "originalTitle": "Gemini Flash API prices double Jan 1",
+          "publishedAt": "2026-12-31T17:58:59+08:00"
+        },
+        {
+          "name": "Google AI Studio",
+          "url": "https://aistudio.google.com/docs/pricing#gemini-3.8-flash",
+          "originalTitle": "Gemini API pricing"
+        }
+      ]
+    },
+    {
+      "id": "2027-trade-in-public-guide",
+      "title": "国补文件到手，怎样查本地能不能领",
+      "brief": "2027 年以旧换新政策已公开。切入：用一张申请路径图，分清全国标准与地方入口。",
+      "summary": "事件见双语主刊。NoobClaw 的 12 月 31 日公开快照记录，抖音「详解2027年“国补”政策」第 25，热度 813 万。存档未标明时刻；1 月 1 日约 10:30（北京时间）复核。切入一（抖音短视频）：先找官方附件，再找地方公告。切入二（小红书图文）：用两个地区的公告对照资格、材料与活动日期。",
+      "category": "国内",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "近期开启换新申请，区分中央标准与地方执行有直接用途。"
+      },
+      "sources": [
+        {
+          "name": "本站·双语每日新闻（完整报道）",
+          "url": "https://rich-richer.github.io/p/daily-news/?date=2026-12-31#ndrc-2027-trade-in-policy"
+        },
+        {
+          "name": "抖音",
+          "url": "https://www.douyin.com/search/%E8%AF%A6%E8%A7%A32027%E5%B9%B4%E5%9B%BD%E8%A1%A5%E6%94%BF%E7%AD%96"
+        },
+        {
+          "name": "NoobClaw 12 月 31 日热榜存档",
+          "url": "https://noobclaw.com/cn/hot-topics/2026-12-31/"
+        },
+        {
+          "name": "国家发展改革委",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html"
+        }
+      ]
+    }
+  ]
+}

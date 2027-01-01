@@ -1,0 +1,232 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-31",
+  "generatedAt": "2027-01-01T10:32:10+08:00",
+  "coverage": {
+    "start": "2026-12-28T09:15:00+08:00",
+    "end": "2026-12-31T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "fomc-december-minutes-rate-outlook",
+      "title": "美联储纪要显示多数与会者仍倾向加息",
+      "brief": "美联储纪要显示，几乎所有与会者在基准情形下预计还需加息，下一次决定仍取决于新数据。",
+      "summary": "本刊仅供学习，不构成投资建议；投资有风险。本期主线：美联储纪要仍指向收紧，沪港股年末收高。美东12月30日14时（北京时间31日03时），美联储公布12月8日至9日议息会议纪要。当次政策利率目标区间已上调25个基点至4.00%–4.25%，几乎所有与会者认为，在各自的基准经济展望下，后续继续提高利率可能合适。纪要披露的是当时的讨论，具体时间和幅度仍取决于新的通胀、就业及经济活动数据。",
+      "category": "金融要闻",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "区分既有利率决定、与会者的有条件判断和之后的正式决策。"
+      },
+      "sources": [
+        {
+          "name": "美联储·会议纪要",
+          "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+          "originalTitle": "Minutes of the Federal Open Market Committee, December 8–9, 2026",
+          "publishedAt": "2026-12-30T14:00:00-05:00"
+        },
+        {
+          "name": "美联储·发布公告",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+          "originalTitle": "Minutes of the Federal Open Market Committee, December 8–9, 2026",
+          "publishedAt": "2026-12-30T14:00:00-05:00"
+        }
+      ]
+    },
+    {
+      "id": "us-etfs-dec30-closes",
+      "title": "美股三只主要ETF在30日收低",
+      "brief": "美东12月30日，SPY、QQQ、VTI分别跌0.90%、0.75%、0.89%，较上期基准也都下跌。",
+      "summary": "美东12月30日16时（北京时间31日05时），SPY、QQQ、VTI收于729.61、669.63、359.52美元，当日分别跌0.90%、0.75%、0.89%；较上期采用的12月24日收盘，分别跌1.43%、1.65%、1.43%。按未复权收盘价，不计分红。同期市场复盘显示，美股在美联储纪要发布前已走低，纪要公布后仍未扭转跌势。美东31日的常规收盘在北京时间1月1日05时，晚于本期截稿。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "以同一来源复核三只基金的单日表现及较上一期变化。"
+      },
+      "sources": [
+        {
+          "name": "Stock Analysis·SPY",
+          "url": "https://stockanalysis.com/etf/spy/history/",
+          "originalTitle": "SPY Historical Stock Price Data"
+        },
+        {
+          "name": "Stock Analysis·QQQ",
+          "url": "https://stockanalysis.com/etf/qqq/history/",
+          "originalTitle": "QQQ Historical Stock Price Data"
+        },
+        {
+          "name": "Stock Analysis·VTI",
+          "url": "https://stockanalysis.com/etf/vti/history/",
+          "originalTitle": "VTI Historical Stock Price Data"
+        },
+        {
+          "name": "FinanceInTime",
+          "url": "https://financeintime.com/news/2026/12/30/wall-street-was-already-falling-for-a-third-day-when-the-fed-minutes-arrived",
+          "originalTitle": "Wall Street’s third straight loss was mostly in place before the Fed minutes arrived"
+        }
+      ]
+    },
+    {
+      "id": "21shares-three-etfs-liquidation",
+      "title": "21shares拟清盘三只美国上市数字资产基金",
+      "brief": "发行人存档公告列出三只基金的预定停止交易日与清盘日，二者相隔一周。",
+      "summary": "21shares于12月29日披露，拟清盘美国上市的以太币质押基金TETH、Solana质押基金TSOL和狗狗币基金TDOG。公司称这是定期检视产品线后的决定。按公告，三只基金预定于美东2027年1月28日常规收盘时停止交易，2月4日清盘；清盘前资产组合可能转向现金或其他流动资产。公告只涉及列明的三只产品，停止交易日与按清盘日资产净值（NAV）计算现金分配是两个节点。",
+      "category": "数字货币与区块链",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "提醒投资者核对产品级退出时间表、资产转换及现金赎回口径。"
+      },
+      "sources": [
+        {
+          "name": "SEC存档·21shares公告",
+          "url": "https://www.sec.gov/Archives/edgar/data/1992508/000121390026133562/ea031672901ex99-1.htm",
+          "originalTitle": "21shares Announces Closing and Liquidation of Three U.S.-Listed ETFs"
+        },
+        {
+          "name": "SEC存档·基金招募书补充文件",
+          "url": "https://www.sec.gov/Archives/edgar/data/2028834/000121390026133583/ea0316726-424b3_21shares.htm",
+          "originalTitle": "Prospectus Supplement for 21shares Ethereum Staking ETF"
+        }
+      ]
+    },
+    {
+      "id": "cn-hk-dec31-closes",
+      "title": "沪指收复3600点，恒指半日收高",
+      "brief": "12月31日，上证涨0.76%、深成指涨1.68%，恒指在年末半日市涨0.22%。",
+      "summary": "北京时间12月31日收盘，上证指数报3,610.97点，深证成指报10,497.77点，较上期采用的12月25日收盘分别涨1.50%、1.82%；当日分别涨0.76%、1.68%。香港年末半日市恒生指数收于22,773.48点，当日涨0.22%，较上期采用的24日半日市收盘涨0.34%。A股超过4,700只个股收涨，年末单日普涨指标与全年回报须分别比较。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "列明各地收盘与比较起点，避免把半日市与全天成交量直接比较。"
+      },
+      "sources": [
+        {
+          "name": "北京商报·东方财富转载",
+          "url": "https://finance.eastmoney.com/a/202612313969165945.html"
+        },
+        {
+          "name": "新华社·港股收盘",
+          "url": "https://www1.xinhuanet.com/fortune/20261231/5b2f71f441b042a1857849864c935ef5/c.html"
+        },
+        {
+          "name": "香港电台·半日市",
+          "url": "https://gbcode.rthk.hk/TuniS/news.rthk.hk/rthk/ch/component/k2/1883508-20261231.htm"
+        },
+        {
+          "name": "东方财富·12月25日A股",
+          "url": "https://fund.eastmoney.com/a/202612253964307781.html"
+        },
+        {
+          "name": "每日经济新闻·12月24日港股",
+          "url": "https://www.nbd.com.cn/articles/2026-12-24/4686289.html"
+        }
+      ]
+    },
+    {
+      "id": "digital-assets-dec31-utc-close",
+      "title": "比特币与以太币较上期同刻上涨",
+      "brief": "截至北京时间12月31日08时的同口径历史样本，比特币较上期涨1.47%，以太币涨1.14%。",
+      "summary": "CoinGecko按协调世界时（UTC）给出历史日收盘。12月30日UTC日末（北京时间31日08时），比特币（BTC）约49,962美元、以太币（ETH）约1,595.58美元。以上期北京时间28日08时的49,238美元和1,577.57美元为基准，分别涨1.47%和1.14%。数字资产全天交易，这些价格反映同口径的两个抽样时点；不同时段、交易场所的报价会有变化。",
+      "category": "市场速览",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "按统一币种、来源和时刻比较，避免将任意盘中报价当成收盘价。"
+      },
+      "sources": [
+        {
+          "name": "CoinGecko·比特币历史行情",
+          "url": "https://www.coingecko.com/en/coins/bitcoin/historical_data",
+          "originalTitle": "Bitcoin Price History: Download BTC Historical Data"
+        },
+        {
+          "name": "CoinGecko·以太币历史行情",
+          "url": "https://www.coingecko.com/en/coins/ethereum/historical_data",
+          "originalTitle": "Ethereum Price History: Download ETH Historical Data"
+        }
+      ]
+    },
+    {
+      "id": "china-manufacturing-pmi-december",
+      "title": "12月制造业PMI小幅回升至49.5%",
+      "brief": "12月制造业PMI较11月回升0.1个百分点，仍低于50；综合PMI产出指数升至50.4%。",
+      "summary": "国家统计局12月31日公布，12月制造业采购经理指数（PMI）为49.5%，较上月上升0.1个百分点，仍位于50%的临界点下方。制造业生产指数为51.2%，非制造业商务活动指数为50.0%，综合PMI产出指数升至50.4%。制造业整体景气、制造业生产和全行业综合产出使用不同的调查口径，三个读数可以同时成立。",
+      "category": "金融要闻",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "区分制造业景气改善和重返扩张，避免把PMI读成产量增速。"
+      },
+      "sources": [
+        {
+          "name": "国家统计局·首席统计师解读",
+          "url": "https://www.stats.gov.cn/sj/sjjd/202612/t20261231_1966219.html"
+        },
+        {
+          "name": "新华社",
+          "url": "https://www3.xinhuanet.com/20261231/08da0ac5cb8b4dcd83393de9dd73dfbf/c.html"
+        }
+      ]
+    },
+    {
+      "id": "money-lesson-index-and-etf",
+      "title": "一词一课：指数和ETF有什么区别",
+      "brief": "指数记录一组资产的表现，基金可以跟踪指数，也可采取不同策略。下单前查清基金自己的规则。",
+      "summary": "指数（index）像按固定规则选书的一张书单，记录一组资产的表现；交易所交易基金（ETF）像可以买卖份额的书篮。跟踪指数的基金按规则配置资产，也有基金使用主动策略。本期三只ETF同日下跌，但比例各不相同。常见误区是以为两个同日下跌的ETF采用相同指数，或认为基金成交价必然等于资产净值。小练习：基金名相似，A. 替代购买前先查投资目标和费率，B. 看名字就够。选A，还应看策略与实际资产。",
+      "category": "一词一课",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用本期市场速览说明基金跟踪目标、费用和市场价格的区别。"
+      },
+      "sources": [
+        {
+          "name": "美国证监会投资者教育网站",
+          "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-2",
+          "originalTitle": "Exchange-Traded Funds (ETFs)"
+        }
+      ]
+    },
+    {
+      "id": "news-reading-pmi-rebound",
+      "title": "新闻怎么读：PMI回升等于扩张吗",
+      "brief": "49.5比49.4高，仍低于50。读调查数据时，先分清是较上月回升，还是已跨过临界点。",
+      "summary": "统计局12月数据的事实是制造业PMI由49.4%升至49.5%，但仍低于50%；综合产出指数为50.4%。把0.1个百分点的回升写成所有制造行业都扩张，是扩大解读。读者可以追问：新闻用的是制造业总指数、生产分项，还是综合产出指数？低于临界点时，方向和所处区间是否写清？分行业、分规模是否还有差异？一句话：先确认统计口径，再看跨没跨过50。",
+      "category": "新闻怎么读",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用同月两种读数示范如何检查标题中的指标和基准。"
+      },
+      "sources": [
+        {
+          "name": "国家统计局·PMI运行情况",
+          "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261231_1966220.html",
+          "publishedAt": "2026-12-31T09:30:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "calendar-new-year-2027-market-closures",
+      "title": "财经日历：元旦沪港及纽约股市休市",
+      "brief": "2027年1月1日为三地证券市场的元旦假期，三地按各自交易时区恢复常规交易。",
+      "summary": "上交所安排1月1日至3日休市，1月4日恢复交易。港交所将香港证券市场的1月1日列为假日，周末后1月4日恢复常规交易。纽约证券交易所1月1日按美东交易日休市，下一次常规开盘为当地1月4日09:30，即北京时间1月4日22:30。证券市场假期不会把北京时间与美东交易日变成同一个时点。",
+      "category": "财经日历",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "用交易所官方日历核对各地的休市与重新开盘时刻。"
+      },
+      "sources": [
+        {
+          "name": "上海证券交易所",
+          "url": "https://www.sse.com.cn/disclosure/announcement/general/c/c_20261223_10841920.shtml"
+        },
+        {
+          "name": "香港交易所",
+          "url": "https://www.hkex.com.hk/-/media/HKEX-Market/Services/Circulars-and-Notices/Participant-and-Members-Circulars/SEHK/2026/cc_SEHK_CT_077_2026.pdf"
+        },
+        {
+          "name": "纽约证券交易所",
+          "url": "https://www.nyse.com/trade/hours-calendars",
+          "originalTitle": "Holidays & Trading Hours"
+        }
+      ]
+    }
+  ]
+}

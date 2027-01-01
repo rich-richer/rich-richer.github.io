@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-31",
+  "generatedAt": "2027-01-01T10:36:18+08:00",
+  "coverage": {
+    "start": "2026-12-24T23:59:59+08:00",
+    "end": "2026-12-31T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "amodei-january-security-priority",
+      "title": "阿莫迪：将继续调配研发人员加强安全",
+      "brief": "阿莫迪称 Anthropic 已将部分模型研发人员调往安全岗位，计划 1 月进一步加大投入。",
+      "summary": "北京时间 12 月 31 日，Anthropic 首席执行官达里奥·阿莫迪（Dario Amodei）在 X 表示，公司近几个月已把部分模型能力研究人员调往安全岗位，计划在 1 月继续提高安全工作的优先级，即使模型开发因此放慢。他还表示，公司原则上支持把 AI 研发可用算力和机构达到的安全标准挂钩。声明未披露新增预算或人员规模。\nEN: Amodei said Anthropic will give security greater priority in January and supports tying AI research compute to security standards.",
+      "category": "AI 产业",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "已有人员调配，声明也明确了下一阶段方向和证据边界。"
+      },
+      "sources": [
+        {
+          "name": "达里奥·阿莫迪·X",
+          "url": "https://x.com/DarioAmodei/status/2138418069097906601",
+          "originalTitle": "Anthropic is making security its top priority in the new year",
+          "publishedAt": "2026-12-31T07:32:52+08:00"
+        },
+        {
+          "name": "El País",
+          "url": "https://elpais.com/tecnologia/2026-12-31/anthropic-frena-una-tentativa-de-ciberataque-apenas-dias-despues-del-robo-de-codigo-que-sufrio-la-ia-de-google.html",
+          "originalTitle": "Anthropic frena una tentativa de ciberataque",
+          "publishedAt": "2026-12-31T20:00:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "altman-house-ai-hearing-february",
+      "title": "奥尔特曼：列入美国众议院 AI 听证名单",
+      "brief": "美国众议院能源与商业委员会候任主席公布听证安排，OpenAI 首席执行官在证人名单中。",
+      "summary": "美国当地 12 月 29 日，众议院能源与商业委员会候任主席弗兰克·帕隆（Frank Pallone）宣布，将于 2027 年 2 月 9 日举行人工智能听证。名单列出 OpenAI 的萨姆·奥尔特曼（Sam Altman）和另外四家公司的负责人。委员会上述安排将提供公开质询机会，具体证词和立法进展要等会后文件。\nEN: A U.S. House committee announced a February 9 AI hearing and listed OpenAI CEO Sam Altman among five company leaders.",
+      "category": "AI 产业",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "已公布听证日期和名单，可接续跟踪证词及立法程序。"
+      },
+      "sources": [
+        {
+          "name": "美国众议院能源与商业委员会民主党办公室",
+          "url": "https://democrats-energycommerce.house.gov/media/press-releases/pallone-announces-february-9-hearing-ai-ceos",
+          "originalTitle": "Pallone Announces February 9 Hearing with AI CEOs"
+        },
+        {
+          "name": "TIME",
+          "url": "https://time.com/article/2026/12/29/democrats-set-blockbuster-hearing-with-musk-altman-amodei-zuckerberg-testifying/",
+          "originalTitle": "Democrats Set Blockbuster Hearing With Musk, Altman, Amodei",
+          "publishedAt": "2026-12-30T00:19:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "musk-anthropic-access-restored",
+      "title": "马斯克：两家公司已恢复使用 Claude",
+      "brief": "马斯克称 SpaceX 和特斯拉曾短暂停用 Anthropic 模型，数日内恢复。",
+      "summary": "北京时间 12 月 31 日，埃隆·马斯克（Elon Musk）在 X 称，他此前因数据使用争议短暂停止 SpaceX 和特斯拉使用 Anthropic 服务，后来恢复访问。他还称特斯拉已签长期使用协议。协议条款未公开，路透社该篇报道未获得 Anthropic 回应。\nEN: Musk said he briefly paused Anthropic access at SpaceX and Tesla, then restored it. Anthropic did not respond to Reuters.",
+      "category": "AI 产业",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "将本人说法与报道的核实边界分开，便于关注后续公司披露。"
+      },
+      "sources": [
+        {
+          "name": "埃隆·马斯克·X",
+          "url": "https://x.com/elonmusk/status/2138338069463912780",
+          "originalTitle": "Post on Anthropic use at SpaceX and Tesla",
+          "publishedAt": "2026-12-31T02:14:58+08:00"
+        },
+        {
+          "name": "Reuters 经 MarketScreener",
+          "url": "https://www.marketscreener.com/news/musk-says-he-cut-off-anthropic-at-spacex-tesla-over-tainted-data-dispute-ce7959d8d08ff324",
+          "originalTitle": "Musk says he cut off Anthropic at SpaceX, Tesla over data dispute",
+          "publishedAt": "2026-12-31T03:47:00+08:00"
+        }
+      ]
+    }
+  ]
+}

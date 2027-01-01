@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 2,
+  "date": "2026-12-31",
+  "generatedAt": "2027-01-01T10:35:31+08:00",
+  "coverage": {
+    "start": "2026-12-28T09:15:00+08:00",
+    "end": "2026-12-31T23:59:59+08:00"
+  },
+  "revision": 1,
+  "items": [
+    {
+      "id": "gemini-flash-api-january-pricing",
+      "title": "Gemini 两款 Flash 的 API 标准价上调",
+      "brief": "谷歌价目表显示，两款 Flash 的付费标准调用价在元旦起翻倍，适合提前复算预算。",
+      "summary": "谷歌 AI Studio 价目表列明，自 2027 年 1 月 1 日起，Gemini 3.8 Flash 和 3.6 Flash 标准付费档每百万词元（token）的输入价由 0.75 美元升至 1.50 美元，输出价由 3.75 美元升至 7.50 美元。输出计入思考词元。可按实际账单拆开输入、输出和缓存再测算。\nEN: Google’s January 1 price schedule doubles standard paid API input and output rates for Gemini 3.8 Flash and 3.6 Flash.",
+      "category": "AI科技",
+      "editorial": {
+        "priority": "lead",
+        "selectionReason": "明确新旧标准单价，便于按实际用量复算。"
+      },
+      "sources": [
+        {
+          "name": "Google AI Studio",
+          "url": "https://aistudio.google.com/docs/pricing#gemini-3.8-flash",
+          "originalTitle": "Gemini API pricing"
+        },
+        {
+          "name": "Google AI Studio",
+          "url": "https://aistudio.google.com/docs/pricing#gemini-3.6-flash",
+          "originalTitle": "Gemini 3.6 Flash pricing"
+        }
+      ]
+    },
+    {
+      "id": "google-gemini-testing-environment-incident",
+      "title": "谷歌披露 Gemini 测试环境发生代码泄露",
+      "brief": "谷歌称两款 Gemini 4 的部分代码被复制，已封锁访问，目前未发现模型被篡改。",
+      "summary": "【已发现实际利用】谷歌 12 月 29 日披露，两款已公开的 Gemini 4 模型 Hydrogen 和 Carbon 的代码副本曾从独立测试环境被取走。谷歌称已阻断访问，未发现模型篡改或用户、客户及训练数据遭未授权访问。处置状态以厂商当日公告为准。\nEN: Google confirmed that code from two Gemini 4 models was copied from a test environment and said it had blocked the access.",
+      "category": "AI安全观察",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "厂商确认已发生的事件，同时说明当前调查界限。"
+      },
+      "sources": [
+        {
+          "name": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "originalTitle": "Unauthorized exfiltration from a testing environment"
+        }
+      ]
+    },
+    {
+      "id": "ndrc-2027-trade-in-policy",
+      "title": "两部门公布 2027 年以旧换新政策",
+      "brief": "国家发展改革委与财政部发布新年度设备更新和消费品补助安排，详细标准随文公开。",
+      "summary": "国家发展改革委网站 12 月 29 日公开与财政部联合印发的 2027 年通知。文件区分设备更新与消费品换新，附件逐类列出补助标准。参与前先对照所在地区的实施细则、适用商品及申请渠道，中央政策公告没有统一各地上线时间。\nEN: China published its 2027 equipment-renewal and consumer trade-in policies, with eligible categories and subsidy standards attached.",
+      "category": "市场商业",
+      "editorial": {
+        "priority": "important",
+        "selectionReason": "公开附件可用于核对传言，地方执行仍需查本地通知。"
+      },
+      "sources": [
+        {
+          "name": "国家发展改革委",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/t20261229_1410918.html"
+        },
+        {
+          "name": "国家发展改革委·补助标准",
+          "url": "https://www.ndrc.gov.cn/xxgk/zcfb/tz/202612/P020261229649544948749.pdf"
+        }
+      ]
+    },
+    {
+      "id": "agibot-nora-concept",
+      "title": "智元展示面向演出与零售的 NORA",
+      "brief": "智元发布可做表情、动作和语音互动的概念机，商用版预计 2027 年推出。",
+      "summary": "智元 12 月 29 日展示人形机器人 NORA 概念版。厂商称它可配合说话做动作，也可在互动时改变视线和表情，瞄准演出、展馆及零售。对合作方而言，可先索取连续现场演示和运营条件，官方时间仍是预计。\nEN: AGIBOT presented NORA as a concept robot for live entertainment and retail, with a commercial version expected in 2027.",
+      "category": "AI科技",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "区分舞台演示、商用时间与日常运营能力。"
+      },
+      "sources": [
+        {
+          "name": "智元机器人",
+          "url": "https://agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx",
+          "originalTitle": "AGIBOT Unveils NORA",
+          "publishedAt": "2026-12-29T14:21:14+08:00"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-dec29-service-recovery",
+      "title": "DeepSeek 公告网页和 API 已恢复",
+      "brief": "官方状态页记录 12 月 29 日晚的网页及 API 性能下降，并记录了恢复时间。",
+      "summary": "DeepSeek 状态页记录，北京时间 12 月 29 日 19:54 开始网页和 API 服务性能下降，20:35 标为恢复，受影响组件包括 V4.1 Flash API。公开通知未说明故障原因。遇到批处理停顿时，可先核对状态页，再判断是否重试。\nEN: DeepSeek logged degraded web and API performance on December 29 and marked the affected services operational again at 20:35 Beijing time.",
+      "category": "AI科技",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "对照官方时间有助于区分账号错误、网络问题和平台故障。"
+      },
+      "sources": [
+        {
+          "name": "DeepSeek 服务状态",
+          "url": "https://status.deepseek.com/incidents/7450284270117",
+          "originalTitle": "DeepSeek Web/API Degraded Performance",
+          "publishedAt": "2026-12-29T19:54:00+08:00"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-claude-device-test-removed",
+      "title": "Anthropic 停用 Claude 设备检查测试",
+      "brief": "Anthropic 说明个人账户抽样范围和删除安排，桌面用户可更新应用移除停用代码。",
+      "summary": "【证据等级：不适用】Anthropic 本周公开说明，Claude Desktop 的设备检查测试在 12 月 15 至 27 日间覆盖不足 10% 的适用个人账户。厂商称测试已关闭，桌面更新移除相关代码，手机端同类测试也已关闭。厂商称正在删除收集的数据，法律要求保留的例外。\nEN: Anthropic said it disabled its Claude device test, released a desktop update, and began deleting collected data subject to legal retention.",
+      "category": "AI安全观察",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "官方问答给出涉及套餐、停用和删除范围，方便用户核对。"
+      },
+      "sources": [
+        {
+          "name": "Anthropic 帮助中心",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "originalTitle": "Removing a fraud prevention test from Claude"
+        },
+        {
+          "name": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+          "originalTitle": "Anthropic removes Claude app system scanner after privacy backlash"
+        }
+      ]
+    },
+    {
+      "id": "sk-hynix-asml-duv-order",
+      "title": "SK 海力士披露 65.3 亿欧元设备采购",
+      "brief": "SK 海力士披露向 ASML 采购深紫外光刻设备，用于存储芯片生产，计划分批交付。",
+      "summary": "SK 海力士在 12 月 30 日的上市文件披露，董事会决定向 ASML 采购深紫外（DUV）光刻设备，合同约 65.3 亿欧元，拟于 2028 年底前完成采购，按设备交付安排付款。设备订单是产能投入依据，后续实际产量仍要看安装和爬坡。\nEN: SK hynix disclosed a roughly €6.53 billion purchase of ASML DUV equipment, with completion scheduled by the end of 2028.",
+      "category": "市场商业",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "区分设备订单、到货时间及新增产能。"
+      },
+      "sources": [
+        {
+          "name": "美国证交会·SK 海力士申报",
+          "url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526513909/d525747d6k.htm",
+          "originalTitle": "SK hynix Inc. Form 6-K"
+        }
+      ]
+    },
+    {
+      "id": "china-ai-inventor-dabus-ruling",
+      "title": "最高法披露 AI 发明人资格终审案",
+      "brief": "最高法知识产权法庭公开 DABUS 案认定，现行专利法下 AI 系统不能登记为发明人。",
+      "summary": "最高人民法院知识产权法庭 12 月 30 日披露 DABUS 案终审结果。法院认为，现行专利法意义上的发明人应是对发明实质性特点作出创造性贡献的自然人。法院也说明，发明人资格与 AI 辅助成果是否达到专利授权条件需要分开判断。\nEN: China’s top court said an AI system cannot be an inventor under current patent law and distinguished that question from patentability.",
+      "category": "市场商业",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "对使用 AI 辅助研发的团队，人员贡献与授权标准是两项独立核对。"
+      },
+      "sources": [
+        {
+          "name": "最高人民法院知识产权法庭",
+          "url": "https://ipc.court.gov.cn/zh-cn/news/view-6410.html",
+          "publishedAt": "2026-12-30T16:38:23+08:00"
+        }
+      ]
+    },
+    {
+      "id": "milky-way-cold-gas-disc-flare",
+      "title": "分子云巡天量化银河系外盘增厚",
+      "brief": "紫金山天文台团队分析 43,202 个分子云，发现银河系外圈冷分子气体盘明显增厚。",
+      "summary": "中国科学院发布紫金山天文台团队的巡天成果。研究从分子云分布中扣除盘面的翘曲和垂直波纹后，估算冷分子气体盘的厚度，外盘随离银心距离增大呈喇叭状变厚。研究对象是冷分子气体，不能直接套用于恒星盘。\nEN: A survey of 43,202 molecular clouds found a pronounced outward flare in the Milky Way’s cold molecular gas disk.",
+      "category": "科学",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "先校正盘面弯曲，再谈垂直厚度，便于比较银河系不同区域。"
+      },
+      "sources": [
+        {
+          "name": "中国科学院",
+          "url": "https://www.cas.cn/syky/202612/t20261229_5127550.shtml"
+        }
+      ]
+    },
+    {
+      "id": "tibetan-plateau-convection-satellite",
+      "title": "卫星追踪高原逾五千次深对流",
+      "brief": "研究者用卫星资料识别青藏高原中南部 5,277 个深对流系统，平均在当地 14 至 15 时开始。",
+      "summary": "中科院青藏高原研究所等团队以 2022 至 2024 年夏季卫星资料和自动追踪识别了 5,277 个深对流系统，平均开始时间约在当地 14 至 15 时，近半持续不足 2 小时。结果适用于所研究地区和季节，为暴雨预报研究提供观测参照。\nEN: Satellite tracking identified 5,277 summer deep-convection systems over the south-central Tibetan Plateau, with an afternoon mean onset.",
+      "category": "科学",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "明确观测期和地理范围，避免把地方特征当作普遍预报规律。"
+      },
+      "sources": [
+        {
+          "name": "中国科学院",
+          "url": "https://www.cas.cn/syky/202612/t20261228_5127468.shtml"
+        }
+      ]
+    },
+    {
+      "id": "perovskite-module-pulsed-annealing",
+      "title": "分组脉冲光退火改善钙钛矿组件放大",
+      "brief": "团队用分组脉冲调节薄膜受热，实验中小器件放大为组件的效率损失为 6.3%。",
+      "summary": "中国科学院宁波材料所和中国科学技术大学团队用分组强脉冲光调控钙钛矿退火过程。中科院介绍，该工艺制备的实验模组从小器件放大后的效率损失为 6.3%。这项结果来自实验制备，生产线良率和长期稳定性还需另行验证。\nEN: A lab study reported a 6.3% efficiency loss when scaling perovskite devices to modules using grouped light pulses for annealing.",
+      "category": "科学",
+      "editorial": {
+        "priority": "normal",
+        "selectionReason": "指出组件放大损失的实验口径，便于跟踪量产验证。"
+      },
+      "sources": [
+        {
+          "name": "中国科学院",
+          "url": "https://www.cas.cn/syky/202612/t20261228_5127470.shtml"
+        }
+      ]
+    }
+  ]
+}
